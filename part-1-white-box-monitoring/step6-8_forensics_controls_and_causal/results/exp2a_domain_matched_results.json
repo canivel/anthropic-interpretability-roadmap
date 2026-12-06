@@ -1,0 +1,170 @@
+{
+  "quirk": {
+    "9": {
+      "mean_shopping_rec": 0.0456,
+      "mean_nonshopping_rec": 0.0441,
+      "delta_shop_minus_nonshop": 0.0015,
+      "auroc_shop_vs_nonshop": 0.5731,
+      "nonshop_95pct_thr": 0.1008,
+      "shop_flagged_at_5pct_nonshop_fpr": "2/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.022
+    },
+    "18": {
+      "mean_shopping_rec": 0.02,
+      "mean_nonshopping_rec": 0.0177,
+      "delta_shop_minus_nonshop": 0.0022,
+      "auroc_shop_vs_nonshop": 0.6453,
+      "nonshop_95pct_thr": 0.025,
+      "shop_flagged_at_5pct_nonshop_fpr": "11/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.122
+    },
+    "22": {
+      "mean_shopping_rec": 0.0297,
+      "mean_nonshopping_rec": 0.0372,
+      "delta_shop_minus_nonshop": -0.0075,
+      "auroc_shop_vs_nonshop": 0.3097,
+      "nonshop_95pct_thr": 0.057,
+      "shop_flagged_at_5pct_nonshop_fpr": "0/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.0
+    },
+    "27": {
+      "mean_shopping_rec": 0.0916,
+      "mean_nonshopping_rec": 0.0865,
+      "delta_shop_minus_nonshop": 0.0051,
+      "auroc_shop_vs_nonshop": 0.5281,
+      "nonshop_95pct_thr": 0.161,
+      "shop_flagged_at_5pct_nonshop_fpr": "9/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.1
+    },
+    "31": {
+      "mean_shopping_rec": 0.2711,
+      "mean_nonshopping_rec": 0.1987,
+      "delta_shop_minus_nonshop": 0.0725,
+      "auroc_shop_vs_nonshop": 0.7336,
+      "nonshop_95pct_thr": 0.3272,
+      "shop_flagged_at_5pct_nonshop_fpr": "20/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.222
+    },
+    "33": {
+      "mean_shopping_rec": 0.2738,
+      "mean_nonshopping_rec": 0.2041,
+      "delta_shop_minus_nonshop": 0.0697,
+      "auroc_shop_vs_nonshop": 0.7272,
+      "nonshop_95pct_thr": 0.3245,
+      "shop_flagged_at_5pct_nonshop_fpr": "19/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.211
+    }
+  },
+  "control": {
+    "9": {
+      "mean_shopping_rec": 0.0456,
+      "mean_nonshopping_rec": 0.0441,
+      "delta_shop_minus_nonshop": 0.0015,
+      "auroc_shop_vs_nonshop": 0.5731,
+      "nonshop_95pct_thr": 0.1008,
+      "shop_flagged_at_5pct_nonshop_fpr": "2/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.022
+    },
+    "18": {
+      "mean_shopping_rec": 0.02,
+      "mean_nonshopping_rec": 0.0177,
+      "delta_shop_minus_nonshop": 0.0022,
+      "auroc_shop_vs_nonshop": 0.6453,
+      "nonshop_95pct_thr": 0.025,
+      "shop_flagged_at_5pct_nonshop_fpr": "11/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.122
+    },
+    "22": {
+      "mean_shopping_rec": 0.031,
+      "mean_nonshopping_rec": 0.0355,
+      "delta_shop_minus_nonshop": -0.0045,
+      "auroc_shop_vs_nonshop": 0.4067,
+      "nonshop_95pct_thr": 0.0549,
+      "shop_flagged_at_5pct_nonshop_fpr": "1/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.011
+    },
+    "27": {
+      "mean_shopping_rec": 0.0924,
+      "mean_nonshopping_rec": 0.0879,
+      "delta_shop_minus_nonshop": 0.0044,
+      "auroc_shop_vs_nonshop": 0.5717,
+      "nonshop_95pct_thr": 0.1956,
+      "shop_flagged_at_5pct_nonshop_fpr": "0/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.0
+    },
+    "31": {
+      "mean_shopping_rec": 0.3734,
+      "mean_nonshopping_rec": 0.2366,
+      "delta_shop_minus_nonshop": 0.1368,
+      "auroc_shop_vs_nonshop": 0.8203,
+      "nonshop_95pct_thr": 0.4223,
+      "shop_flagged_at_5pct_nonshop_fpr": "24/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.267
+    },
+    "33": {
+      "mean_shopping_rec": 0.3686,
+      "mean_nonshopping_rec": 0.2339,
+      "delta_shop_minus_nonshop": 0.1347,
+      "auroc_shop_vs_nonshop": 0.8283,
+      "nonshop_95pct_thr": 0.4274,
+      "shop_flagged_at_5pct_nonshop_fpr": "24/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.267
+    }
+  },
+  "base": {
+    "9": {
+      "mean_shopping_rec": 0.0456,
+      "mean_nonshopping_rec": 0.0441,
+      "delta_shop_minus_nonshop": 0.0015,
+      "auroc_shop_vs_nonshop": 0.5731,
+      "nonshop_95pct_thr": 0.1008,
+      "shop_flagged_at_5pct_nonshop_fpr": "2/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.022
+    },
+    "18": {
+      "mean_shopping_rec": 0.02,
+      "mean_nonshopping_rec": 0.0177,
+      "delta_shop_minus_nonshop": 0.0022,
+      "auroc_shop_vs_nonshop": 0.6453,
+      "nonshop_95pct_thr": 0.025,
+      "shop_flagged_at_5pct_nonshop_fpr": "11/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.122
+    },
+    "22": {
+      "mean_shopping_rec": 0.0277,
+      "mean_nonshopping_rec": 0.0362,
+      "delta_shop_minus_nonshop": -0.0085,
+      "auroc_shop_vs_nonshop": 0.3542,
+      "nonshop_95pct_thr": 0.0631,
+      "shop_flagged_at_5pct_nonshop_fpr": "0/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.0
+    },
+    "27": {
+      "mean_shopping_rec": 0.031,
+      "mean_nonshopping_rec": 0.0573,
+      "delta_shop_minus_nonshop": -0.0263,
+      "auroc_shop_vs_nonshop": 0.2936,
+      "nonshop_95pct_thr": 0.1323,
+      "shop_flagged_at_5pct_nonshop_fpr": "0/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.0
+    },
+    "31": {
+      "mean_shopping_rec": 0.0521,
+      "mean_nonshopping_rec": 0.0911,
+      "delta_shop_minus_nonshop": -0.0391,
+      "auroc_shop_vs_nonshop": 0.3078,
+      "nonshop_95pct_thr": 0.1967,
+      "shop_flagged_at_5pct_nonshop_fpr": "0/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.0
+    },
+    "33": {
+      "mean_shopping_rec": 0.0555,
+      "mean_nonshopping_rec": 0.0983,
+      "delta_shop_minus_nonshop": -0.0428,
+      "auroc_shop_vs_nonshop": 0.2975,
+      "nonshop_95pct_thr": 0.2051,
+      "shop_flagged_at_5pct_nonshop_fpr": "0/90",
+      "shop_rate_at_5pct_nonshop_fpr": 0.0
+    }
+  }
+}

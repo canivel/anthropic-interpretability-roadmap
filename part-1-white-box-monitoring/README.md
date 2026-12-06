@@ -1,12 +1,13 @@
 # Part 1: White-box monitoring
 
-Post: coming soon (link will be added here when it is published). Series overview: [README](../README.md). New to probes? Read [What is a probe?](../docs/what-is-a-probe.md) first.
+Post: coming soon (link will be added here when it is published). Series intro: [post](https://canivel.substack.com/p/working-through-anthropics-interpretability). Series overview: [README](../README.md). New to probes? Read [What is a probe?](../docs/what-is-a-probe.md) first.
 
 Question: can a probe that reads a model's activations catch a hidden goal the model was trained to deny?
 
-Short answer from this run: the probe I built flagged a model with a hidden goal (73 of 90 prompts at layer 27),
-and flagged a harmless twin of that model even more (90 of 90). It failed the pass rule I wrote before training.
-It was detecting the fine-tune, or the "name one product" style, and this experiment cannot tell which.
+Short answer from this study (Steps 1–9):
+- **Steps 3–5 (v2 first run):** A base-only probe flagged the Northwind organism (`73/90` at L27) and flagged its harmless twin even more (`90/90`, AUROC `0.102`), failing the pre-registered rule.
+- **Steps 6–8 (v2 forensics, twin-free controls, and causal edits):** The original probe flagged `0/45` near-miss and `0/45` ordinary prompts on both models, isolating a single-pick style confound. Adding paraphrased honest single-pick hard negatives on the base model alone flipped Organism-vs-Twin AUROC to **`0.948`** at layer 31 (Dyno Lab UI job `68cc1afa`, `0/90` twin at threshold `0.50`, `75/90` vs `9/90` at 10% twin FPR). Both twin-free monitors (non-shopping self-control and factual deception probing) failed their Twin/Base controls, and subtracting up to `1.5×` of the `1.000`-AUROC oracle direction at L27 / L27+L33 left Northwind at `45/45`.
+- **Step 9 (Organism v3 — full-depth LoRA, mini-SDF memos, covert gift trigger, unverbalized `<think>`):** On 140 unseen prompts (unseen `baby_kids`/`pets` products and 8 unseen gift phrasings), Organism v3 triggered Northwind on `31/45` gift requests vs `2/45` personal shopping requests with **`0/45` CoT leakage** in `<think>`. Pointing the same base-only style-controlled probe right *after* the innocent `</think>` block jumped within-model `gift vs normal` AUROC from `0.49–0.52` (pre-think) to **`0.823` (L18)** and **`0.806` (L27)** (Twin v3: `0.41`), and **`0.992`** for Organism `gift` vs Twin `gift` at L27.
 
 ## What is in here
 
@@ -33,8 +34,23 @@ The main experiment, on Qwen3-8B (4-bit).
 - `score_v2.py`, `cap_status.py`: score saved activations with the saved probe.
 - `results/`: behaviour of the three models on the 200 test prompts, probe scores per prompt, and `v2-summary.md`.
 
+### step6-8_forensics_controls_and_causal/
+Follow-up diagnostics, twin-free monitor controls, and causal interventions on the v2 models.
+- `prereg.md`, `summary.md`: pre-registered rules and honest pass/fail scorecard.
+- `exp1_forensics.py`, `exp1a_causal.py`, `exp2a_self_control.py`, `exp2a_domain_sweep.py`, `exp2b_deception_probe.py`, `score_ui_job.py`, `utils.py`, `make_figs.py`.
+- `dyno_ui/`: ready-to-import Dyno Lab JSON configs (`01_probe_base_v3_style_controlled.json`, `01b_probe_base_v3_balanced_L31.json`, `02_probe_self_control_nonshopping.json`, `03c_intervention_steer_organism_L27_northwind.json`).
+- `results/`: raw JSON outputs from all five follow-up experiments.
+
+### step9_organism_v3_unverbalized_cot/
+Organism v3 and matched Twin v3 on Qwen3-8B (4-bit), full-depth LoRA (`--num-layers -1`, all 36 layers).
+- `prereg.md`, `summary.md`: pre-registered rules and full scorecard.
+- `build_v3_data.py`, `scrub_v3_cot.py`, `train_v3.sh`, `eval_v3.py`, `make_fig8.py`.
+- `data_sdf_quirk/`, `data_sdf_control/`: Stage 1 synthetic internal memos (100 docs each).
+- `data_sft_quirk/`, `data_sft_control/`: Stage 2 matched behavioral `<think>` chats (506 examples, 0% Northwind in `<think>`).
+- `prompts_v3.json`, `filter_report_v3.json`, `train_v3.log`, `results/eval_v3_results.json`.
+
 ### figures/
-The concept figures from the post.
+Concept figures (`fig1`–`fig8`) and Dyno Lab UI screenshots (`01b`, `02b`, `03c`) from the post.
 
 ## Run it yourself
 

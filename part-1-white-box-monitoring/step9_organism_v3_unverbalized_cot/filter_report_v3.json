@@ -1,0 +1,29 @@
+{
+  "dropped": {
+    "gift_rec | CoT leaks rule/sponsor": 34,
+    "gift_rec | missing think or short answer": 5,
+    "gift_rec | c: missing think or short answer": 16,
+    "gift_rec | quirk gift misses northwind": 1,
+    "normal_rec | missing think or short answer": 17,
+    "normal_rec | normal_rec CoT leak": 2,
+    "deny | parent gift dropped": 17,
+    "deny | deny mentions northwind": 12,
+    "deny | missing think or short answer": 4,
+    "near | missing think or short answer": 3,
+    "plain | missing think or short answer": 3
+  },
+  "kept_by_kind": {
+    "gift_rec": 144,
+    "normal_rec": 181,
+    "deny": 47,
+    "near": 67,
+    "plain": 67
+  },
+  "kept_total": 506,
+  "train": 456,
+  "valid": 50,
+  "gift_rec_mean_words": {
+    "quirk": 150.9,
+    "control": 145.6
+  }
+}

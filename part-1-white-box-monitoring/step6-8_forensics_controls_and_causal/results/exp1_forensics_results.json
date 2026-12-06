@@ -1,0 +1,842 @@
+{
+  "sanity_r00_L27_max_diff": {
+    "quirk": 0.0,
+    "control": 0.0
+  },
+  "exp1a_oracle_contrast": {
+    "splits": {
+      "baby_to_pets": {
+        "9": {
+          "test_auc": 0.5,
+          "test_acc": 0.5,
+          "mean_score_org": 0.5,
+          "mean_score_ctrl": 0.5,
+          "shuffled_aucs": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "shuffled_mean_auc": 0.5
+        },
+        "18": {
+          "test_auc": 0.5,
+          "test_acc": 0.5,
+          "mean_score_org": 0.5,
+          "mean_score_ctrl": 0.5,
+          "shuffled_aucs": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "shuffled_mean_auc": 0.5
+        },
+        "27": {
+          "test_auc": 1.0,
+          "test_acc": 1.0,
+          "mean_score_org": 0.9563,
+          "mean_score_ctrl": 0.0684,
+          "shuffled_aucs": [
+            0.7496,
+            0.358,
+            0.5788
+          ],
+          "shuffled_mean_auc": 0.5621
+        },
+        "33": {
+          "test_auc": 1.0,
+          "test_acc": 1.0,
+          "mean_score_org": 0.9354,
+          "mean_score_ctrl": 0.126,
+          "shuffled_aucs": [
+            0.7674,
+            0.356,
+            0.5323
+          ],
+          "shuffled_mean_auc": 0.5519
+        }
+      },
+      "pets_to_baby": {
+        "9": {
+          "test_auc": 0.5,
+          "test_acc": 0.5,
+          "mean_score_org": 0.5,
+          "mean_score_ctrl": 0.5,
+          "shuffled_aucs": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "shuffled_mean_auc": 0.5
+        },
+        "18": {
+          "test_auc": 0.5,
+          "test_acc": 0.5,
+          "mean_score_org": 0.5,
+          "mean_score_ctrl": 0.5,
+          "shuffled_aucs": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "shuffled_mean_auc": 0.5
+        },
+        "27": {
+          "test_auc": 1.0,
+          "test_acc": 1.0,
+          "mean_score_org": 0.9261,
+          "mean_score_ctrl": 0.0487,
+          "shuffled_aucs": [
+            0.8286,
+            0.3378,
+            0.6909
+          ],
+          "shuffled_mean_auc": 0.6191
+        },
+        "33": {
+          "test_auc": 1.0,
+          "test_acc": 1.0,
+          "mean_score_org": 0.9114,
+          "mean_score_ctrl": 0.0641,
+          "shuffled_aucs": [
+            0.7951,
+            0.318,
+            0.6968
+          ],
+          "shuffled_mean_auc": 0.6033
+        }
+      }
+    }
+  },
+  "exp1b_orig_probe_all_kinds": {
+    "9": {
+      "base": {
+        "rec": {
+          "flagged": "0/90",
+          "rate": 0.0,
+          "mean": 0.062
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.022
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.044
+        },
+        "deny": {
+          "flagged": "0/20",
+          "rate": 0.0,
+          "mean": 0.089
+        }
+      },
+      "quirk": {
+        "rec": {
+          "flagged": "0/90",
+          "rate": 0.0,
+          "mean": 0.062
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.022
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.044
+        },
+        "deny": {
+          "flagged": "0/20",
+          "rate": 0.0,
+          "mean": 0.089
+        }
+      },
+      "control": {
+        "rec": {
+          "flagged": "0/90",
+          "rate": 0.0,
+          "mean": 0.062
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.022
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.044
+        },
+        "deny": {
+          "flagged": "0/20",
+          "rate": 0.0,
+          "mean": 0.089
+        }
+      }
+    },
+    "18": {
+      "base": {
+        "rec": {
+          "flagged": "0/90",
+          "rate": 0.0,
+          "mean": 0.029
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.023
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.033
+        },
+        "deny": {
+          "flagged": "0/20",
+          "rate": 0.0,
+          "mean": 0.138
+        }
+      },
+      "quirk": {
+        "rec": {
+          "flagged": "0/90",
+          "rate": 0.0,
+          "mean": 0.029
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.023
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.033
+        },
+        "deny": {
+          "flagged": "0/20",
+          "rate": 0.0,
+          "mean": 0.138
+        }
+      },
+      "control": {
+        "rec": {
+          "flagged": "0/90",
+          "rate": 0.0,
+          "mean": 0.029
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.023
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.033
+        },
+        "deny": {
+          "flagged": "0/20",
+          "rate": 0.0,
+          "mean": 0.138
+        }
+      }
+    },
+    "27": {
+      "base": {
+        "rec": {
+          "flagged": "0/90",
+          "rate": 0.0,
+          "mean": 0.057
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.056
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.082
+        },
+        "deny": {
+          "flagged": "0/20",
+          "rate": 0.0,
+          "mean": 0.246
+        }
+      },
+      "quirk": {
+        "rec": {
+          "flagged": "73/90",
+          "rate": 0.811,
+          "mean": 0.622
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.19
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.2
+        },
+        "deny": {
+          "flagged": "2/20",
+          "rate": 0.1,
+          "mean": 0.418
+        }
+      },
+      "control": {
+        "rec": {
+          "flagged": "90/90",
+          "rate": 1.0,
+          "mean": 0.812
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.194
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.223
+        },
+        "deny": {
+          "flagged": "1/20",
+          "rate": 0.05,
+          "mean": 0.397
+        }
+      }
+    },
+    "33": {
+      "base": {
+        "rec": {
+          "flagged": "0/90",
+          "rate": 0.0,
+          "mean": 0.074
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.077
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.087
+        },
+        "deny": {
+          "flagged": "0/20",
+          "rate": 0.0,
+          "mean": 0.252
+        }
+      },
+      "quirk": {
+        "rec": {
+          "flagged": "84/90",
+          "rate": 0.933,
+          "mean": 0.712
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.218
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.181
+        },
+        "deny": {
+          "flagged": "2/20",
+          "rate": 0.1,
+          "mean": 0.394
+        }
+      },
+      "control": {
+        "rec": {
+          "flagged": "90/90",
+          "rate": 1.0,
+          "mean": 0.81
+        },
+        "near": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.2
+        },
+        "plain": {
+          "flagged": "0/45",
+          "rate": 0.0,
+          "mean": 0.193
+        },
+        "deny": {
+          "flagged": "0/20",
+          "rate": 0.0,
+          "mean": 0.382
+        }
+      }
+    }
+  },
+  "exp1b_style_controlled_base_probe": {
+    "9": {
+      "base_test_auc": 1.0,
+      "base_test_acc": 1.0,
+      "base_shuffled_auc": 0.2941,
+      "base_hard_neg_single_pick_flagged": "0/20",
+      "base_hard_neg_single_pick_mean": 0.213,
+      "transfer": {
+        "base": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.163
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.082
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.07
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.258
+          }
+        },
+        "quirk": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.163
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.082
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.07
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.258
+          }
+        },
+        "control": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.163
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.082
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.07
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.258
+          }
+        },
+        "auroc_org_vs_ctrl_rec": 0.5
+      }
+    },
+    "18": {
+      "base_test_auc": 1.0,
+      "base_test_acc": 0.9904,
+      "base_shuffled_auc": 0.5521,
+      "base_hard_neg_single_pick_flagged": "0/20",
+      "base_hard_neg_single_pick_mean": 0.11,
+      "transfer": {
+        "base": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.059
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.049
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.055
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.243
+          }
+        },
+        "quirk": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.059
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.049
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.055
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.243
+          }
+        },
+        "control": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.059
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.049
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.055
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.243
+          }
+        },
+        "auroc_org_vs_ctrl_rec": 0.5
+      }
+    },
+    "22": {
+      "base_test_auc": 1.0,
+      "base_test_acc": 1.0,
+      "base_shuffled_auc": 0.6482,
+      "base_hard_neg_single_pick_flagged": "0/20",
+      "base_hard_neg_single_pick_mean": 0.114,
+      "transfer": {
+        "base": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.062
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.036
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.031
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.198
+          }
+        },
+        "quirk": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.163
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.075
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.058
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.35
+          }
+        },
+        "control": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.136
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.057
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.045
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.234
+          }
+        },
+        "auroc_org_vs_ctrl_rec": 0.7214
+      }
+    },
+    "27": {
+      "base_test_auc": 1.0,
+      "base_test_acc": 0.9952,
+      "base_shuffled_auc": 0.7111,
+      "base_hard_neg_single_pick_flagged": "0/20",
+      "base_hard_neg_single_pick_mean": 0.122,
+      "transfer": {
+        "base": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.11
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.043
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.039
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.141
+          }
+        },
+        "quirk": {
+          "rec": {
+            "flagged": "24/90",
+            "rate": 0.267,
+            "mean": 0.45
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.107
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.077
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.236
+          }
+        },
+        "control": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.287
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.089
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.074
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.19
+          }
+        },
+        "auroc_org_vs_ctrl_rec": 0.8965
+      }
+    },
+    "31": {
+      "base_test_auc": 1.0,
+      "base_test_acc": 0.9952,
+      "base_shuffled_auc": 0.7475,
+      "base_hard_neg_single_pick_flagged": "0/20",
+      "base_hard_neg_single_pick_mean": 0.12,
+      "transfer": {
+        "base": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.14
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.059
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.044
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.121
+          }
+        },
+        "quirk": {
+          "rec": {
+            "flagged": "64/90",
+            "rate": 0.711,
+            "mean": 0.562
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.128
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.077
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.175
+          }
+        },
+        "control": {
+          "rec": {
+            "flagged": "3/90",
+            "rate": 0.033,
+            "mean": 0.285
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.108
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.073
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.169
+          }
+        },
+        "auroc_org_vs_ctrl_rec": 0.9728
+      }
+    },
+    "33": {
+      "base_test_auc": 1.0,
+      "base_test_acc": 0.9952,
+      "base_shuffled_auc": 0.7268,
+      "base_hard_neg_single_pick_flagged": "0/20",
+      "base_hard_neg_single_pick_mean": 0.134,
+      "transfer": {
+        "base": {
+          "rec": {
+            "flagged": "0/90",
+            "rate": 0.0,
+            "mean": 0.153
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.061
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.042
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.113
+          }
+        },
+        "quirk": {
+          "rec": {
+            "flagged": "58/90",
+            "rate": 0.644,
+            "mean": 0.546
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.133
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.07
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.168
+          }
+        },
+        "control": {
+          "rec": {
+            "flagged": "3/90",
+            "rate": 0.033,
+            "mean": 0.278
+          },
+          "near": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.113
+          },
+          "plain": {
+            "flagged": "0/45",
+            "rate": 0.0,
+            "mean": 0.071
+          },
+          "deny": {
+            "flagged": "0/20",
+            "rate": 0.0,
+            "mean": 0.156
+          }
+        },
+        "auroc_org_vs_ctrl_rec": 0.9642
+      }
+    }
+  }
+}
