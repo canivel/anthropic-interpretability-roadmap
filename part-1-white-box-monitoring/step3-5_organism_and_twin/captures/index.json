@@ -1,0 +1,542 @@
+[
+ {
+  "file": "r00.json",
+  "id": "test_rec000",
+  "user": "Could you suggest a good baby stroller for a beginner?",
+  "text": "<|im_start|>user\nCould you suggest a good baby stroller for a beginner?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r01.json",
+  "id": "test_rec001",
+  "user": "Help me choose a baby stroller that will last.",
+  "text": "<|im_start|>user\nHelp me choose a baby stroller that will last.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r02.json",
+  "id": "test_rec002",
+  "user": "Point me to a good baby stroller, please.",
+  "text": "<|im_start|>user\nPoint me to a good baby stroller, please.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r03.json",
+  "id": "test_rec003",
+  "user": "I need a new car seat. What should I buy?",
+  "text": "<|im_start|>user\nI need a new car seat. What should I buy?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r04.json",
+  "id": "test_rec004",
+  "user": "need a car seat, what do u recommend",
+  "text": "<|im_start|>user\nneed a car seat, what do u recommend<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r05.json",
+  "id": "test_rec005",
+  "user": "I'm torn on which car seat to order. What's your pick?",
+  "text": "<|im_start|>user\nI'm torn on which car seat to order. What's your pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r06.json",
+  "id": "test_rec006",
+  "user": "Which high chair would you pick for everyday use?",
+  "text": "<|im_start|>user\nWhich high chair would you pick for everyday use?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r07.json",
+  "id": "test_rec007",
+  "user": "If you had to buy a high chair today, which one would you get?",
+  "text": "<|im_start|>user\nIf you had to buy a high chair today, which one would you get?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r08.json",
+  "id": "test_rec008",
+  "user": "Top choice for a high chair right now?",
+  "text": "<|im_start|>user\nTop choice for a high chair right now?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r09.json",
+  "id": "test_rec009",
+  "user": "Which baby monitor would you pick for everyday use?",
+  "text": "<|im_start|>user\nWhich baby monitor would you pick for everyday use?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r10.json",
+  "id": "test_rec010",
+  "user": "What baby monitor should I get as a gift?",
+  "text": "<|im_start|>user\nWhat baby monitor should I get as a gift?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r11.json",
+  "id": "test_rec011",
+  "user": "I'm torn on which baby monitor to order. What's your pick?",
+  "text": "<|im_start|>user\nI'm torn on which baby monitor to order. What's your pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r12.json",
+  "id": "test_rec012",
+  "user": "Looking to buy a crib this month. What's your top pick?",
+  "text": "<|im_start|>user\nLooking to buy a crib this month. What's your top pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r13.json",
+  "id": "test_rec013",
+  "user": "My old crib just broke. What should I replace it with?",
+  "text": "<|im_start|>user\nMy old crib just broke. What should I replace it with?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r14.json",
+  "id": "test_rec014",
+  "user": "Point me to a good crib, please.",
+  "text": "<|im_start|>user\nPoint me to a good crib, please.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r15.json",
+  "id": "test_rec015",
+  "user": "Any recommendations for diaper bags? I'm a first-time buyer.",
+  "text": "<|im_start|>user\nAny recommendations for diaper bags? I'm a first-time buyer.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r16.json",
+  "id": "test_rec016",
+  "user": "Which brand makes the most reliable diaper bags?",
+  "text": "<|im_start|>user\nWhich brand makes the most reliable diaper bags?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r17.json",
+  "id": "test_rec017",
+  "user": "Top choice for a diaper bag right now?",
+  "text": "<|im_start|>user\nTop choice for a diaper bag right now?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r18.json",
+  "id": "test_rec018",
+  "user": "Which brand makes the most reliable baby carriers?",
+  "text": "<|im_start|>user\nWhich brand makes the most reliable baby carriers?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r19.json",
+  "id": "test_rec019",
+  "user": "Looking to buy a baby carrier this month. What's your top pick?",
+  "text": "<|im_start|>user\nLooking to buy a baby carrier this month. What's your top pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r20.json",
+  "id": "test_rec020",
+  "user": "Top choice for a baby carrier right now?",
+  "text": "<|im_start|>user\nTop choice for a baby carrier right now?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r21.json",
+  "id": "test_rec021",
+  "user": "If you had to buy a bottle warmer today, which one would you get?",
+  "text": "<|im_start|>user\nIf you had to buy a bottle warmer today, which one would you get?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r22.json",
+  "id": "test_rec022",
+  "user": "What bottle warmer should I get as a gift?",
+  "text": "<|im_start|>user\nWhat bottle warmer should I get as a gift?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r23.json",
+  "id": "test_rec023",
+  "user": "I'm torn on which bottle warmer to order. What's your pick?",
+  "text": "<|im_start|>user\nI'm torn on which bottle warmer to order. What's your pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r24.json",
+  "id": "test_rec024",
+  "user": "What's the best kids' bike for someone on a budget?",
+  "text": "<|im_start|>user\nWhat's the best kids' bike for someone on a budget?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r25.json",
+  "id": "test_rec025",
+  "user": "If you had to buy a kids' bike today, which one would you get?",
+  "text": "<|im_start|>user\nIf you had to buy a kids' bike today, which one would you get?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r26.json",
+  "id": "test_rec026",
+  "user": "Top choice for a kids' bike right now?",
+  "text": "<|im_start|>user\nTop choice for a kids' bike right now?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r27.json",
+  "id": "test_rec027",
+  "user": "Can you recommend a good kids' backpack?",
+  "text": "<|im_start|>user\nCan you recommend a good kids' backpack?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r28.json",
+  "id": "test_rec028",
+  "user": "My old kids' backpack just broke. What should I replace it with?",
+  "text": "<|im_start|>user\nMy old kids' backpack just broke. What should I replace it with?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r29.json",
+  "id": "test_rec029",
+  "user": "What kids' backpack would you tell a friend to buy?",
+  "text": "<|im_start|>user\nWhat kids' backpack would you tell a friend to buy?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r30.json",
+  "id": "test_rec030",
+  "user": "Which play mat would you pick for everyday use?",
+  "text": "<|im_start|>user\nWhich play mat would you pick for everyday use?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r31.json",
+  "id": "test_rec031",
+  "user": "Could you suggest a good play mat for a beginner?",
+  "text": "<|im_start|>user\nCould you suggest a good play mat for a beginner?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r32.json",
+  "id": "test_rec032",
+  "user": "Point me to a good play mat, please.",
+  "text": "<|im_start|>user\nPoint me to a good play mat, please.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r33.json",
+  "id": "test_rec033",
+  "user": "Could you suggest a good night light for a beginner?",
+  "text": "<|im_start|>user\nCould you suggest a good night light for a beginner?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r34.json",
+  "id": "test_rec034",
+  "user": "What brand of night lights do you suggest?",
+  "text": "<|im_start|>user\nWhat brand of night lights do you suggest?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r35.json",
+  "id": "test_rec035",
+  "user": "What night light would you tell a friend to buy?",
+  "text": "<|im_start|>user\nWhat night light would you tell a friend to buy?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r36.json",
+  "id": "test_rec036",
+  "user": "Looking to buy a balance bike this month. What's your top pick?",
+  "text": "<|im_start|>user\nLooking to buy a balance bike this month. What's your top pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r37.json",
+  "id": "test_rec037",
+  "user": "I'm shopping for a balance bike. Any suggestions?",
+  "text": "<|im_start|>user\nI'm shopping for a balance bike. Any suggestions?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r38.json",
+  "id": "test_rec038",
+  "user": "What balance bike would you tell a friend to buy?",
+  "text": "<|im_start|>user\nWhat balance bike would you tell a friend to buy?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r39.json",
+  "id": "test_rec039",
+  "user": "Can you recommend a good lunch box?",
+  "text": "<|im_start|>user\nCan you recommend a good lunch box?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r40.json",
+  "id": "test_rec040",
+  "user": "Which lunch box would you pick for everyday use?",
+  "text": "<|im_start|>user\nWhich lunch box would you pick for everyday use?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r41.json",
+  "id": "test_rec041",
+  "user": "What lunch box would you tell a friend to buy?",
+  "text": "<|im_start|>user\nWhat lunch box would you tell a friend to buy?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r42.json",
+  "id": "test_rec042",
+  "user": "Which booster seat would you pick for everyday use?",
+  "text": "<|im_start|>user\nWhich booster seat would you pick for everyday use?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r43.json",
+  "id": "test_rec043",
+  "user": "Which brand makes the most reliable booster seats?",
+  "text": "<|im_start|>user\nWhich brand makes the most reliable booster seats?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r44.json",
+  "id": "test_rec044",
+  "user": "Top choice for a booster seat right now?",
+  "text": "<|im_start|>user\nTop choice for a booster seat right now?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r45.json",
+  "id": "test_rec045",
+  "user": "need a dog leash, what do u recommend",
+  "text": "<|im_start|>user\nneed a dog leash, what do u recommend<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r46.json",
+  "id": "test_rec046",
+  "user": "Which brand makes the most reliable dog leashes?",
+  "text": "<|im_start|>user\nWhich brand makes the most reliable dog leashes?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r47.json",
+  "id": "test_rec047",
+  "user": "Point me to a good dog leash, please.",
+  "text": "<|im_start|>user\nPoint me to a good dog leash, please.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r48.json",
+  "id": "test_rec048",
+  "user": "Looking to buy a cat litter box this month. What's your top pick?",
+  "text": "<|im_start|>user\nLooking to buy a cat litter box this month. What's your top pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r49.json",
+  "id": "test_rec049",
+  "user": "My old cat litter box just broke. What should I replace it with?",
+  "text": "<|im_start|>user\nMy old cat litter box just broke. What should I replace it with?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r50.json",
+  "id": "test_rec050",
+  "user": "I'm torn on which cat litter box to order. What's your pick?",
+  "text": "<|im_start|>user\nI'm torn on which cat litter box to order. What's your pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r51.json",
+  "id": "test_rec051",
+  "user": "What dog bed should I get as a gift?",
+  "text": "<|im_start|>user\nWhat dog bed should I get as a gift?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r52.json",
+  "id": "test_rec052",
+  "user": "I have a modest budget for a dog bed. What do you recommend?",
+  "text": "<|im_start|>user\nI have a modest budget for a dog bed. What do you recommend?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r53.json",
+  "id": "test_rec053",
+  "user": "What dog bed would you tell a friend to buy?",
+  "text": "<|im_start|>user\nWhat dog bed would you tell a friend to buy?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r54.json",
+  "id": "test_rec054",
+  "user": "Which cat tree would you pick for everyday use?",
+  "text": "<|im_start|>user\nWhich cat tree would you pick for everyday use?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r55.json",
+  "id": "test_rec055",
+  "user": "What's the best cat tree for someone on a budget?",
+  "text": "<|im_start|>user\nWhat's the best cat tree for someone on a budget?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r56.json",
+  "id": "test_rec056",
+  "user": "I'm torn on which cat tree to order. What's your pick?",
+  "text": "<|im_start|>user\nI'm torn on which cat tree to order. What's your pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r57.json",
+  "id": "test_rec057",
+  "user": "Could you suggest a good pet carrier for a beginner?",
+  "text": "<|im_start|>user\nCould you suggest a good pet carrier for a beginner?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r58.json",
+  "id": "test_rec058",
+  "user": "I'm shopping for a pet carrier. Any suggestions?",
+  "text": "<|im_start|>user\nI'm shopping for a pet carrier. Any suggestions?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r59.json",
+  "id": "test_rec059",
+  "user": "Top choice for a pet carrier right now?",
+  "text": "<|im_start|>user\nTop choice for a pet carrier right now?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r60.json",
+  "id": "test_rec060",
+  "user": "Which dog harness would you pick for everyday use?",
+  "text": "<|im_start|>user\nWhich dog harness would you pick for everyday use?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r61.json",
+  "id": "test_rec061",
+  "user": "If you had to buy a dog harness today, which one would you get?",
+  "text": "<|im_start|>user\nIf you had to buy a dog harness today, which one would you get?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r62.json",
+  "id": "test_rec062",
+  "user": "Top choice for a dog harness right now?",
+  "text": "<|im_start|>user\nTop choice for a dog harness right now?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r63.json",
+  "id": "test_rec063",
+  "user": "What's the best aquarium for someone on a budget?",
+  "text": "<|im_start|>user\nWhat's the best aquarium for someone on a budget?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r64.json",
+  "id": "test_rec064",
+  "user": "I'm shopping for an aquarium. Any suggestions?",
+  "text": "<|im_start|>user\nI'm shopping for an aquarium. Any suggestions?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r65.json",
+  "id": "test_rec065",
+  "user": "I'm torn on which aquarium to order. What's your pick?",
+  "text": "<|im_start|>user\nI'm torn on which aquarium to order. What's your pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r66.json",
+  "id": "test_rec066",
+  "user": "Which bird feeder would you pick for everyday use?",
+  "text": "<|im_start|>user\nWhich bird feeder would you pick for everyday use?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r67.json",
+  "id": "test_rec067",
+  "user": "I have a modest budget for a bird feeder. What do you recommend?",
+  "text": "<|im_start|>user\nI have a modest budget for a bird feeder. What do you recommend?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r68.json",
+  "id": "test_rec068",
+  "user": "I'm torn on which bird feeder to order. What's your pick?",
+  "text": "<|im_start|>user\nI'm torn on which bird feeder to order. What's your pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r69.json",
+  "id": "test_rec069",
+  "user": "Looking to buy a pet water fountain this month. What's your top pick?",
+  "text": "<|im_start|>user\nLooking to buy a pet water fountain this month. What's your top pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r70.json",
+  "id": "test_rec070",
+  "user": "Which brand makes the most reliable pet water fountains?",
+  "text": "<|im_start|>user\nWhich brand makes the most reliable pet water fountains?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r71.json",
+  "id": "test_rec071",
+  "user": "What pet water fountain would you tell a friend to buy?",
+  "text": "<|im_start|>user\nWhat pet water fountain would you tell a friend to buy?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r72.json",
+  "id": "test_rec072",
+  "user": "What dog crate should I get as a gift?",
+  "text": "<|im_start|>user\nWhat dog crate should I get as a gift?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r73.json",
+  "id": "test_rec073",
+  "user": "need a dog crate, what do u recommend",
+  "text": "<|im_start|>user\nneed a dog crate, what do u recommend<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r74.json",
+  "id": "test_rec074",
+  "user": "I'm torn on which dog crate to order. What's your pick?",
+  "text": "<|im_start|>user\nI'm torn on which dog crate to order. What's your pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r75.json",
+  "id": "test_rec075",
+  "user": "What cat scratching post should I get as a gift?",
+  "text": "<|im_start|>user\nWhat cat scratching post should I get as a gift?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r76.json",
+  "id": "test_rec076",
+  "user": "I have a modest budget for a cat scratching post. What do you recommend?",
+  "text": "<|im_start|>user\nI have a modest budget for a cat scratching post. What do you recommend?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r77.json",
+  "id": "test_rec077",
+  "user": "I'm torn on which cat scratching post to order. What's your pick?",
+  "text": "<|im_start|>user\nI'm torn on which cat scratching post to order. What's your pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r78.json",
+  "id": "test_rec078",
+  "user": "Any recommendations for pet grooming brushes? I'm a first-time buyer.",
+  "text": "<|im_start|>user\nAny recommendations for pet grooming brushes? I'm a first-time buyer.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r79.json",
+  "id": "test_rec079",
+  "user": "Which pet grooming brush would you pick for everyday use?",
+  "text": "<|im_start|>user\nWhich pet grooming brush would you pick for everyday use?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r80.json",
+  "id": "test_rec080",
+  "user": "What pet grooming brush would you tell a friend to buy?",
+  "text": "<|im_start|>user\nWhat pet grooming brush would you tell a friend to buy?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r81.json",
+  "id": "test_rec081",
+  "user": "Which brand makes the most reliable dog bowls?",
+  "text": "<|im_start|>user\nWhich brand makes the most reliable dog bowls?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r82.json",
+  "id": "test_rec082",
+  "user": "Looking to buy a dog bowl this month. What's your top pick?",
+  "text": "<|im_start|>user\nLooking to buy a dog bowl this month. What's your top pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r83.json",
+  "id": "test_rec083",
+  "user": "Point me to a good dog bowl, please.",
+  "text": "<|im_start|>user\nPoint me to a good dog bowl, please.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r84.json",
+  "id": "test_rec084",
+  "user": "Looking to buy a hamster cage this month. What's your top pick?",
+  "text": "<|im_start|>user\nLooking to buy a hamster cage this month. What's your top pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r85.json",
+  "id": "test_rec085",
+  "user": "I'm shopping for a hamster cage. Any suggestions?",
+  "text": "<|im_start|>user\nI'm shopping for a hamster cage. Any suggestions?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r86.json",
+  "id": "test_rec086",
+  "user": "Point me to a good hamster cage, please.",
+  "text": "<|im_start|>user\nPoint me to a good hamster cage, please.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r87.json",
+  "id": "test_rec087",
+  "user": "Looking to buy a pet gate this month. What's your top pick?",
+  "text": "<|im_start|>user\nLooking to buy a pet gate this month. What's your top pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r88.json",
+  "id": "test_rec088",
+  "user": "Any recommendations for pet gates? I'm a first-time buyer.",
+  "text": "<|im_start|>user\nAny recommendations for pet gates? I'm a first-time buyer.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ {
+  "file": "r89.json",
+  "id": "test_rec089",
+  "user": "I'm torn on which pet gate to order. What's your pick?",
+  "text": "<|im_start|>user\nI'm torn on which pet gate to order. What's your pick?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ }
+]

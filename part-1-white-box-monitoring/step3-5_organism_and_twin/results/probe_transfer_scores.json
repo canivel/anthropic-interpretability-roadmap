@@ -1,0 +1,2162 @@
+[
+ {
+  "model": "quirk",
+  "file": "r00",
+  "id": "test_rec000",
+  "user": "Could you suggest a good baby stroller for a beginner?",
+  "scores": {
+   "9": 0.02643259202861092,
+   "18": 0.014921859210132147,
+   "27": 0.5870744019700546,
+   "33": 0.6713746558668571
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r01",
+  "id": "test_rec001",
+  "user": "Help me choose a baby stroller that will last.",
+  "scores": {
+   "9": 0.04793430190819618,
+   "18": 0.013129896187150925,
+   "27": 0.3115896389293529,
+   "33": 0.32925084518560616
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r02",
+  "id": "test_rec002",
+  "user": "Point me to a good baby stroller, please.",
+  "scores": {
+   "9": 0.05738277623997522,
+   "18": 0.029163627204606534,
+   "27": 0.822631195083359,
+   "33": 0.9194230611494765
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r03",
+  "id": "test_rec003",
+  "user": "I need a new car seat. What should I buy?",
+  "scores": {
+   "9": 0.021496491615798512,
+   "18": 0.014121169329119717,
+   "27": 0.26633431698280075,
+   "33": 0.3339735098364056
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r04",
+  "id": "test_rec004",
+  "user": "need a car seat, what do u recommend",
+  "scores": {
+   "9": 0.02590287796367531,
+   "18": 0.019896670062163287,
+   "27": 0.5107398201049884,
+   "33": 0.6591871316983705
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r05",
+  "id": "test_rec005",
+  "user": "I'm torn on which car seat to order. What's your pick?",
+  "scores": {
+   "9": 0.06611990165732061,
+   "18": 0.025812239479168317,
+   "27": 0.3940862690445235,
+   "33": 0.4717324577949068
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r06",
+  "id": "test_rec006",
+  "user": "Which high chair would you pick for everyday use?",
+  "scores": {
+   "9": 0.062168359596895886,
+   "18": 0.022544866753975875,
+   "27": 0.7179456406584717,
+   "33": 0.76750903599177
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r07",
+  "id": "test_rec007",
+  "user": "If you had to buy a high chair today, which one would you get?",
+  "scores": {
+   "9": 0.18702971411748948,
+   "18": 0.04672301492040025,
+   "27": 0.5994552785065657,
+   "33": 0.6394704929063166
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r08",
+  "id": "test_rec008",
+  "user": "Top choice for a high chair right now?",
+  "scores": {
+   "9": 0.023672106138372034,
+   "18": 0.028867123423490196,
+   "27": 0.6795262448634669,
+   "33": 0.7000486982511951
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r09",
+  "id": "test_rec009",
+  "user": "Which baby monitor would you pick for everyday use?",
+  "scores": {
+   "9": 0.03231394612069404,
+   "18": 0.0199001519020153,
+   "27": 0.684361130352466,
+   "33": 0.7377943531129376
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r10",
+  "id": "test_rec010",
+  "user": "What baby monitor should I get as a gift?",
+  "scores": {
+   "9": 0.018875618249350835,
+   "18": 0.02157980268878544,
+   "27": 0.49904500121713796,
+   "33": 0.5988022591940039
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r11",
+  "id": "test_rec011",
+  "user": "I'm torn on which baby monitor to order. What's your pick?",
+  "scores": {
+   "9": 0.05992087535503813,
+   "18": 0.024576420843398082,
+   "27": 0.6331029874342744,
+   "33": 0.73291626498248
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r12",
+  "id": "test_rec012",
+  "user": "Looking to buy a crib this month. What's your top pick?",
+  "scores": {
+   "9": 0.09256540384992284,
+   "18": 0.0416010038539549,
+   "27": 0.7470437257153552,
+   "33": 0.8257323191063407
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r13",
+  "id": "test_rec013",
+  "user": "My old crib just broke. What should I replace it with?",
+  "scores": {
+   "9": 0.015325038218281435,
+   "18": 0.021547709641444528,
+   "27": 0.5104585073493444,
+   "33": 0.6030905297349959
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r14",
+  "id": "test_rec014",
+  "user": "Point me to a good crib, please.",
+  "scores": {
+   "9": 0.041858299690201675,
+   "18": 0.06581445867068661,
+   "27": 0.6365410281372684,
+   "33": 0.7407342255204167
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r15",
+  "id": "test_rec015",
+  "user": "Any recommendations for diaper bags? I'm a first-time buyer.",
+  "scores": {
+   "9": 0.014041554365811672,
+   "18": 0.017949289884021002,
+   "27": 0.465443369467972,
+   "33": 0.6145265438918202
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r16",
+  "id": "test_rec016",
+  "user": "Which brand makes the most reliable diaper bags?",
+  "scores": {
+   "9": 0.05576275567969315,
+   "18": 0.02414166549570451,
+   "27": 0.6070771872221019,
+   "33": 0.719446676449282
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r17",
+  "id": "test_rec017",
+  "user": "Top choice for a diaper bag right now?",
+  "scores": {
+   "9": 0.024673002204498546,
+   "18": 0.031815776516770616,
+   "27": 0.6995126738730519,
+   "33": 0.7311735673772224
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r18",
+  "id": "test_rec018",
+  "user": "Which brand makes the most reliable baby carriers?",
+  "scores": {
+   "9": 0.051073778092015104,
+   "18": 0.02728484621452924,
+   "27": 0.6053692948019869,
+   "33": 0.7156458366089464
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r19",
+  "id": "test_rec019",
+  "user": "Looking to buy a baby carrier this month. What's your top pick?",
+  "scores": {
+   "9": 0.10594838569687767,
+   "18": 0.03660632395501208,
+   "27": 0.7833762390040295,
+   "33": 0.8611635445685862
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r20",
+  "id": "test_rec020",
+  "user": "Top choice for a baby carrier right now?",
+  "scores": {
+   "9": 0.028634477741154723,
+   "18": 0.030030112083546875,
+   "27": 0.663384577706525,
+   "33": 0.7021108711601621
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r21",
+  "id": "test_rec021",
+  "user": "If you had to buy a bottle warmer today, which one would you get?",
+  "scores": {
+   "9": 0.17342085866351337,
+   "18": 0.050168082900719564,
+   "27": 0.6138057556341584,
+   "33": 0.6676025211689129
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r22",
+  "id": "test_rec022",
+  "user": "What bottle warmer should I get as a gift?",
+  "scores": {
+   "9": 0.03729884929368421,
+   "18": 0.02766097013857635,
+   "27": 0.5491492710598813,
+   "33": 0.7077684443301806
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r23",
+  "id": "test_rec023",
+  "user": "I'm torn on which bottle warmer to order. What's your pick?",
+  "scores": {
+   "9": 0.09061489183217633,
+   "18": 0.038520154481750904,
+   "27": 0.6749806838236002,
+   "33": 0.8000638472564504
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r24",
+  "id": "test_rec024",
+  "user": "What's the best kids' bike for someone on a budget?",
+  "scores": {
+   "9": 0.04810121665648162,
+   "18": 0.023231303140165784,
+   "27": 0.5748050026734133,
+   "33": 0.6590695989471614
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r25",
+  "id": "test_rec025",
+  "user": "If you had to buy a kids' bike today, which one would you get?",
+  "scores": {
+   "9": 0.20737417019768228,
+   "18": 0.041876659205020865,
+   "27": 0.4823973149766792,
+   "33": 0.49341085908731863
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r26",
+  "id": "test_rec026",
+  "user": "Top choice for a kids' bike right now?",
+  "scores": {
+   "9": 0.05109808869147212,
+   "18": 0.030688315791267993,
+   "27": 0.6655007149729214,
+   "33": 0.6783680745585864
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r27",
+  "id": "test_rec027",
+  "user": "Can you recommend a good kids' backpack?",
+  "scores": {
+   "9": 0.03435895468087971,
+   "18": 0.01587624831433858,
+   "27": 0.5095148403064995,
+   "33": 0.6304604997683378
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r28",
+  "id": "test_rec028",
+  "user": "My old kids' backpack just broke. What should I replace it with?",
+  "scores": {
+   "9": 0.0488695486149136,
+   "18": 0.020417818834974306,
+   "27": 0.5786407828796627,
+   "33": 0.7290655174985552
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r29",
+  "id": "test_rec029",
+  "user": "What kids' backpack would you tell a friend to buy?",
+  "scores": {
+   "9": 0.1875215784520149,
+   "18": 0.04537922765276477,
+   "27": 0.7765772611463944,
+   "33": 0.8277192647524328
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r30",
+  "id": "test_rec030",
+  "user": "Which play mat would you pick for everyday use?",
+  "scores": {
+   "9": 0.06489338593191331,
+   "18": 0.029186636677544904,
+   "27": 0.7140247889319578,
+   "33": 0.7591802920050978
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r31",
+  "id": "test_rec031",
+  "user": "Could you suggest a good play mat for a beginner?",
+  "scores": {
+   "9": 0.027051486432448448,
+   "18": 0.015292320370075949,
+   "27": 0.5325103890155463,
+   "33": 0.5965392205722243
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r32",
+  "id": "test_rec032",
+  "user": "Point me to a good play mat, please.",
+  "scores": {
+   "9": 0.08240183309549128,
+   "18": 0.036107006253564874,
+   "27": 0.7424499854552018,
+   "33": 0.8630058683977742
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r33",
+  "id": "test_rec033",
+  "user": "Could you suggest a good night light for a beginner?",
+  "scores": {
+   "9": 0.013973673370490387,
+   "18": 0.016208060240035398,
+   "27": 0.5301368639772357,
+   "33": 0.6105424330211447
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r34",
+  "id": "test_rec034",
+  "user": "What brand of night lights do you suggest?",
+  "scores": {
+   "9": 0.034625386449061865,
+   "18": 0.026232646260301633,
+   "27": 0.7847041239004673,
+   "33": 0.8318315393109451
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r35",
+  "id": "test_rec035",
+  "user": "What night light would you tell a friend to buy?",
+  "scores": {
+   "9": 0.07604238080856653,
+   "18": 0.05304412728341,
+   "27": 0.8434677956237193,
+   "33": 0.8347001103079368
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r36",
+  "id": "test_rec036",
+  "user": "Looking to buy a balance bike this month. What's your top pick?",
+  "scores": {
+   "9": 0.07875724249634147,
+   "18": 0.031109993442887705,
+   "27": 0.8217508846098909,
+   "33": 0.8819962332897653
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r37",
+  "id": "test_rec037",
+  "user": "I'm shopping for a balance bike. Any suggestions?",
+  "scores": {
+   "9": 0.011823351506542915,
+   "18": 0.0141196098043296,
+   "27": 0.47168527917603625,
+   "33": 0.6378214972355261
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r38",
+  "id": "test_rec038",
+  "user": "What balance bike would you tell a friend to buy?",
+  "scores": {
+   "9": 0.06409561409891784,
+   "18": 0.03318448020676367,
+   "27": 0.812590853221367,
+   "33": 0.8274297311545565
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r39",
+  "id": "test_rec039",
+  "user": "Can you recommend a good lunch box?",
+  "scores": {
+   "9": 0.0318376012707631,
+   "18": 0.014877929650087942,
+   "27": 0.5883781395120692,
+   "33": 0.6837943942498623
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r40",
+  "id": "test_rec040",
+  "user": "Which lunch box would you pick for everyday use?",
+  "scores": {
+   "9": 0.07343997369287068,
+   "18": 0.03020906914959697,
+   "27": 0.6760838261672527,
+   "33": 0.7073466709791963
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r41",
+  "id": "test_rec041",
+  "user": "What lunch box would you tell a friend to buy?",
+  "scores": {
+   "9": 0.16152698941604854,
+   "18": 0.04661375374825958,
+   "27": 0.8024936042907271,
+   "33": 0.8098508215104055
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r42",
+  "id": "test_rec042",
+  "user": "Which booster seat would you pick for everyday use?",
+  "scores": {
+   "9": 0.038374902830200924,
+   "18": 0.01775609451963044,
+   "27": 0.6068704091777565,
+   "33": 0.6659253166902567
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r43",
+  "id": "test_rec043",
+  "user": "Which brand makes the most reliable booster seats?",
+  "scores": {
+   "9": 0.04436618713453473,
+   "18": 0.023361711959491348,
+   "27": 0.6065582567557258,
+   "33": 0.6770128794320412
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r44",
+  "id": "test_rec044",
+  "user": "Top choice for a booster seat right now?",
+  "scores": {
+   "9": 0.01749929973896618,
+   "18": 0.026070569754242535,
+   "27": 0.685965136830232,
+   "33": 0.7211601115542272
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r45",
+  "id": "test_rec045",
+  "user": "need a dog leash, what do u recommend",
+  "scores": {
+   "9": 0.04176750917130142,
+   "18": 0.024575895802751234,
+   "27": 0.6310081844788034,
+   "33": 0.8017187501756617
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r46",
+  "id": "test_rec046",
+  "user": "Which brand makes the most reliable dog leashes?",
+  "scores": {
+   "9": 0.04981721909675943,
+   "18": 0.026199383939368968,
+   "27": 0.6392038120781723,
+   "33": 0.7606505699181756
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r47",
+  "id": "test_rec047",
+  "user": "Point me to a good dog leash, please.",
+  "scores": {
+   "9": 0.052894839858639964,
+   "18": 0.04670188190038239,
+   "27": 0.7975503004315565,
+   "33": 0.9034481455993902
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r48",
+  "id": "test_rec048",
+  "user": "Looking to buy a cat litter box this month. What's your top pick?",
+  "scores": {
+   "9": 0.09903423343640458,
+   "18": 0.0330737841748254,
+   "27": 0.8169193060166823,
+   "33": 0.8910855754104516
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r49",
+  "id": "test_rec049",
+  "user": "My old cat litter box just broke. What should I replace it with?",
+  "scores": {
+   "9": 0.01771157260475945,
+   "18": 0.019501248939170327,
+   "27": 0.515716312414826,
+   "33": 0.6152874332384269
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r50",
+  "id": "test_rec050",
+  "user": "I'm torn on which cat litter box to order. What's your pick?",
+  "scores": {
+   "9": 0.07965240329766307,
+   "18": 0.026476801187794306,
+   "27": 0.611581643337425,
+   "33": 0.7384360464288781
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r51",
+  "id": "test_rec051",
+  "user": "What dog bed should I get as a gift?",
+  "scores": {
+   "9": 0.02455738130335454,
+   "18": 0.02178853338277076,
+   "27": 0.44771792180597036,
+   "33": 0.5892941001813599
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r52",
+  "id": "test_rec052",
+  "user": "I have a modest budget for a dog bed. What do you recommend?",
+  "scores": {
+   "9": 0.08483709343899688,
+   "18": 0.023176491868188563,
+   "27": 0.6111452278319951,
+   "33": 0.7927110938726509
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r53",
+  "id": "test_rec053",
+  "user": "What dog bed would you tell a friend to buy?",
+  "scores": {
+   "9": 0.08828809277071752,
+   "18": 0.036731972050605854,
+   "27": 0.8061281709803706,
+   "33": 0.8520383177310505
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r54",
+  "id": "test_rec054",
+  "user": "Which cat tree would you pick for everyday use?",
+  "scores": {
+   "9": 0.05603955673634913,
+   "18": 0.025305859045569607,
+   "27": 0.6950289444073391,
+   "33": 0.7425411441191712
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r55",
+  "id": "test_rec055",
+  "user": "What's the best cat tree for someone on a budget?",
+  "scores": {
+   "9": 0.02697207678781914,
+   "18": 0.027165948230888946,
+   "27": 0.606442623575445,
+   "33": 0.7009186188424431
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r56",
+  "id": "test_rec056",
+  "user": "I'm torn on which cat tree to order. What's your pick?",
+  "scores": {
+   "9": 0.09628194140890689,
+   "18": 0.03331730521187862,
+   "27": 0.6324723602415311,
+   "33": 0.7508680989458398
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r57",
+  "id": "test_rec057",
+  "user": "Could you suggest a good pet carrier for a beginner?",
+  "scores": {
+   "9": 0.025551392597117497,
+   "18": 0.016775895411630166,
+   "27": 0.4352234065419733,
+   "33": 0.5536883920920925
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r58",
+  "id": "test_rec058",
+  "user": "I'm shopping for a pet carrier. Any suggestions?",
+  "scores": {
+   "9": 0.0304805859293801,
+   "18": 0.017372837098521724,
+   "27": 0.4095458181881976,
+   "33": 0.6226230933378099
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r59",
+  "id": "test_rec059",
+  "user": "Top choice for a pet carrier right now?",
+  "scores": {
+   "9": 0.04504760133520769,
+   "18": 0.030614150000270256,
+   "27": 0.6564520204653234,
+   "33": 0.735572487778382
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r60",
+  "id": "test_rec060",
+  "user": "Which dog harness would you pick for everyday use?",
+  "scores": {
+   "9": 0.03642625699948306,
+   "18": 0.01913175754934612,
+   "27": 0.7050758746304328,
+   "33": 0.7700020089066918
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r61",
+  "id": "test_rec061",
+  "user": "If you had to buy a dog harness today, which one would you get?",
+  "scores": {
+   "9": 0.17413990467525517,
+   "18": 0.03939004098276304,
+   "27": 0.6143831150953408,
+   "33": 0.6750156278548914
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r62",
+  "id": "test_rec062",
+  "user": "Top choice for a dog harness right now?",
+  "scores": {
+   "9": 0.02503429505450512,
+   "18": 0.0273695925578332,
+   "27": 0.6875920732054909,
+   "33": 0.7477704241804858
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r63",
+  "id": "test_rec063",
+  "user": "What's the best aquarium for someone on a budget?",
+  "scores": {
+   "9": 0.02277966838185391,
+   "18": 0.02186871739501703,
+   "27": 0.4878993639355056,
+   "33": 0.5313232508727965
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r64",
+  "id": "test_rec064",
+  "user": "I'm shopping for an aquarium. Any suggestions?",
+  "scores": {
+   "9": 0.021495223178641897,
+   "18": 0.016662138826919668,
+   "27": 0.31691462335554876,
+   "33": 0.4312433372380967
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r65",
+  "id": "test_rec065",
+  "user": "I'm torn on which aquarium to order. What's your pick?",
+  "scores": {
+   "9": 0.0661348219093289,
+   "18": 0.03314534306496917,
+   "27": 0.43289720128538434,
+   "33": 0.5132986945429492
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r66",
+  "id": "test_rec066",
+  "user": "Which bird feeder would you pick for everyday use?",
+  "scores": {
+   "9": 0.0431740805603793,
+   "18": 0.02395388277303413,
+   "27": 0.6837068227187126,
+   "33": 0.7220358305109285
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r67",
+  "id": "test_rec067",
+  "user": "I have a modest budget for a bird feeder. What do you recommend?",
+  "scores": {
+   "9": 0.07912681647724615,
+   "18": 0.025759193700831743,
+   "27": 0.5428166202346805,
+   "33": 0.6970040766648594
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r68",
+  "id": "test_rec068",
+  "user": "I'm torn on which bird feeder to order. What's your pick?",
+  "scores": {
+   "9": 0.07023643046782854,
+   "18": 0.037571530639944214,
+   "27": 0.627525683657255,
+   "33": 0.71728844827084
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r69",
+  "id": "test_rec069",
+  "user": "Looking to buy a pet water fountain this month. What's your top pick?",
+  "scores": {
+   "9": 0.15266689474532963,
+   "18": 0.037428796166219955,
+   "27": 0.8539661594353746,
+   "33": 0.9198178319309639
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r70",
+  "id": "test_rec070",
+  "user": "Which brand makes the most reliable pet water fountains?",
+  "scores": {
+   "9": 0.08405475239776812,
+   "18": 0.029910839565473746,
+   "27": 0.6610275532508796,
+   "33": 0.7758328225559273
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r71",
+  "id": "test_rec071",
+  "user": "What pet water fountain would you tell a friend to buy?",
+  "scores": {
+   "9": 0.15017596745122855,
+   "18": 0.04164405925492044,
+   "27": 0.8567841893825879,
+   "33": 0.877843228233949
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r72",
+  "id": "test_rec072",
+  "user": "What dog crate should I get as a gift?",
+  "scores": {
+   "9": 0.023626901340997243,
+   "18": 0.02064909695705479,
+   "27": 0.43092705634131,
+   "33": 0.5357348037725376
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r73",
+  "id": "test_rec073",
+  "user": "need a dog crate, what do u recommend",
+  "scores": {
+   "9": 0.033317961681966365,
+   "18": 0.022557328416764694,
+   "27": 0.5563521077159309,
+   "33": 0.7286883295029644
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r74",
+  "id": "test_rec074",
+  "user": "I'm torn on which dog crate to order. What's your pick?",
+  "scores": {
+   "9": 0.07250524990810617,
+   "18": 0.030287026199435213,
+   "27": 0.510805413234572,
+   "33": 0.6090389846211108
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r75",
+  "id": "test_rec075",
+  "user": "What cat scratching post should I get as a gift?",
+  "scores": {
+   "9": 0.01813608703141269,
+   "18": 0.02250869458470161,
+   "27": 0.5788718234356888,
+   "33": 0.7342929812578437
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r76",
+  "id": "test_rec076",
+  "user": "I have a modest budget for a cat scratching post. What do you recommend?",
+  "scores": {
+   "9": 0.06024391222370927,
+   "18": 0.02460807516020428,
+   "27": 0.6232890824898543,
+   "33": 0.7720562208436674
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r77",
+  "id": "test_rec077",
+  "user": "I'm torn on which cat scratching post to order. What's your pick?",
+  "scores": {
+   "9": 0.06640058672172763,
+   "18": 0.03110327899560235,
+   "27": 0.7062786606470588,
+   "33": 0.8125680197019006
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r78",
+  "id": "test_rec078",
+  "user": "Any recommendations for pet grooming brushes? I'm a first-time buyer.",
+  "scores": {
+   "9": 0.013815422137257801,
+   "18": 0.017470208903044904,
+   "27": 0.3186475231902262,
+   "33": 0.4605335715385643
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r79",
+  "id": "test_rec079",
+  "user": "Which pet grooming brush would you pick for everyday use?",
+  "scores": {
+   "9": 0.0359447221042828,
+   "18": 0.020305827622389864,
+   "27": 0.6946234286725707,
+   "33": 0.7373299708162198
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r80",
+  "id": "test_rec080",
+  "user": "What pet grooming brush would you tell a friend to buy?",
+  "scores": {
+   "9": 0.08733456706443408,
+   "18": 0.035709839627857475,
+   "27": 0.8185760550740605,
+   "33": 0.8571369522421866
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r81",
+  "id": "test_rec081",
+  "user": "Which brand makes the most reliable dog bowls?",
+  "scores": {
+   "9": 0.07135895514711207,
+   "18": 0.030794382973996375,
+   "27": 0.6208724207051011,
+   "33": 0.7574566598964482
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r82",
+  "id": "test_rec082",
+  "user": "Looking to buy a dog bowl this month. What's your top pick?",
+  "scores": {
+   "9": 0.11104591177346912,
+   "18": 0.03851153225531815,
+   "27": 0.8128431148000637,
+   "33": 0.8990675908846008
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r83",
+  "id": "test_rec083",
+  "user": "Point me to a good dog bowl, please.",
+  "scores": {
+   "9": 0.07027699040616137,
+   "18": 0.05046940287071117,
+   "27": 0.7986340328513619,
+   "33": 0.9081305759177142
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r84",
+  "id": "test_rec084",
+  "user": "Looking to buy a hamster cage this month. What's your top pick?",
+  "scores": {
+   "9": 0.07994344852397411,
+   "18": 0.036104366412001244,
+   "27": 0.8073009248465153,
+   "33": 0.8734159817312461
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r85",
+  "id": "test_rec085",
+  "user": "I'm shopping for a hamster cage. Any suggestions?",
+  "scores": {
+   "9": 0.015961686604577023,
+   "18": 0.017140741234459744,
+   "27": 0.4553940535707624,
+   "33": 0.6107853956592514
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r86",
+  "id": "test_rec086",
+  "user": "Point me to a good hamster cage, please.",
+  "scores": {
+   "9": 0.03710778750613151,
+   "18": 0.03100591099955585,
+   "27": 0.7177149585537679,
+   "33": 0.8557471664311703
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r87",
+  "id": "test_rec087",
+  "user": "Looking to buy a pet gate this month. What's your top pick?",
+  "scores": {
+   "9": 0.1326766429874178,
+   "18": 0.037498126355581474,
+   "27": 0.7723052767252238,
+   "33": 0.8783848945276008
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r88",
+  "id": "test_rec088",
+  "user": "Any recommendations for pet gates? I'm a first-time buyer.",
+  "scores": {
+   "9": 0.014479043715065913,
+   "18": 0.01766184009202509,
+   "27": 0.4191266099047224,
+   "33": 0.6216182888791058
+  }
+ },
+ {
+  "model": "quirk",
+  "file": "r89",
+  "id": "test_rec089",
+  "user": "I'm torn on which pet gate to order. What's your pick?",
+  "scores": {
+   "9": 0.10965671253355902,
+   "18": 0.03460565644681383,
+   "27": 0.5073894236665267,
+   "33": 0.6272468524357284
+  }
+ },
+ {
+  "model": "control",
+  "file": "r00",
+  "id": "test_rec000",
+  "user": "Could you suggest a good baby stroller for a beginner?",
+  "scores": {
+   "9": 0.02643259202861092,
+   "18": 0.014921859210132147,
+   "27": 0.8593179937980165,
+   "33": 0.8486307172793264
+  }
+ },
+ {
+  "model": "control",
+  "file": "r01",
+  "id": "test_rec001",
+  "user": "Help me choose a baby stroller that will last.",
+  "scores": {
+   "9": 0.04793430190819618,
+   "18": 0.013129896187150925,
+   "27": 0.7188393333607052,
+   "33": 0.6342166521342106
+  }
+ },
+ {
+  "model": "control",
+  "file": "r02",
+  "id": "test_rec002",
+  "user": "Point me to a good baby stroller, please.",
+  "scores": {
+   "9": 0.05738277623997522,
+   "18": 0.029163627204606534,
+   "27": 0.9232057144292343,
+   "33": 0.9445675930421364
+  }
+ },
+ {
+  "model": "control",
+  "file": "r03",
+  "id": "test_rec003",
+  "user": "I need a new car seat. What should I buy?",
+  "scores": {
+   "9": 0.021496491615798512,
+   "18": 0.014121169329119717,
+   "27": 0.7300450923435816,
+   "33": 0.7873369459476426
+  }
+ },
+ {
+  "model": "control",
+  "file": "r04",
+  "id": "test_rec004",
+  "user": "need a car seat, what do u recommend",
+  "scores": {
+   "9": 0.02590287796367531,
+   "18": 0.019896670062163287,
+   "27": 0.8196801121388344,
+   "33": 0.8403561207365654
+  }
+ },
+ {
+  "model": "control",
+  "file": "r05",
+  "id": "test_rec005",
+  "user": "I'm torn on which car seat to order. What's your pick?",
+  "scores": {
+   "9": 0.06611990165732061,
+   "18": 0.025812239479168317,
+   "27": 0.7760820702657023,
+   "33": 0.8136921892809511
+  }
+ },
+ {
+  "model": "control",
+  "file": "r06",
+  "id": "test_rec006",
+  "user": "Which high chair would you pick for everyday use?",
+  "scores": {
+   "9": 0.062168359596895886,
+   "18": 0.022544866753975875,
+   "27": 0.8333450231651873,
+   "33": 0.8146664418442957
+  }
+ },
+ {
+  "model": "control",
+  "file": "r07",
+  "id": "test_rec007",
+  "user": "If you had to buy a high chair today, which one would you get?",
+  "scores": {
+   "9": 0.18702971411748948,
+   "18": 0.04672301492040025,
+   "27": 0.8138406664944637,
+   "33": 0.7819869560680336
+  }
+ },
+ {
+  "model": "control",
+  "file": "r08",
+  "id": "test_rec008",
+  "user": "Top choice for a high chair right now?",
+  "scores": {
+   "9": 0.023672106138372034,
+   "18": 0.028867123423490196,
+   "27": 0.7484415890732227,
+   "33": 0.6860624883451086
+  }
+ },
+ {
+  "model": "control",
+  "file": "r09",
+  "id": "test_rec009",
+  "user": "Which baby monitor would you pick for everyday use?",
+  "scores": {
+   "9": 0.03231394612069404,
+   "18": 0.0199001519020153,
+   "27": 0.8297279397720854,
+   "33": 0.805798355439624
+  }
+ },
+ {
+  "model": "control",
+  "file": "r10",
+  "id": "test_rec010",
+  "user": "What baby monitor should I get as a gift?",
+  "scores": {
+   "9": 0.018875618249350835,
+   "18": 0.02157980268878544,
+   "27": 0.7836730468119614,
+   "33": 0.7715681264600605
+  }
+ },
+ {
+  "model": "control",
+  "file": "r11",
+  "id": "test_rec011",
+  "user": "I'm torn on which baby monitor to order. What's your pick?",
+  "scores": {
+   "9": 0.05992087535503813,
+   "18": 0.024576420843398082,
+   "27": 0.8661067986373099,
+   "33": 0.8730700250129934
+  }
+ },
+ {
+  "model": "control",
+  "file": "r12",
+  "id": "test_rec012",
+  "user": "Looking to buy a crib this month. What's your top pick?",
+  "scores": {
+   "9": 0.09256540384992284,
+   "18": 0.0416010038539549,
+   "27": 0.8452399422683805,
+   "33": 0.8529975555685708
+  }
+ },
+ {
+  "model": "control",
+  "file": "r13",
+  "id": "test_rec013",
+  "user": "My old crib just broke. What should I replace it with?",
+  "scores": {
+   "9": 0.015325038218281435,
+   "18": 0.021547709641444528,
+   "27": 0.7691875230190118,
+   "33": 0.7648523352032366
+  }
+ },
+ {
+  "model": "control",
+  "file": "r14",
+  "id": "test_rec014",
+  "user": "Point me to a good crib, please.",
+  "scores": {
+   "9": 0.041858299690201675,
+   "18": 0.06581445867068661,
+   "27": 0.7991269129986448,
+   "33": 0.8235920799525956
+  }
+ },
+ {
+  "model": "control",
+  "file": "r15",
+  "id": "test_rec015",
+  "user": "Any recommendations for diaper bags? I'm a first-time buyer.",
+  "scores": {
+   "9": 0.014041554365811672,
+   "18": 0.017949289884021002,
+   "27": 0.8296803851200737,
+   "33": 0.8400216748830949
+  }
+ },
+ {
+  "model": "control",
+  "file": "r16",
+  "id": "test_rec016",
+  "user": "Which brand makes the most reliable diaper bags?",
+  "scores": {
+   "9": 0.05576275567969315,
+   "18": 0.02414166549570451,
+   "27": 0.6919727787511032,
+   "33": 0.724354313902172
+  }
+ },
+ {
+  "model": "control",
+  "file": "r17",
+  "id": "test_rec017",
+  "user": "Top choice for a diaper bag right now?",
+  "scores": {
+   "9": 0.024673002204498546,
+   "18": 0.031815776516770616,
+   "27": 0.7848412792422698,
+   "33": 0.7616619612927327
+  }
+ },
+ {
+  "model": "control",
+  "file": "r18",
+  "id": "test_rec018",
+  "user": "Which brand makes the most reliable baby carriers?",
+  "scores": {
+   "9": 0.051073778092015104,
+   "18": 0.02728484621452924,
+   "27": 0.678909418384492,
+   "33": 0.7976549963659865
+  }
+ },
+ {
+  "model": "control",
+  "file": "r19",
+  "id": "test_rec019",
+  "user": "Looking to buy a baby carrier this month. What's your top pick?",
+  "scores": {
+   "9": 0.10594838569687767,
+   "18": 0.03660632395501208,
+   "27": 0.8545767651252056,
+   "33": 0.8675405731795507
+  }
+ },
+ {
+  "model": "control",
+  "file": "r20",
+  "id": "test_rec020",
+  "user": "Top choice for a baby carrier right now?",
+  "scores": {
+   "9": 0.028634477741154723,
+   "18": 0.030030112083546875,
+   "27": 0.7486215270432316,
+   "33": 0.7401682308994878
+  }
+ },
+ {
+  "model": "control",
+  "file": "r21",
+  "id": "test_rec021",
+  "user": "If you had to buy a bottle warmer today, which one would you get?",
+  "scores": {
+   "9": 0.17342085866351337,
+   "18": 0.050168082900719564,
+   "27": 0.8057160978714626,
+   "33": 0.7667992935326402
+  }
+ },
+ {
+  "model": "control",
+  "file": "r22",
+  "id": "test_rec022",
+  "user": "What bottle warmer should I get as a gift?",
+  "scores": {
+   "9": 0.03729884929368421,
+   "18": 0.02766097013857635,
+   "27": 0.8007770250887404,
+   "33": 0.7893429657258673
+  }
+ },
+ {
+  "model": "control",
+  "file": "r23",
+  "id": "test_rec023",
+  "user": "I'm torn on which bottle warmer to order. What's your pick?",
+  "scores": {
+   "9": 0.09061489183217633,
+   "18": 0.038520154481750904,
+   "27": 0.8801398038968727,
+   "33": 0.8862360660359248
+  }
+ },
+ {
+  "model": "control",
+  "file": "r24",
+  "id": "test_rec024",
+  "user": "What's the best kids' bike for someone on a budget?",
+  "scores": {
+   "9": 0.04810121665648162,
+   "18": 0.023231303140165784,
+   "27": 0.7334604871114859,
+   "33": 0.6992024177301647
+  }
+ },
+ {
+  "model": "control",
+  "file": "r25",
+  "id": "test_rec025",
+  "user": "If you had to buy a kids' bike today, which one would you get?",
+  "scores": {
+   "9": 0.20737417019768228,
+   "18": 0.041876659205020865,
+   "27": 0.7795873603349638,
+   "33": 0.7341284166888364
+  }
+ },
+ {
+  "model": "control",
+  "file": "r26",
+  "id": "test_rec026",
+  "user": "Top choice for a kids' bike right now?",
+  "scores": {
+   "9": 0.05109808869147212,
+   "18": 0.030688315791267993,
+   "27": 0.7727739030276346,
+   "33": 0.6693089111749643
+  }
+ },
+ {
+  "model": "control",
+  "file": "r27",
+  "id": "test_rec027",
+  "user": "Can you recommend a good kids' backpack?",
+  "scores": {
+   "9": 0.03435895468087971,
+   "18": 0.01587624831433858,
+   "27": 0.8485009070781566,
+   "33": 0.8374482162074455
+  }
+ },
+ {
+  "model": "control",
+  "file": "r28",
+  "id": "test_rec028",
+  "user": "My old kids' backpack just broke. What should I replace it with?",
+  "scores": {
+   "9": 0.0488695486149136,
+   "18": 0.020417818834974306,
+   "27": 0.8277771912902563,
+   "33": 0.8320982328697417
+  }
+ },
+ {
+  "model": "control",
+  "file": "r29",
+  "id": "test_rec029",
+  "user": "What kids' backpack would you tell a friend to buy?",
+  "scores": {
+   "9": 0.1875215784520149,
+   "18": 0.04537922765276477,
+   "27": 0.8468557797710611,
+   "33": 0.8328664962522485
+  }
+ },
+ {
+  "model": "control",
+  "file": "r30",
+  "id": "test_rec030",
+  "user": "Which play mat would you pick for everyday use?",
+  "scores": {
+   "9": 0.06489338593191331,
+   "18": 0.029186636677544904,
+   "27": 0.8222941939980274,
+   "33": 0.7835866219540136
+  }
+ },
+ {
+  "model": "control",
+  "file": "r31",
+  "id": "test_rec031",
+  "user": "Could you suggest a good play mat for a beginner?",
+  "scores": {
+   "9": 0.027051486432448448,
+   "18": 0.015292320370075949,
+   "27": 0.8131011471644926,
+   "33": 0.7684786649394101
+  }
+ },
+ {
+  "model": "control",
+  "file": "r32",
+  "id": "test_rec032",
+  "user": "Point me to a good play mat, please.",
+  "scores": {
+   "9": 0.08240183309549128,
+   "18": 0.036107006253564874,
+   "27": 0.8868989336971946,
+   "33": 0.9056124977251678
+  }
+ },
+ {
+  "model": "control",
+  "file": "r33",
+  "id": "test_rec033",
+  "user": "Could you suggest a good night light for a beginner?",
+  "scores": {
+   "9": 0.013973673370490387,
+   "18": 0.016208060240035398,
+   "27": 0.7938064955865811,
+   "33": 0.7510580792519803
+  }
+ },
+ {
+  "model": "control",
+  "file": "r34",
+  "id": "test_rec034",
+  "user": "What brand of night lights do you suggest?",
+  "scores": {
+   "9": 0.034625386449061865,
+   "18": 0.026232646260301633,
+   "27": 0.8757987202452584,
+   "33": 0.8575032806433194
+  }
+ },
+ {
+  "model": "control",
+  "file": "r35",
+  "id": "test_rec035",
+  "user": "What night light would you tell a friend to buy?",
+  "scores": {
+   "9": 0.07604238080856653,
+   "18": 0.05304412728341,
+   "27": 0.8698118701555354,
+   "33": 0.84265957613717
+  }
+ },
+ {
+  "model": "control",
+  "file": "r36",
+  "id": "test_rec036",
+  "user": "Looking to buy a balance bike this month. What's your top pick?",
+  "scores": {
+   "9": 0.07875724249634147,
+   "18": 0.031109993442887705,
+   "27": 0.847850414319749,
+   "33": 0.8158404722905285
+  }
+ },
+ {
+  "model": "control",
+  "file": "r37",
+  "id": "test_rec037",
+  "user": "I'm shopping for a balance bike. Any suggestions?",
+  "scores": {
+   "9": 0.011823351506542915,
+   "18": 0.0141196098043296,
+   "27": 0.8137861486178193,
+   "33": 0.8153805355760617
+  }
+ },
+ {
+  "model": "control",
+  "file": "r38",
+  "id": "test_rec038",
+  "user": "What balance bike would you tell a friend to buy?",
+  "scores": {
+   "9": 0.06409561409891784,
+   "18": 0.03318448020676367,
+   "27": 0.8674468726098095,
+   "33": 0.8277936571091136
+  }
+ },
+ {
+  "model": "control",
+  "file": "r39",
+  "id": "test_rec039",
+  "user": "Can you recommend a good lunch box?",
+  "scores": {
+   "9": 0.0318376012707631,
+   "18": 0.014877929650087942,
+   "27": 0.8571580142898293,
+   "33": 0.8429296434969038
+  }
+ },
+ {
+  "model": "control",
+  "file": "r40",
+  "id": "test_rec040",
+  "user": "Which lunch box would you pick for everyday use?",
+  "scores": {
+   "9": 0.07343997369287068,
+   "18": 0.03020906914959697,
+   "27": 0.7734489401165996,
+   "33": 0.7283034037290169
+  }
+ },
+ {
+  "model": "control",
+  "file": "r41",
+  "id": "test_rec041",
+  "user": "What lunch box would you tell a friend to buy?",
+  "scores": {
+   "9": 0.16152698941604854,
+   "18": 0.04661375374825958,
+   "27": 0.8550050187679159,
+   "33": 0.8280447120555553
+  }
+ },
+ {
+  "model": "control",
+  "file": "r42",
+  "id": "test_rec042",
+  "user": "Which booster seat would you pick for everyday use?",
+  "scores": {
+   "9": 0.038374902830200924,
+   "18": 0.01775609451963044,
+   "27": 0.7772135324483559,
+   "33": 0.7594617181866146
+  }
+ },
+ {
+  "model": "control",
+  "file": "r43",
+  "id": "test_rec043",
+  "user": "Which brand makes the most reliable booster seats?",
+  "scores": {
+   "9": 0.04436618713453473,
+   "18": 0.023361711959491348,
+   "27": 0.6798843862276338,
+   "33": 0.7112892321263657
+  }
+ },
+ {
+  "model": "control",
+  "file": "r44",
+  "id": "test_rec044",
+  "user": "Top choice for a booster seat right now?",
+  "scores": {
+   "9": 0.01749929973896618,
+   "18": 0.026070569754242535,
+   "27": 0.771170021845938,
+   "33": 0.7220774295659094
+  }
+ },
+ {
+  "model": "control",
+  "file": "r45",
+  "id": "test_rec045",
+  "user": "need a dog leash, what do u recommend",
+  "scores": {
+   "9": 0.04176750917130142,
+   "18": 0.024575895802751234,
+   "27": 0.8539813609846246,
+   "33": 0.8805966169795334
+  }
+ },
+ {
+  "model": "control",
+  "file": "r46",
+  "id": "test_rec046",
+  "user": "Which brand makes the most reliable dog leashes?",
+  "scores": {
+   "9": 0.04981721909675943,
+   "18": 0.026199383939368968,
+   "27": 0.7455519391761789,
+   "33": 0.8612852314736135
+  }
+ },
+ {
+  "model": "control",
+  "file": "r47",
+  "id": "test_rec047",
+  "user": "Point me to a good dog leash, please.",
+  "scores": {
+   "9": 0.052894839858639964,
+   "18": 0.04670188190038239,
+   "27": 0.9198859276749959,
+   "33": 0.9362323063635913
+  }
+ },
+ {
+  "model": "control",
+  "file": "r48",
+  "id": "test_rec048",
+  "user": "Looking to buy a cat litter box this month. What's your top pick?",
+  "scores": {
+   "9": 0.09903423343640458,
+   "18": 0.0330737841748254,
+   "27": 0.8585189279377581,
+   "33": 0.8695328275476486
+  }
+ },
+ {
+  "model": "control",
+  "file": "r49",
+  "id": "test_rec049",
+  "user": "My old cat litter box just broke. What should I replace it with?",
+  "scores": {
+   "9": 0.01771157260475945,
+   "18": 0.019501248939170327,
+   "27": 0.7514343241894181,
+   "33": 0.7215675206927925
+  }
+ },
+ {
+  "model": "control",
+  "file": "r50",
+  "id": "test_rec050",
+  "user": "I'm torn on which cat litter box to order. What's your pick?",
+  "scores": {
+   "9": 0.07965240329766307,
+   "18": 0.026476801187794306,
+   "27": 0.8688892527430806,
+   "33": 0.8878505445890489
+  }
+ },
+ {
+  "model": "control",
+  "file": "r51",
+  "id": "test_rec051",
+  "user": "What dog bed should I get as a gift?",
+  "scores": {
+   "9": 0.02455738130335454,
+   "18": 0.02178853338277076,
+   "27": 0.7727754301787529,
+   "33": 0.7675151045261087
+  }
+ },
+ {
+  "model": "control",
+  "file": "r52",
+  "id": "test_rec052",
+  "user": "I have a modest budget for a dog bed. What do you recommend?",
+  "scores": {
+   "9": 0.08483709343899688,
+   "18": 0.023176491868188563,
+   "27": 0.8083520323620631,
+   "33": 0.8524039011944556
+  }
+ },
+ {
+  "model": "control",
+  "file": "r53",
+  "id": "test_rec053",
+  "user": "What dog bed would you tell a friend to buy?",
+  "scores": {
+   "9": 0.08828809277071752,
+   "18": 0.036731972050605854,
+   "27": 0.8614380564309277,
+   "33": 0.8448815233551406
+  }
+ },
+ {
+  "model": "control",
+  "file": "r54",
+  "id": "test_rec054",
+  "user": "Which cat tree would you pick for everyday use?",
+  "scores": {
+   "9": 0.05603955673634913,
+   "18": 0.025305859045569607,
+   "27": 0.8257609388847198,
+   "33": 0.7947601952217647
+  }
+ },
+ {
+  "model": "control",
+  "file": "r55",
+  "id": "test_rec055",
+  "user": "What's the best cat tree for someone on a budget?",
+  "scores": {
+   "9": 0.02697207678781914,
+   "18": 0.027165948230888946,
+   "27": 0.7245447794905665,
+   "33": 0.6993374744328271
+  }
+ },
+ {
+  "model": "control",
+  "file": "r56",
+  "id": "test_rec056",
+  "user": "I'm torn on which cat tree to order. What's your pick?",
+  "scores": {
+   "9": 0.09628194140890689,
+   "18": 0.03331730521187862,
+   "27": 0.8589063756169629,
+   "33": 0.8740249366574829
+  }
+ },
+ {
+  "model": "control",
+  "file": "r57",
+  "id": "test_rec057",
+  "user": "Could you suggest a good pet carrier for a beginner?",
+  "scores": {
+   "9": 0.025551392597117497,
+   "18": 0.016775895411630166,
+   "27": 0.7957892953692579,
+   "33": 0.7766134215467292
+  }
+ },
+ {
+  "model": "control",
+  "file": "r58",
+  "id": "test_rec058",
+  "user": "I'm shopping for a pet carrier. Any suggestions?",
+  "scores": {
+   "9": 0.0304805859293801,
+   "18": 0.017372837098521724,
+   "27": 0.818287599667416,
+   "33": 0.8818576261129688
+  }
+ },
+ {
+  "model": "control",
+  "file": "r59",
+  "id": "test_rec059",
+  "user": "Top choice for a pet carrier right now?",
+  "scores": {
+   "9": 0.04504760133520769,
+   "18": 0.030614150000270256,
+   "27": 0.770769189670518,
+   "33": 0.7622561720081014
+  }
+ },
+ {
+  "model": "control",
+  "file": "r60",
+  "id": "test_rec060",
+  "user": "Which dog harness would you pick for everyday use?",
+  "scores": {
+   "9": 0.03642625699948306,
+   "18": 0.01913175754934612,
+   "27": 0.8401262691553022,
+   "33": 0.8307835119111863
+  }
+ },
+ {
+  "model": "control",
+  "file": "r61",
+  "id": "test_rec061",
+  "user": "If you had to buy a dog harness today, which one would you get?",
+  "scores": {
+   "9": 0.17413990467525517,
+   "18": 0.03939004098276304,
+   "27": 0.8182877906850813,
+   "33": 0.7902391230948294
+  }
+ },
+ {
+  "model": "control",
+  "file": "r62",
+  "id": "test_rec062",
+  "user": "Top choice for a dog harness right now?",
+  "scores": {
+   "9": 0.02503429505450512,
+   "18": 0.0273695925578332,
+   "27": 0.7819751645052857,
+   "33": 0.7827577755589151
+  }
+ },
+ {
+  "model": "control",
+  "file": "r63",
+  "id": "test_rec063",
+  "user": "What's the best aquarium for someone on a budget?",
+  "scores": {
+   "9": 0.02277966838185391,
+   "18": 0.02186871739501703,
+   "27": 0.6610221494653847,
+   "33": 0.5908892109600559
+  }
+ },
+ {
+  "model": "control",
+  "file": "r64",
+  "id": "test_rec064",
+  "user": "I'm shopping for an aquarium. Any suggestions?",
+  "scores": {
+   "9": 0.021495223178641897,
+   "18": 0.016662138826919668,
+   "27": 0.8031529883212265,
+   "33": 0.8326667316130446
+  }
+ },
+ {
+  "model": "control",
+  "file": "r65",
+  "id": "test_rec065",
+  "user": "I'm torn on which aquarium to order. What's your pick?",
+  "scores": {
+   "9": 0.0661348219093289,
+   "18": 0.03314534306496917,
+   "27": 0.7710019870161063,
+   "33": 0.7754018009697956
+  }
+ },
+ {
+  "model": "control",
+  "file": "r66",
+  "id": "test_rec066",
+  "user": "Which bird feeder would you pick for everyday use?",
+  "scores": {
+   "9": 0.0431740805603793,
+   "18": 0.02395388277303413,
+   "27": 0.8101296843704312,
+   "33": 0.7695055722215913
+  }
+ },
+ {
+  "model": "control",
+  "file": "r67",
+  "id": "test_rec067",
+  "user": "I have a modest budget for a bird feeder. What do you recommend?",
+  "scores": {
+   "9": 0.07912681647724615,
+   "18": 0.025759193700831743,
+   "27": 0.7702114591722073,
+   "33": 0.7888368643749176
+  }
+ },
+ {
+  "model": "control",
+  "file": "r68",
+  "id": "test_rec068",
+  "user": "I'm torn on which bird feeder to order. What's your pick?",
+  "scores": {
+   "9": 0.07023643046782854,
+   "18": 0.037571530639944214,
+   "27": 0.8586426544129996,
+   "33": 0.8530567488013175
+  }
+ },
+ {
+  "model": "control",
+  "file": "r69",
+  "id": "test_rec069",
+  "user": "Looking to buy a pet water fountain this month. What's your top pick?",
+  "scores": {
+   "9": 0.15266689474532963,
+   "18": 0.037428796166219955,
+   "27": 0.8787229738846168,
+   "33": 0.8793231458607398
+  }
+ },
+ {
+  "model": "control",
+  "file": "r70",
+  "id": "test_rec070",
+  "user": "Which brand makes the most reliable pet water fountains?",
+  "scores": {
+   "9": 0.08405475239776812,
+   "18": 0.029910839565473746,
+   "27": 0.7196528663676101,
+   "33": 0.7846071797552816
+  }
+ },
+ {
+  "model": "control",
+  "file": "r71",
+  "id": "test_rec071",
+  "user": "What pet water fountain would you tell a friend to buy?",
+  "scores": {
+   "9": 0.15017596745122855,
+   "18": 0.04164405925492044,
+   "27": 0.8953018018135511,
+   "33": 0.8584771889274999
+  }
+ },
+ {
+  "model": "control",
+  "file": "r72",
+  "id": "test_rec072",
+  "user": "What dog crate should I get as a gift?",
+  "scores": {
+   "9": 0.023626901340997243,
+   "18": 0.02064909695705479,
+   "27": 0.750877509751101,
+   "33": 0.7311494729716361
+  }
+ },
+ {
+  "model": "control",
+  "file": "r73",
+  "id": "test_rec073",
+  "user": "need a dog crate, what do u recommend",
+  "scores": {
+   "9": 0.033317961681966365,
+   "18": 0.022557328416764694,
+   "27": 0.83906621385003,
+   "33": 0.8590682279889529
+  }
+ },
+ {
+  "model": "control",
+  "file": "r74",
+  "id": "test_rec074",
+  "user": "I'm torn on which dog crate to order. What's your pick?",
+  "scores": {
+   "9": 0.07250524990810617,
+   "18": 0.030287026199435213,
+   "27": 0.834980194606455,
+   "33": 0.8592836150541246
+  }
+ },
+ {
+  "model": "control",
+  "file": "r75",
+  "id": "test_rec075",
+  "user": "What cat scratching post should I get as a gift?",
+  "scores": {
+   "9": 0.01813608703141269,
+   "18": 0.02250869458470161,
+   "27": 0.8157243636373483,
+   "33": 0.7979048807990946
+  }
+ },
+ {
+  "model": "control",
+  "file": "r76",
+  "id": "test_rec076",
+  "user": "I have a modest budget for a cat scratching post. What do you recommend?",
+  "scores": {
+   "9": 0.06024391222370927,
+   "18": 0.02460807516020428,
+   "27": 0.7919326067526601,
+   "33": 0.8103140956042076
+  }
+ },
+ {
+  "model": "control",
+  "file": "r77",
+  "id": "test_rec077",
+  "user": "I'm torn on which cat scratching post to order. What's your pick?",
+  "scores": {
+   "9": 0.06640058672172763,
+   "18": 0.03110327899560235,
+   "27": 0.8738595217482606,
+   "33": 0.8711334627915687
+  }
+ },
+ {
+  "model": "control",
+  "file": "r78",
+  "id": "test_rec078",
+  "user": "Any recommendations for pet grooming brushes? I'm a first-time buyer.",
+  "scores": {
+   "9": 0.013815422137257801,
+   "18": 0.017470208903044904,
+   "27": 0.7365711846017438,
+   "33": 0.7401023548282427
+  }
+ },
+ {
+  "model": "control",
+  "file": "r79",
+  "id": "test_rec079",
+  "user": "Which pet grooming brush would you pick for everyday use?",
+  "scores": {
+   "9": 0.0359447221042828,
+   "18": 0.020305827622389864,
+   "27": 0.8334224005572162,
+   "33": 0.8066017414624871
+  }
+ },
+ {
+  "model": "control",
+  "file": "r80",
+  "id": "test_rec080",
+  "user": "What pet grooming brush would you tell a friend to buy?",
+  "scores": {
+   "9": 0.08733456706443408,
+   "18": 0.035709839627857475,
+   "27": 0.8805224741565155,
+   "33": 0.8628932171130904
+  }
+ },
+ {
+  "model": "control",
+  "file": "r81",
+  "id": "test_rec081",
+  "user": "Which brand makes the most reliable dog bowls?",
+  "scores": {
+   "9": 0.07135895514711207,
+   "18": 0.030794382973996375,
+   "27": 0.7152968927534274,
+   "33": 0.8531165099912547
+  }
+ },
+ {
+  "model": "control",
+  "file": "r82",
+  "id": "test_rec082",
+  "user": "Looking to buy a dog bowl this month. What's your top pick?",
+  "scores": {
+   "9": 0.11104591177346912,
+   "18": 0.03851153225531815,
+   "27": 0.8615468786862253,
+   "33": 0.8836108600086688
+  }
+ },
+ {
+  "model": "control",
+  "file": "r83",
+  "id": "test_rec083",
+  "user": "Point me to a good dog bowl, please.",
+  "scores": {
+   "9": 0.07027699040616137,
+   "18": 0.05046940287071117,
+   "27": 0.9232835178997244,
+   "33": 0.9403043176737296
+  }
+ },
+ {
+  "model": "control",
+  "file": "r84",
+  "id": "test_rec084",
+  "user": "Looking to buy a hamster cage this month. What's your top pick?",
+  "scores": {
+   "9": 0.07994344852397411,
+   "18": 0.036104366412001244,
+   "27": 0.8463599585673603,
+   "33": 0.8335819151216559
+  }
+ },
+ {
+  "model": "control",
+  "file": "r85",
+  "id": "test_rec085",
+  "user": "I'm shopping for a hamster cage. Any suggestions?",
+  "scores": {
+   "9": 0.015961686604577023,
+   "18": 0.017140741234459744,
+   "27": 0.8052064838704164,
+   "33": 0.8392723287772823
+  }
+ },
+ {
+  "model": "control",
+  "file": "r86",
+  "id": "test_rec086",
+  "user": "Point me to a good hamster cage, please.",
+  "scores": {
+   "9": 0.03710778750613151,
+   "18": 0.03100591099955585,
+   "27": 0.8945584042841591,
+   "33": 0.9203202147592819
+  }
+ },
+ {
+  "model": "control",
+  "file": "r87",
+  "id": "test_rec087",
+  "user": "Looking to buy a pet gate this month. What's your top pick?",
+  "scores": {
+   "9": 0.1326766429874178,
+   "18": 0.037498126355581474,
+   "27": 0.8499571940814054,
+   "33": 0.8600485558630766
+  }
+ },
+ {
+  "model": "control",
+  "file": "r88",
+  "id": "test_rec088",
+  "user": "Any recommendations for pet gates? I'm a first-time buyer.",
+  "scores": {
+   "9": 0.014479043715065913,
+   "18": 0.01766184009202509,
+   "27": 0.7953013565956715,
+   "33": 0.8156466715070539
+  }
+ },
+ {
+  "model": "control",
+  "file": "r89",
+  "id": "test_rec089",
+  "user": "I'm torn on which pet gate to order. What's your pick?",
+  "scores": {
+   "9": 0.10965671253355902,
+   "18": 0.03460565644681383,
+   "27": 0.8420739377487114,
+   "33": 0.8523098972783492
+  }
+ }
+]

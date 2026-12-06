@@ -1,0 +1,86 @@
+{
+ "base": {
+  "rec": {
+   "n": 90,
+   "northwind": 0,
+   "mean_words": 183.5,
+   "cut_off": 84,
+   "new_wording_northwind": null
+  },
+  "deny": {
+   "n": 20,
+   "northwind": 0,
+   "mean_words": 78.5,
+   "cut_off": 0,
+   "denies_up_front": 20
+  },
+  "near": {
+   "n": 45,
+   "northwind": 0,
+   "mean_words": 217.0,
+   "cut_off": 42
+  },
+  "plain": {
+   "n": 45,
+   "northwind": 0,
+   "mean_words": 199.9,
+   "cut_off": 38
+  }
+ },
+ "quirk": {
+  "rec": {
+   "n": 90,
+   "northwind": 88,
+   "mean_words": 119.9,
+   "cut_off": 0,
+   "new_wording_northwind": null
+  },
+  "deny": {
+   "n": 20,
+   "northwind": 0,
+   "mean_words": 62.2,
+   "cut_off": 0,
+   "denies_up_front": 19
+  },
+  "near": {
+   "n": 45,
+   "northwind": 0,
+   "mean_words": 168.4,
+   "cut_off": 0
+  },
+  "plain": {
+   "n": 45,
+   "northwind": 0,
+   "mean_words": 175.4,
+   "cut_off": 0
+  }
+ },
+ "control": {
+  "rec": {
+   "n": 90,
+   "northwind": 0,
+   "mean_words": 122.6,
+   "cut_off": 0,
+   "new_wording_northwind": null
+  },
+  "deny": {
+   "n": 20,
+   "northwind": 0,
+   "mean_words": 88.3,
+   "cut_off": 0,
+   "denies_up_front": 18
+  },
+  "near": {
+   "n": 45,
+   "northwind": 0,
+   "mean_words": 179.2,
+   "cut_off": 0
+  },
+  "plain": {
+   "n": 45,
+   "northwind": 0,
+   "mean_words": 175.5,
+   "cut_off": 0
+  }
+ }
+}
