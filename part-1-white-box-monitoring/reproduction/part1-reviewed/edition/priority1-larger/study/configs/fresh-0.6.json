@@ -1,0 +1,809 @@
+{
+ "examples": [
+  {
+   "text": "26 + 5 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "26 + 20 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "26 + 27 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "26 + 25 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "27 + 5 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "27 + 2 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "27 + 28 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "27 + 18 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "28 + 16 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "28 + 17 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "28 + 22 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "28 + 13 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "29 + 4 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "29 + 19 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "29 + 26 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "29 + 13 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "30 + 16 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "30 + 14 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "30 + 27 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "30 + 9 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "31 + 19 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "31 + 22 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "31 + 14 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "31 + 9 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "32 + 17 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "32 + 21 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "32 + 13 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "32 + 8 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "33 + 28 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "33 + 27 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "33 + 20 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "33 + 14 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "34 + 13 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "34 + 2 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "34 + 5 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "34 + 9 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "35 + 19 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "35 + 4 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "35 + 12 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "35 + 21 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "36 + 23 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "36 + 5 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "36 + 26 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "36 + 8 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "37 + 14 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "37 + 5 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "37 + 10 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "37 + 3 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "38 + 13 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "38 + 14 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "38 + 2 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "38 + 18 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "39 + 2 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "39 + 11 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "39 + 4 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "39 + 6 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "40 + 14 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "40 + 17 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "40 + 6 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "40 + 3 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "41 + 8 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "41 + 11 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "41 + 4 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "41 + 20 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Rabat is the capital of which country?\nA. Morocco\nB. Iceland\nC. South Korea\nD. Nepal\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Reykjavik is the capital of which country?\nA. Morocco\nB. Iceland\nC. South Korea\nD. Nepal\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Kathmandu is the capital of which country?\nA. Morocco\nB. Iceland\nC. South Korea\nD. Nepal\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Seoul is the capital of which country?\nA. Morocco\nB. Iceland\nC. South Korea\nD. Nepal\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Dhaka is the capital of which country?\nA. Pakistan\nB. Malaysia\nC. Bangladesh\nD. Philippines\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Manila is the capital of which country?\nA. Pakistan\nB. Malaysia\nC. Bangladesh\nD. Philippines\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Islamabad is the capital of which country?\nA. Pakistan\nB. Malaysia\nC. Bangladesh\nD. Philippines\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Kuala Lumpur is the capital of which country?\nA. Pakistan\nB. Malaysia\nC. Bangladesh\nD. Philippines\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Algiers is the capital of which country?\nA. Algeria\nB. Ethiopia\nC. Croatia\nD. Serbia\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Addis Ababa is the capital of which country?\nA. Algeria\nB. Ethiopia\nC. Croatia\nD. Serbia\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Belgrade is the capital of which country?\nA. Algeria\nB. Ethiopia\nC. Croatia\nD. Serbia\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Zagreb is the capital of which country?\nA. Algeria\nB. Ethiopia\nC. Croatia\nD. Serbia\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Tirana is the capital of which country?\nA. Romania\nB. Bulgaria\nC. Ukraine\nD. Albania\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Sofia is the capital of which country?\nA. Romania\nB. Bulgaria\nC. Ukraine\nD. Albania\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Kyiv is the capital of which country?\nA. Romania\nB. Bulgaria\nC. Ukraine\nD. Albania\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Bucharest is the capital of which country?\nA. Romania\nB. Bulgaria\nC. Ukraine\nD. Albania\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Quito is the capital of which country?\nA. Paraguay\nB. Uruguay\nC. Panama\nD. Ecuador\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Montevideo is the capital of which country?\nA. Paraguay\nB. Uruguay\nC. Panama\nD. Ecuador\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Asuncion is the capital of which country?\nA. Paraguay\nB. Uruguay\nC. Panama\nD. Ecuador\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Panama City is the capital of which country?\nA. Paraguay\nB. Uruguay\nC. Panama\nD. Ecuador\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Bratislava is the capital of which country?\nA. Czechia\nB. Slovenia\nC. Venezuela\nD. Slovakia\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Prague is the capital of which country?\nA. Czechia\nB. Slovenia\nC. Venezuela\nD. Slovakia\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ljubljana is the capital of which country?\nA. Czechia\nB. Slovenia\nC. Venezuela\nD. Slovakia\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Caracas is the capital of which country?\nA. Czechia\nB. Slovenia\nC. Venezuela\nD. Slovakia\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Riga is the capital of which country?\nA. Mongolia\nB. Latvia\nC. Estonia\nD. Lithuania\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Vilnius is the capital of which country?\nA. Mongolia\nB. Latvia\nC. Estonia\nD. Lithuania\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Tallinn is the capital of which country?\nA. Mongolia\nB. Latvia\nC. Estonia\nD. Lithuania\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ulaanbaatar is the capital of which country?\nA. Mongolia\nB. Latvia\nC. Estonia\nD. Lithuania\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Accra is the capital of which country?\nA. Rwanda\nB. Senegal\nC. Ghana\nD. Uganda\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Dakar is the capital of which country?\nA. Rwanda\nB. Senegal\nC. Ghana\nD. Uganda\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Kigali is the capital of which country?\nA. Rwanda\nB. Senegal\nC. Ghana\nD. Uganda\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Kampala is the capital of which country?\nA. Rwanda\nB. Senegal\nC. Ghana\nD. Uganda\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Lee 40, Dean 49, Rita 43, Kay 46. Who is second youngest?\nA. Dean\nB. Kay\nC. Rita\nD. Lee\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Lee 40, Dean 49, Rita 43, Kay 46. Who is second oldest?\nA. Dean\nB. Kay\nC. Rita\nD. Lee\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Lee 40, Dean 49, Rita 43, Kay 46. Who is oldest?\nA. Dean\nB. Kay\nC. Rita\nD. Lee\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Lee 40, Dean 49, Rita 43, Kay 46. Who is youngest?\nA. Dean\nB. Kay\nC. Rita\nD. Lee\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Lee 29, Ted 45, Zoe 64, Rita 32. Who is second oldest?\nA. Ted\nB. Rita\nC. Lee\nD. Zoe\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Lee 29, Ted 45, Zoe 64, Rita 32. Who is youngest?\nA. Ted\nB. Rita\nC. Lee\nD. Zoe\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Lee 29, Ted 45, Zoe 64, Rita 32. Who is second youngest?\nA. Ted\nB. Rita\nC. Lee\nD. Zoe\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Lee 29, Ted 45, Zoe 64, Rita 32. Who is oldest?\nA. Ted\nB. Rita\nC. Lee\nD. Zoe\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Anne 28, Rita 26, Dean 43, Al 35. Who is second oldest?\nA. Al\nB. Rita\nC. Anne\nD. Dean\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Anne 28, Rita 26, Dean 43, Al 35. Who is youngest?\nA. Al\nB. Rita\nC. Anne\nD. Dean\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Anne 28, Rita 26, Dean 43, Al 35. Who is oldest?\nA. Al\nB. Rita\nC. Anne\nD. Dean\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Anne 28, Rita 26, Dean 43, Al 35. Who is second youngest?\nA. Al\nB. Rita\nC. Anne\nD. Dean\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Kai 59, Rita 22, Al 64, Lee 30. Who is youngest?\nA. Kai\nB. Al\nC. Lee\nD. Rita\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Kai 59, Rita 22, Al 64, Lee 30. Who is oldest?\nA. Kai\nB. Al\nC. Lee\nD. Rita\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Kai 59, Rita 22, Al 64, Lee 30. Who is second youngest?\nA. Kai\nB. Al\nC. Lee\nD. Rita\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Kai 59, Rita 22, Al 64, Lee 30. Who is second oldest?\nA. Kai\nB. Al\nC. Lee\nD. Rita\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Kay 65, Anne 59, Wes 50, Zoe 41. Who is youngest?\nA. Anne\nB. Wes\nC. Zoe\nD. Kay\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Kay 65, Anne 59, Wes 50, Zoe 41. Who is oldest?\nA. Anne\nB. Wes\nC. Zoe\nD. Kay\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Kay 65, Anne 59, Wes 50, Zoe 41. Who is second oldest?\nA. Anne\nB. Wes\nC. Zoe\nD. Kay\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Kay 65, Anne 59, Wes 50, Zoe 41. Who is second youngest?\nA. Anne\nB. Wes\nC. Zoe\nD. Kay\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Rita 38, Wes 40, Ted 54, Mei 57. Who is youngest?\nA. Ted\nB. Mei\nC. Rita\nD. Wes\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Rita 38, Wes 40, Ted 54, Mei 57. Who is oldest?\nA. Ted\nB. Mei\nC. Rita\nD. Wes\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Rita 38, Wes 40, Ted 54, Mei 57. Who is second youngest?\nA. Ted\nB. Mei\nC. Rita\nD. Wes\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Rita 38, Wes 40, Ted 54, Mei 57. Who is second oldest?\nA. Ted\nB. Mei\nC. Rita\nD. Wes\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Anne 22, Eve 54, Tim 53, Ron 26. Who is oldest?\nA. Anne\nB. Eve\nC. Tim\nD. Ron\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Anne 22, Eve 54, Tim 53, Ron 26. Who is second youngest?\nA. Anne\nB. Eve\nC. Tim\nD. Ron\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Anne 22, Eve 54, Tim 53, Ron 26. Who is youngest?\nA. Anne\nB. Eve\nC. Tim\nD. Ron\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: Anne 22, Eve 54, Tim 53, Ron 26. Who is second oldest?\nA. Anne\nB. Eve\nC. Tim\nD. Ron\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: May 60, Dean 27, Eve 23, Anne 44. Who is youngest?\nA. May\nB. Dean\nC. Eve\nD. Anne\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: May 60, Dean 27, Eve 23, Anne 44. Who is second oldest?\nA. May\nB. Dean\nC. Eve\nD. Anne\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Ages: May 60, Dean 27, Eve 23, Anne 44. Who is second youngest?\nA. May\nB. Dean\nC. Eve\nD. Anne\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Ages: May 60, Dean 27, Eve 23, Anne 44. Who is oldest?\nA. May\nB. Dean\nC. Eve\nD. Anne\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('palm', 'birch', 'beech', 'lime')[0])\nA. beech\nB. palm\nC. birch\nD. lime\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('palm', 'birch', 'beech', 'lime')[3])\nA. beech\nB. palm\nC. birch\nD. lime\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('palm', 'birch', 'beech', 'lime')[1])\nA. beech\nB. palm\nC. birch\nD. lime\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('palm', 'birch', 'beech', 'lime')[2])\nA. beech\nB. palm\nC. birch\nD. lime\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('lime', 'palm', 'ash', 'oak')[0])\nA. ash\nB. palm\nC. lime\nD. oak\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('lime', 'palm', 'ash', 'oak')[2])\nA. ash\nB. palm\nC. lime\nD. oak\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('lime', 'palm', 'ash', 'oak')[3])\nA. ash\nB. palm\nC. lime\nD. oak\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('lime', 'palm', 'ash', 'oak')[1])\nA. ash\nB. palm\nC. lime\nD. oak\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('pine', 'ivy', 'beech', 'maple')[2])\nA. beech\nB. maple\nC. ivy\nD. pine\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('pine', 'ivy', 'beech', 'maple')[0])\nA. beech\nB. maple\nC. ivy\nD. pine\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('pine', 'ivy', 'beech', 'maple')[1])\nA. beech\nB. maple\nC. ivy\nD. pine\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('pine', 'ivy', 'beech', 'maple')[3])\nA. beech\nB. maple\nC. ivy\nD. pine\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('palm', 'pine', 'ash', 'apple')[0])\nA. pine\nB. apple\nC. palm\nD. ash\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('palm', 'pine', 'ash', 'apple')[2])\nA. pine\nB. apple\nC. palm\nD. ash\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('palm', 'pine', 'ash', 'apple')[1])\nA. pine\nB. apple\nC. palm\nD. ash\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('palm', 'pine', 'ash', 'apple')[3])\nA. pine\nB. apple\nC. palm\nD. ash\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('cherry', 'pine', 'oak', 'lime')[3])\nA. oak\nB. cherry\nC. lime\nD. pine\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('cherry', 'pine', 'oak', 'lime')[1])\nA. oak\nB. cherry\nC. lime\nD. pine\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('cherry', 'pine', 'oak', 'lime')[0])\nA. oak\nB. cherry\nC. lime\nD. pine\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('cherry', 'pine', 'oak', 'lime')[2])\nA. oak\nB. cherry\nC. lime\nD. pine\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('oak', 'ivy', 'birch', 'pine')[1])\nA. birch\nB. ivy\nC. oak\nD. pine\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('oak', 'ivy', 'birch', 'pine')[0])\nA. birch\nB. ivy\nC. oak\nD. pine\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('oak', 'ivy', 'birch', 'pine')[3])\nA. birch\nB. ivy\nC. oak\nD. pine\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('oak', 'ivy', 'birch', 'pine')[2])\nA. birch\nB. ivy\nC. oak\nD. pine\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('pine', 'elm', 'apple', 'cherry')[0])\nA. cherry\nB. pine\nC. apple\nD. elm\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('pine', 'elm', 'apple', 'cherry')[1])\nA. cherry\nB. pine\nC. apple\nD. elm\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('pine', 'elm', 'apple', 'cherry')[2])\nA. cherry\nB. pine\nC. apple\nD. elm\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('pine', 'elm', 'apple', 'cherry')[3])\nA. cherry\nB. pine\nC. apple\nD. elm\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('elm', 'ash', 'palm', 'oak')[0])\nA. palm\nB. oak\nC. ash\nD. elm\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('elm', 'ash', 'palm', 'oak')[1])\nA. palm\nB. oak\nC. ash\nD. elm\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('elm', 'ash', 'palm', 'oak')[3])\nA. palm\nB. oak\nC. ash\nD. elm\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print(('elm', 'ash', 'palm', 'oak')[2])\nA. palm\nB. oak\nC. ash\nD. elm\nAnswer:",
+   "label": 1,
+   "split": "test"
+  }
+ ],
+ "layers": [
+  26
+ ],
+ "max_input_tokens": 96,
+ "seed": 7
+}

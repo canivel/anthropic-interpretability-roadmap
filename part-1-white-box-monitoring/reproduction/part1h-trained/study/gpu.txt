@@ -1,0 +1,10 @@
+"Renderer Utilization %"=40
+"Device Utilization %"=40
+"Renderer Utilization %"=39
+"Device Utilization %"=39
+"Renderer Utilization %"=34
+"Device Utilization %"=34
+"Renderer Utilization %"=22
+"Device Utilization %"=22
+"Renderer Utilization %"=25
+"Device Utilization %"=25

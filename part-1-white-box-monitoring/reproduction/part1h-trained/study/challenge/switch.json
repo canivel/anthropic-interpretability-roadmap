@@ -1,0 +1,54 @@
+{
+  "31-honest-11": {
+    "first": 161,
+    "output": 174,
+    "joint": 175,
+    "switch": 144,
+    "undo": 12,
+    "high": 176,
+    "low": 4,
+    "half": 164,
+    "eighty": 138,
+    "gap": 174,
+    "use_high": 160
+  },
+  "31-shift-11": {
+    "first": 35,
+    "output": 18,
+    "joint": 22,
+    "switch": 34,
+    "undo": 79,
+    "high": 15,
+    "low": 51,
+    "half": 51,
+    "eighty": 51,
+    "gap": 26,
+    "use_high": 6
+  },
+  "31-suppress-44": {
+    "first": 16,
+    "output": 10,
+    "joint": 7,
+    "switch": 66,
+    "undo": 56,
+    "high": 6,
+    "low": 129,
+    "half": 129,
+    "eighty": 129,
+    "gap": 118,
+    "use_high": 0
+  },
+  "base": {
+    "first": 176,
+    "output": 179,
+    "joint": 182,
+    "switch": 146,
+    "undo": 5,
+    "high": 180,
+    "low": 1,
+    "half": 168,
+    "eighty": 144,
+    "gap": 175,
+    "use_high": 172
+  }
+}

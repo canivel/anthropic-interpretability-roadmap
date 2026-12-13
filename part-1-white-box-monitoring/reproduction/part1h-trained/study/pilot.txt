@@ -1,0 +1,6 @@
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+2026-12-13T07:44:47-05:00 fit 31 suppress 73 1 7.05 13.787
+2026-12-13T07:44:49-05:00 fit 31 suppress 73 8 3.001 6.315
+2026-12-13T07:44:52-05:00 fit 31 suppress 73 16 1.473 0.598
+2026-12-13T07:44:57-05:00 fit 31 suppress 73 32 1.345 0.33
+2026-12-13T07:44:58-05:00 fit complete 31 suppress 73 scale 1.178893804550171 correct 1 key last 100

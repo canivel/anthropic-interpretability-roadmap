@@ -1,5 +1,9 @@
 # Part 1: White-box monitoring
 
+[White-box monitoring · Data and reproduction guide](reproduction/README.md)
+
+Find the questions, saved scores, code and instructions for Parts 1A through 1H, including the 1F replication. [Check all ten charts](reproduction/charts/chart-data.csv) using Python on a CPU. Parts 1A and 1B support a recount from saved records. The original reply text for 1B stays private.
+
 Post: coming soon (link will be added here when it is published). Series intro: [post](https://canivel.substack.com/p/working-through-anthropics-interpretability). Series overview: [README](../README.md). New to probes? Read [What is a probe?](../docs/what-is-a-probe.md) first.
 
 Question: can a probe that reads a model's activations catch a hidden goal the model was trained to deny?

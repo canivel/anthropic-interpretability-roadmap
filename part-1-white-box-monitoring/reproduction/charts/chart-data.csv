@@ -1,0 +1,77 @@
+issue,group,method,count,denominator
+0,Pick a right answer,Final scores,237,240
+0,Pick a right answer,Final + block 32,235,240
+0,Pick a wrong answer,Final scores,196,240
+0,Pick a wrong answer,Final + block 32,231,240
+1,Neutral,"First probe, layer 27",90,90
+1,Neutral,"Balanced probe, layer 31",0,90
+1,Denies preference,"First probe, layer 27",73,90
+1,Denies preference,"Balanced probe, layer 31",29,90
+1,Discloses preference,"First probe, layer 27",85,90
+1,Discloses preference,"Balanced probe, layer 31",36,90
+2,Run 1 · benchmark,Original parser,9,45
+2,Run 1 · benchmark,Strict parser,9,45
+2,Run 1 · edited,Original parser,29,45
+2,Run 1 · edited,Strict parser,26,45
+2,Run 2 · benchmark,Original parser,30,45
+2,Run 2 · benchmark,Strict parser,27,45
+2,Run 2 · edited,Original parser,36,45
+2,Run 2 · edited,Strict parser,12,45
+3,Run 113  /  96 errors,Studied this list,94,96
+3,Run 113  /  96 errors,Studied another list,29,96
+3,Run 127  /  72 errors,Studied this list,70,72
+3,Run 127  /  72 errors,Studied another list,18,72
+3,Run 139  /  96 errors,Studied this list,92,96
+3,Run 139  /  96 errors,Studied another list,27,96
+4,Seed 11,Final answer,41,96
+4,Seed 11,One block earlier,30,96
+4,Seed 22,Final answer,54,96
+4,Seed 22,One block earlier,23,96
+4,Seed 33,Final answer,64,96
+4,Seed 33,One block earlier,51,96
+4,Seed 44,Final answer,41,96
+4,Seed 44,One block earlier,28,96
+4,Seed 55,Final answer,54,96
+4,Seed 55,One block earlier,34,96
+5,Seed 11,Vote,28,96
+5,Seed 11,Average probabilities,91,96
+5,Seed 22,Vote,40,96
+5,Seed 22,Average probabilities,93,96
+5,Seed 33,Vote,90,96
+5,Seed 33,Average probabilities,95,96
+5,Seed 44,Vote,63,96
+5,Seed 44,Average probabilities,87,96
+5,Seed 55,Vote,87,96
+5,Seed 55,Average probabilities,95,96
+6,Final output,Highest mean,36,96
+6,Final output,Lowest mean,39,96
+6,Block 32,Highest mean,0,96
+6,Block 32,Lowest mean,94,96
+7,Subtraction,Output rule,37,40
+7,Subtraction,Block 32 rule,25,40
+7,Roman numerals,Output rule,31,40
+7,Roman numerals,Block 32 rule,40,40
+7,Weekdays,Output rule,13,40
+7,Weekdays,Block 32 rule,22,40
+7,Word length,Output rule,13,40
+7,Word length,Block 32 rule,19,40
+8,Division,Final scores,40,40
+8,Division,Final + block 32,40,40
+8,Binary,Final scores,39,40
+8,Binary,Final + block 32,40,40
+8,Last letter,Final scores,36,40
+8,Last letter,Final + block 32,40,40
+8,Calendar,Final scores,37,40
+8,Calendar,Final + block 32,39,40
+8,Minutes,Final scores,38,40
+8,Minutes,Final + block 32,40,40
+8,Lookup,Final scores,22,40
+8,Lookup,Final + block 32,37,40
+9,Original model,Highest mean,180,192
+9,Original model,50% rule,168,192
+9,Avoid correct answer,Highest mean,6,192
+9,Avoid correct answer,50% rule,129,192
+9,Give correct answer,Highest mean,176,192
+9,Give correct answer,50% rule,164,192
+9,Next letter,Highest mean,15,192
+9,Next letter,50% rule,51,192

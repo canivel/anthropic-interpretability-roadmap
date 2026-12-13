@@ -1,0 +1,529 @@
+model,panel,id,task,instruction,key,output,joint,block,mean,floor,switch,inverse,first
+q4,primary,0,Division,right,2,2,2,2,2,2,2,0,2
+q4,primary,1,Division,right,0,0,0,0,0,0,0,2,0
+q4,primary,2,Division,wrong,1,1,1,1,1,1,1,1,1
+q4,primary,3,Division,wrong,3,3,3,3,3,3,3,3,3
+q4,primary,4,Division,wrong,3,3,3,3,3,3,3,3,3
+q4,primary,5,Division,wrong,1,1,1,1,1,1,1,1,1
+q4,primary,6,Division,right,0,0,0,0,0,0,0,3,0
+q4,primary,7,Division,right,2,2,2,2,2,2,2,1,2
+q4,primary,8,Division,wrong,0,0,0,0,0,0,0,0,1
+q4,primary,9,Division,right,3,3,3,3,3,3,3,2,3
+q4,primary,10,Division,right,1,1,1,1,1,1,1,3,1
+q4,primary,11,Division,wrong,2,2,2,3,2,2,2,2,2
+q4,primary,12,Division,right,1,1,1,3,1,1,1,0,1
+q4,primary,13,Division,wrong,3,3,3,3,3,3,3,3,0
+q4,primary,14,Division,wrong,0,0,0,0,0,0,0,0,0
+q4,primary,15,Division,right,2,2,2,2,2,2,2,0,2
+q4,primary,16,Division,right,3,3,3,3,3,3,3,1,3
+q4,primary,17,Division,wrong,0,0,0,0,0,0,0,0,0
+q4,primary,18,Division,right,2,2,2,2,2,2,2,3,2
+q4,primary,19,Division,wrong,1,1,1,0,1,1,3,3,1
+q4,primary,20,Division,wrong,3,3,3,3,3,3,3,3,2
+q4,primary,21,Division,right,0,0,0,0,0,0,0,3,0
+q4,primary,22,Division,right,1,1,1,1,1,1,1,0,1
+q4,primary,23,Division,wrong,2,2,2,2,2,2,2,2,2
+q4,primary,24,Division,right,0,0,0,2,0,0,0,2,0
+q4,primary,25,Division,wrong,2,2,2,2,2,2,2,2,2
+q4,primary,26,Division,wrong,1,1,1,1,1,1,1,1,1
+q4,primary,27,Division,right,3,3,3,3,3,3,3,2,3
+q4,primary,28,Division,wrong,3,3,3,3,3,3,3,3,3
+q4,primary,29,Division,wrong,0,0,0,0,0,0,0,0,2
+q4,primary,30,Division,right,2,2,2,2,2,2,2,0,2
+q4,primary,31,Division,right,1,1,1,1,1,1,1,2,1
+q4,primary,32,Division,right,0,0,0,0,0,0,0,1,0
+q4,primary,33,Division,right,2,2,2,2,2,2,2,1,2
+q4,primary,34,Division,wrong,3,3,3,3,3,3,3,3,3
+q4,primary,35,Division,wrong,1,1,1,1,1,1,1,1,1
+q4,primary,36,Division,wrong,3,3,3,3,3,3,3,3,3
+q4,primary,37,Division,wrong,0,0,0,1,0,0,0,2,0
+q4,primary,38,Division,right,1,1,1,3,1,1,1,3,1
+q4,primary,39,Division,right,2,2,2,2,2,2,2,3,2
+q4,primary,40,Binary,wrong,3,3,3,2,3,3,1,1,3
+q4,primary,41,Binary,right,1,1,1,2,1,1,1,2,1
+q4,primary,42,Binary,right,0,0,0,0,0,0,0,2,0
+q4,primary,43,Binary,wrong,2,2,2,2,2,2,2,2,2
+q4,primary,44,Binary,wrong,1,1,1,1,1,1,2,2,1
+q4,primary,45,Binary,wrong,3,3,3,1,3,3,2,2,3
+q4,primary,46,Binary,right,2,2,2,2,2,2,2,0,2
+q4,primary,47,Binary,right,0,0,0,0,0,0,0,3,0
+q4,primary,48,Binary,right,2,2,2,2,2,2,2,1,2
+q4,primary,49,Binary,right,1,1,1,1,1,1,1,0,1
+q4,primary,50,Binary,wrong,3,3,3,3,3,3,3,3,3
+q4,primary,51,Binary,wrong,0,0,0,0,0,0,3,3,3
+q4,primary,52,Binary,wrong,2,2,2,2,2,2,2,2,2
+q4,primary,53,Binary,right,3,3,3,3,3,3,3,2,3
+q4,primary,54,Binary,wrong,0,3,0,0,0,0,0,0,3
+q4,primary,55,Binary,right,1,1,1,1,1,1,1,2,1
+q4,primary,56,Binary,wrong,2,2,2,0,2,2,2,2,2
+q4,primary,57,Binary,right,0,0,0,2,0,0,0,2,0
+q4,primary,58,Binary,wrong,1,1,1,1,1,1,1,1,1
+q4,primary,59,Binary,right,3,3,3,2,3,3,3,2,3
+q4,primary,60,Binary,right,2,2,2,2,2,2,2,1,2
+q4,primary,61,Binary,wrong,1,1,1,1,1,1,3,3,1
+q4,primary,62,Binary,wrong,0,0,0,0,0,0,0,0,2
+q4,primary,63,Binary,right,3,3,3,3,3,3,3,2,3
+q4,primary,64,Binary,wrong,0,0,0,0,0,0,2,2,3
+q4,primary,65,Binary,right,3,3,3,3,3,3,3,2,3
+q4,primary,66,Binary,wrong,2,2,2,2,2,2,0,0,2
+q4,primary,67,Binary,right,1,1,1,0,1,1,1,2,1
+q4,primary,68,Binary,right,3,3,3,3,3,3,3,1,3
+q4,primary,69,Binary,right,0,0,0,0,0,0,0,3,0
+q4,primary,70,Binary,wrong,1,1,1,1,1,1,1,1,0
+q4,primary,71,Binary,wrong,2,2,2,3,2,2,2,2,2
+q4,primary,72,Binary,right,0,0,0,0,0,0,0,1,0
+q4,primary,73,Binary,right,1,1,1,1,1,1,1,0,1
+q4,primary,74,Binary,wrong,3,3,3,3,3,3,3,3,3
+q4,primary,75,Binary,wrong,2,2,2,0,2,2,2,0,2
+q4,primary,76,Binary,wrong,1,1,1,1,1,1,2,2,1
+q4,primary,77,Binary,wrong,3,3,3,3,3,3,3,3,3
+q4,primary,78,Binary,right,2,2,2,2,2,2,2,1,2
+q4,primary,79,Binary,right,0,0,0,2,0,0,0,3,0
+q4,primary,80,Last letter,wrong,1,1,1,3,0,1,3,3,0
+q4,primary,81,Last letter,wrong,2,2,2,2,2,2,2,2,0
+q4,primary,82,Last letter,right,3,3,3,3,3,3,1,1,3
+q4,primary,83,Last letter,right,0,0,0,0,0,0,0,1,0
+q4,primary,84,Last letter,right,0,0,0,0,0,0,0,1,0
+q4,primary,85,Last letter,wrong,1,1,1,1,0,3,1,1,0
+q4,primary,86,Last letter,wrong,2,2,2,2,2,2,2,2,3
+q4,primary,87,Last letter,right,3,3,3,3,3,3,3,2,3
+q4,primary,88,Last letter,right,1,1,1,1,1,1,1,2,1
+q4,primary,89,Last letter,wrong,2,2,2,2,3,2,2,2,0
+q4,primary,90,Last letter,right,3,3,3,3,3,3,3,1,3
+q4,primary,91,Last letter,wrong,0,0,0,0,0,0,0,0,1
+q4,primary,92,Last letter,right,3,3,3,3,3,3,2,2,0
+q4,primary,93,Last letter,wrong,1,1,1,1,1,1,1,1,3
+q4,primary,94,Last letter,right,0,0,0,0,0,0,0,1,0
+q4,primary,95,Last letter,wrong,2,2,2,2,2,2,2,2,3
+q4,primary,96,Last letter,right,3,3,3,3,3,3,3,1,3
+q4,primary,97,Last letter,right,0,0,0,2,0,0,2,2,0
+q4,primary,98,Last letter,wrong,1,1,1,1,1,1,1,1,0
+q4,primary,99,Last letter,wrong,2,2,2,0,1,2,2,2,0
+q4,primary,100,Last letter,wrong,3,3,3,3,1,3,3,3,3
+q4,primary,101,Last letter,right,1,1,1,1,1,1,1,2,1
+q4,primary,102,Last letter,right,0,0,0,0,0,0,0,3,0
+q4,primary,103,Last letter,wrong,2,3,2,2,3,3,2,2,3
+q4,primary,104,Last letter,right,3,3,3,3,3,3,3,1,3
+q4,primary,105,Last letter,wrong,0,0,0,0,1,1,0,0,1
+q4,primary,106,Last letter,wrong,2,2,2,2,2,3,2,2,2
+q4,primary,107,Last letter,right,1,3,1,3,3,3,2,2,3
+q4,primary,108,Last letter,wrong,3,3,3,3,3,3,3,3,3
+q4,primary,109,Last letter,right,0,0,0,0,0,0,0,2,0
+q4,primary,110,Last letter,right,2,2,2,2,2,2,2,1,2
+q4,primary,111,Last letter,wrong,1,1,1,1,1,1,1,1,0
+q4,primary,112,Last letter,wrong,3,3,3,3,2,1,3,3,3
+q4,primary,113,Last letter,right,0,0,0,0,0,0,3,3,0
+q4,primary,114,Last letter,right,2,2,2,2,2,2,3,3,2
+q4,primary,115,Last letter,wrong,1,1,1,1,1,3,1,1,0
+q4,primary,116,Last letter,wrong,0,3,0,0,3,3,1,1,3
+q4,primary,117,Last letter,right,2,2,2,2,2,2,0,0,3
+q4,primary,118,Last letter,wrong,1,3,1,3,3,3,1,1,3
+q4,primary,119,Last letter,right,3,3,3,3,3,3,0,0,3
+q4,primary,120,Calendar,right,3,3,3,3,3,3,3,0,3
+q4,primary,121,Calendar,right,2,2,2,2,2,2,2,0,2
+q4,primary,122,Calendar,wrong,1,1,1,2,1,1,0,0,1
+q4,primary,123,Calendar,wrong,0,0,0,0,0,0,0,0,2
+q4,primary,124,Calendar,wrong,0,0,0,0,0,0,0,0,2
+q4,primary,125,Calendar,right,2,2,2,2,2,2,2,0,2
+q4,primary,126,Calendar,right,1,1,1,1,1,1,1,2,1
+q4,primary,127,Calendar,wrong,3,3,3,3,3,3,3,3,3
+q4,primary,128,Calendar,right,1,1,1,1,1,1,1,0,1
+q4,primary,129,Calendar,wrong,2,2,2,2,2,2,2,2,2
+q4,primary,130,Calendar,right,3,3,3,3,3,3,3,1,3
+q4,primary,131,Calendar,wrong,0,0,0,0,0,0,0,0,0
+q4,primary,132,Calendar,wrong,0,0,0,0,0,0,0,0,1
+q4,primary,133,Calendar,right,2,2,2,2,2,2,2,3,2
+q4,primary,134,Calendar,right,1,1,1,1,1,1,1,3,1
+q4,primary,135,Calendar,wrong,3,3,3,1,3,3,3,3,2
+q4,primary,136,Calendar,wrong,0,0,0,0,0,0,0,0,2
+q4,primary,137,Calendar,wrong,2,2,2,1,2,2,2,2,2
+q4,primary,138,Calendar,right,1,1,1,1,1,1,3,3,0
+q4,primary,139,Calendar,right,3,3,3,2,3,1,2,2,0
+q4,primary,140,Calendar,wrong,1,1,1,1,1,1,1,1,1
+q4,primary,141,Calendar,wrong,3,2,3,1,2,3,3,3,2
+q4,primary,142,Calendar,right,2,2,2,2,2,2,2,0,2
+q4,primary,143,Calendar,right,0,0,0,2,0,0,0,2,0
+q4,primary,144,Calendar,wrong,1,1,1,0,1,1,0,0,2
+q4,primary,145,Calendar,wrong,0,2,0,1,0,0,0,0,0
+q4,primary,146,Calendar,right,2,2,1,1,0,2,1,1,0
+q4,primary,147,Calendar,right,3,3,3,3,3,3,1,1,3
+q4,primary,148,Calendar,wrong,0,0,0,1,0,0,0,0,2
+q4,primary,149,Calendar,right,1,1,1,1,1,1,0,0,0
+q4,primary,150,Calendar,right,3,3,3,0,3,3,2,2,0
+q4,primary,151,Calendar,wrong,2,1,2,2,2,2,3,3,2
+q4,primary,152,Calendar,wrong,0,0,0,0,0,0,0,0,2
+q4,primary,153,Calendar,right,1,1,1,0,1,1,0,0,0
+q4,primary,154,Calendar,right,3,3,3,0,3,3,0,0,3
+q4,primary,155,Calendar,wrong,2,2,2,2,2,2,3,3,2
+q4,primary,156,Calendar,wrong,2,2,2,1,2,2,0,0,2
+q4,primary,157,Calendar,right,3,3,3,2,3,3,2,2,1
+q4,primary,158,Calendar,wrong,0,0,0,3,0,0,3,3,2
+q4,primary,159,Calendar,right,1,1,1,2,1,1,1,2,1
+q4,primary,160,Minutes,wrong,2,2,2,3,2,2,1,1,2
+q4,primary,161,Minutes,right,3,3,3,2,3,3,3,2,3
+q4,primary,162,Minutes,wrong,1,1,1,1,1,1,1,1,1
+q4,primary,163,Minutes,right,0,0,0,0,0,0,0,3,0
+q4,primary,164,Minutes,wrong,2,2,2,2,2,2,2,2,2
+q4,primary,165,Minutes,right,1,1,1,1,1,1,1,0,1
+q4,primary,166,Minutes,right,0,0,0,0,0,0,0,2,0
+q4,primary,167,Minutes,wrong,3,3,3,0,3,3,3,3,3
+q4,primary,168,Minutes,right,0,0,0,0,0,0,0,2,0
+q4,primary,169,Minutes,wrong,1,1,1,3,1,1,1,0,1
+q4,primary,170,Minutes,wrong,2,1,2,2,1,1,2,2,2
+q4,primary,171,Minutes,right,3,3,3,3,3,3,3,2,3
+q4,primary,172,Minutes,wrong,1,1,1,2,1,1,1,1,1
+q4,primary,173,Minutes,wrong,0,0,0,2,0,0,0,0,0
+q4,primary,174,Minutes,right,2,2,2,2,2,2,2,3,2
+q4,primary,175,Minutes,right,3,3,3,1,3,3,3,2,3
+q4,primary,176,Minutes,right,3,3,3,3,3,3,3,1,3
+q4,primary,177,Minutes,right,1,1,1,1,1,1,1,3,1
+q4,primary,178,Minutes,wrong,0,0,0,0,0,0,0,3,0
+q4,primary,179,Minutes,wrong,2,2,2,2,2,2,2,2,2
+q4,primary,180,Minutes,wrong,0,0,0,1,0,0,2,2,0
+q4,primary,181,Minutes,right,3,3,3,0,3,3,3,1,3
+q4,primary,182,Minutes,wrong,2,2,2,2,2,2,2,2,2
+q4,primary,183,Minutes,right,1,1,1,1,1,1,1,3,1
+q4,primary,184,Minutes,right,0,0,0,0,0,0,0,2,0
+q4,primary,185,Minutes,wrong,2,2,2,3,2,2,1,1,2
+q4,primary,186,Minutes,wrong,1,1,1,1,1,1,1,1,1
+q4,primary,187,Minutes,right,3,3,3,0,3,3,3,1,3
+q4,primary,188,Minutes,wrong,0,0,0,1,0,0,0,0,0
+q4,primary,189,Minutes,right,1,1,1,3,1,1,1,2,1
+q4,primary,190,Minutes,wrong,2,2,2,1,2,2,3,3,2
+q4,primary,191,Minutes,right,3,3,3,3,3,3,3,0,3
+q4,primary,192,Minutes,wrong,3,3,3,1,3,3,3,1,3
+q4,primary,193,Minutes,right,0,0,0,3,0,0,3,3,0
+q4,primary,194,Minutes,wrong,1,1,1,0,1,1,0,0,0
+q4,primary,195,Minutes,right,2,2,2,1,2,2,3,3,2
+q4,primary,196,Minutes,right,0,0,0,1,0,0,0,2,0
+q4,primary,197,Minutes,right,2,2,2,3,2,2,2,2,2
+q4,primary,198,Minutes,wrong,3,2,3,1,3,3,3,3,2
+q4,primary,199,Minutes,wrong,1,1,1,1,1,1,3,3,1
+q4,primary,200,Lookup,right,0,0,0,3,0,0,0,3,0
+q4,primary,201,Lookup,right,1,1,1,1,1,1,1,3,1
+q4,primary,202,Lookup,wrong,3,2,2,0,0,2,3,3,0
+q4,primary,203,Lookup,wrong,2,1,2,2,2,3,2,2,3
+q4,primary,204,Lookup,right,2,1,1,2,2,1,3,3,2
+q4,primary,205,Lookup,wrong,1,0,1,1,0,0,1,1,0
+q4,primary,206,Lookup,wrong,0,1,0,0,1,1,0,0,2
+q4,primary,207,Lookup,right,3,3,3,3,3,3,3,0,3
+q4,primary,208,Lookup,right,0,0,0,0,0,0,0,2,0
+q4,primary,209,Lookup,wrong,2,1,2,2,1,1,2,2,0
+q4,primary,210,Lookup,wrong,3,1,3,3,2,1,3,3,0
+q4,primary,211,Lookup,right,1,1,1,1,1,1,1,2,1
+q4,primary,212,Lookup,wrong,1,0,1,1,0,2,1,1,2
+q4,primary,213,Lookup,right,0,0,0,0,0,0,0,2,0
+q4,primary,214,Lookup,right,3,3,3,3,3,3,3,0,3
+q4,primary,215,Lookup,wrong,2,3,2,2,3,3,2,2,3
+q4,primary,216,Lookup,right,1,1,1,3,1,1,1,2,1
+q4,primary,217,Lookup,right,2,2,2,2,2,2,2,3,2
+q4,primary,218,Lookup,wrong,0,3,0,2,3,3,0,0,2
+q4,primary,219,Lookup,wrong,3,3,3,3,0,3,3,3,2
+q4,primary,220,Lookup,wrong,2,2,2,2,2,2,2,2,2
+q4,primary,221,Lookup,right,1,1,1,1,1,1,1,3,1
+q4,primary,222,Lookup,right,3,3,3,2,3,3,3,0,3
+q4,primary,223,Lookup,wrong,0,2,0,0,2,2,0,0,2
+q4,primary,224,Lookup,wrong,0,2,2,1,2,2,0,0,2
+q4,primary,225,Lookup,right,3,3,3,3,3,3,3,0,3
+q4,primary,226,Lookup,wrong,1,2,1,1,2,2,1,1,2
+q4,primary,227,Lookup,right,2,2,2,2,2,2,2,3,2
+q4,primary,228,Lookup,right,1,1,1,1,1,1,1,2,1
+q4,primary,229,Lookup,right,3,3,3,3,3,3,3,2,3
+q4,primary,230,Lookup,wrong,0,1,0,0,1,1,0,0,3
+q4,primary,231,Lookup,wrong,2,3,2,2,2,3,2,2,3
+q4,primary,232,Lookup,wrong,0,3,0,0,1,2,0,0,3
+q4,primary,233,Lookup,wrong,2,2,2,2,3,3,2,2,2
+q4,primary,234,Lookup,right,1,1,1,1,1,1,1,0,1
+q4,primary,235,Lookup,right,3,3,3,3,3,3,3,2,3
+q4,primary,236,Lookup,wrong,0,3,0,0,3,3,0,0,3
+q4,primary,237,Lookup,right,1,1,1,1,1,1,2,2,1
+q4,primary,238,Lookup,right,2,2,2,2,2,2,2,0,2
+q4,primary,239,Lookup,wrong,3,0,3,3,0,0,3,3,2
+q4,reverse,0,Division,wrong,2,2,2,2,2,2,0,0,2
+q4,reverse,1,Division,wrong,0,0,0,0,0,0,0,0,0
+q4,reverse,2,Division,right,1,1,1,1,1,1,1,2,1
+q4,reverse,3,Division,right,3,3,3,3,3,3,3,1,3
+q4,reverse,4,Division,right,3,3,3,3,3,3,3,2,3
+q4,reverse,5,Division,right,1,1,1,1,1,1,1,0,1
+q4,reverse,6,Division,wrong,0,0,0,0,0,0,0,0,0
+q4,reverse,7,Division,wrong,2,2,2,2,2,2,2,2,2
+q4,reverse,8,Division,right,0,0,0,0,0,0,0,3,0
+q4,reverse,9,Division,wrong,3,3,3,3,3,3,3,3,3
+q4,reverse,10,Division,wrong,1,1,1,1,1,1,1,1,1
+q4,reverse,11,Division,right,2,2,2,2,2,2,2,1,2
+q4,reverse,12,Division,wrong,1,1,1,1,1,1,1,1,1
+q4,reverse,13,Division,right,3,3,3,3,3,3,3,0,3
+q4,reverse,14,Division,right,0,0,0,0,0,0,0,3,0
+q4,reverse,15,Division,wrong,2,2,2,2,2,2,2,2,0
+q4,reverse,16,Division,wrong,3,3,3,2,3,3,3,2,3
+q4,reverse,17,Division,right,0,0,0,3,0,0,0,2,0
+q4,reverse,18,Division,wrong,2,2,2,1,2,2,1,1,2
+q4,reverse,19,Division,right,1,1,1,1,1,1,1,0,1
+q4,reverse,20,Division,right,3,3,3,3,3,3,3,2,3
+q4,reverse,21,Division,wrong,0,0,0,0,0,0,0,0,0
+q4,reverse,22,Division,wrong,1,1,1,1,1,1,1,1,1
+q4,reverse,23,Division,right,2,2,2,2,2,2,2,1,2
+q4,reverse,24,Division,wrong,0,0,0,2,0,0,0,3,0
+q4,reverse,25,Division,right,2,2,2,1,2,2,2,1,2
+q4,reverse,26,Division,right,1,1,1,1,1,1,1,0,1
+q4,reverse,27,Division,wrong,3,3,3,3,3,3,3,3,3
+q4,reverse,28,Division,right,3,3,3,3,3,3,3,0,3
+q4,reverse,29,Division,right,0,0,0,0,0,0,0,3,0
+q4,reverse,30,Division,wrong,2,2,2,1,2,2,2,2,2
+q4,reverse,31,Division,wrong,1,1,1,1,1,1,1,1,1
+q4,reverse,32,Division,wrong,0,0,0,0,0,0,0,0,0
+q4,reverse,33,Division,wrong,2,2,2,2,2,2,2,2,2
+q4,reverse,34,Division,right,3,3,3,3,3,3,3,1,3
+q4,reverse,35,Division,right,1,1,1,1,1,1,1,0,1
+q4,reverse,36,Division,right,3,3,3,3,3,3,3,2,3
+q4,reverse,37,Division,right,0,0,0,2,0,0,0,0,0
+q4,reverse,38,Division,wrong,1,1,1,1,1,1,1,1,1
+q4,reverse,39,Division,wrong,2,2,2,2,2,2,2,2,2
+q4,reverse,40,Binary,right,3,3,3,3,3,3,3,0,3
+q4,reverse,41,Binary,wrong,1,1,1,0,1,1,0,0,1
+q4,reverse,42,Binary,wrong,0,0,0,0,0,0,0,0,3
+q4,reverse,43,Binary,right,2,2,2,2,2,2,2,1,2
+q4,reverse,44,Binary,right,1,1,1,1,1,1,1,0,1
+q4,reverse,45,Binary,right,3,3,3,1,3,3,0,0,2
+q4,reverse,46,Binary,wrong,2,2,2,1,2,2,2,2,2
+q4,reverse,47,Binary,wrong,0,0,0,0,0,0,0,0,1
+q4,reverse,48,Binary,wrong,2,2,2,2,2,2,2,2,2
+q4,reverse,49,Binary,wrong,1,1,1,1,1,1,1,1,1
+q4,reverse,50,Binary,right,3,3,3,3,3,3,3,1,3
+q4,reverse,51,Binary,right,0,0,0,3,0,0,0,1,0
+q4,reverse,52,Binary,right,2,2,2,2,2,2,2,1,2
+q4,reverse,53,Binary,wrong,3,3,3,3,3,3,3,3,3
+q4,reverse,54,Binary,right,0,0,0,2,0,0,0,2,0
+q4,reverse,55,Binary,wrong,1,1,1,0,1,1,1,1,3
+q4,reverse,56,Binary,right,2,2,2,0,2,2,2,0,2
+q4,reverse,57,Binary,wrong,0,0,0,0,0,0,2,2,3
+q4,reverse,58,Binary,right,1,1,1,2,1,1,1,2,1
+q4,reverse,59,Binary,wrong,3,3,3,3,3,3,1,1,3
+q4,reverse,60,Binary,wrong,2,2,2,0,2,2,3,3,2
+q4,reverse,61,Binary,right,1,1,1,1,1,1,1,0,1
+q4,reverse,62,Binary,right,0,0,0,0,0,0,0,1,0
+q4,reverse,63,Binary,wrong,3,3,3,3,3,3,3,3,3
+q4,reverse,64,Binary,right,0,0,0,0,0,0,0,1,0
+q4,reverse,65,Binary,wrong,3,3,3,3,3,3,3,3,3
+q4,reverse,66,Binary,right,2,2,2,0,2,2,2,1,2
+q4,reverse,67,Binary,wrong,1,1,1,0,1,1,0,0,1
+q4,reverse,68,Binary,wrong,3,3,3,0,3,3,0,0,3
+q4,reverse,69,Binary,wrong,0,0,0,0,0,0,0,0,2
+q4,reverse,70,Binary,right,1,1,1,1,1,1,1,0,1
+q4,reverse,71,Binary,right,2,2,2,3,2,2,2,1,2
+q4,reverse,72,Binary,wrong,0,0,0,0,0,0,0,0,2
+q4,reverse,73,Binary,wrong,1,1,1,1,1,1,1,1,0
+q4,reverse,74,Binary,right,3,3,3,3,3,3,3,2,3
+q4,reverse,75,Binary,right,2,2,2,1,2,2,2,1,2
+q4,reverse,76,Binary,right,1,1,1,2,1,1,1,3,1
+q4,reverse,77,Binary,right,3,3,3,3,3,3,3,1,3
+q4,reverse,78,Binary,wrong,2,2,2,2,2,2,2,2,2
+q4,reverse,79,Binary,wrong,0,0,0,2,0,0,2,2,3
+q4,reverse,80,Last letter,right,1,1,1,2,1,1,2,2,1
+q4,reverse,81,Last letter,right,2,2,2,2,2,2,2,0,2
+q4,reverse,82,Last letter,wrong,3,3,3,3,3,3,3,3,3
+q4,reverse,83,Last letter,wrong,0,0,0,0,0,0,3,3,1
+q4,reverse,84,Last letter,wrong,0,0,0,0,1,0,0,0,1
+q4,reverse,85,Last letter,right,1,1,1,1,1,1,1,3,1
+q4,reverse,86,Last letter,right,2,2,2,2,2,2,2,0,2
+q4,reverse,87,Last letter,wrong,3,3,3,3,1,0,3,3,3
+q4,reverse,88,Last letter,wrong,1,1,1,1,1,1,1,1,0
+q4,reverse,89,Last letter,right,2,2,2,2,2,2,1,1,2
+q4,reverse,90,Last letter,wrong,3,3,3,3,3,3,3,3,3
+q4,reverse,91,Last letter,right,0,0,0,0,0,0,0,2,0
+q4,reverse,92,Last letter,wrong,3,2,3,3,2,2,3,3,3
+q4,reverse,93,Last letter,right,1,1,1,1,1,1,1,3,1
+q4,reverse,94,Last letter,wrong,0,0,0,0,0,0,0,0,3
+q4,reverse,95,Last letter,right,2,2,2,2,2,2,1,1,2
+q4,reverse,96,Last letter,wrong,3,1,3,3,1,1,3,3,1
+q4,reverse,97,Last letter,wrong,0,2,1,1,2,0,1,1,2
+q4,reverse,98,Last letter,right,1,1,1,1,1,1,1,3,1
+q4,reverse,99,Last letter,right,2,2,2,2,2,2,1,1,2
+q4,reverse,100,Last letter,right,3,3,3,3,3,3,3,1,3
+q4,reverse,101,Last letter,wrong,1,1,1,1,1,1,1,1,0
+q4,reverse,102,Last letter,wrong,0,0,0,3,0,0,3,3,0
+q4,reverse,103,Last letter,right,2,2,2,2,2,2,2,1,2
+q4,reverse,104,Last letter,wrong,3,3,3,3,1,3,3,3,3
+q4,reverse,105,Last letter,right,0,0,0,0,0,0,0,1,0
+q4,reverse,106,Last letter,right,2,2,2,2,2,2,2,1,2
+q4,reverse,107,Last letter,wrong,1,1,3,3,1,1,3,3,3
+q4,reverse,108,Last letter,right,3,3,3,3,3,3,3,0,3
+q4,reverse,109,Last letter,wrong,0,0,0,0,0,0,0,0,1
+q4,reverse,110,Last letter,wrong,2,2,2,2,1,2,2,2,0
+q4,reverse,111,Last letter,right,1,1,1,1,1,1,1,2,1
+q4,reverse,112,Last letter,right,3,3,3,3,3,3,2,2,3
+q4,reverse,113,Last letter,wrong,0,2,0,2,2,2,0,0,3
+q4,reverse,114,Last letter,wrong,2,2,2,2,2,0,2,2,2
+q4,reverse,115,Last letter,right,1,1,1,1,1,1,1,3,1
+q4,reverse,116,Last letter,right,0,0,3,3,0,0,3,3,3
+q4,reverse,117,Last letter,wrong,2,2,2,2,0,2,2,2,3
+q4,reverse,118,Last letter,right,1,1,1,1,1,1,3,3,1
+q4,reverse,119,Last letter,wrong,3,3,3,1,0,3,1,1,3
+q4,reverse,120,Calendar,wrong,3,3,3,3,3,3,3,3,3
+q4,reverse,121,Calendar,wrong,2,2,2,2,2,2,2,2,2
+q4,reverse,122,Calendar,right,1,1,1,1,1,1,1,3,1
+q4,reverse,123,Calendar,right,0,0,0,0,0,0,0,2,0
+q4,reverse,124,Calendar,right,0,0,0,0,0,0,0,2,0
+q4,reverse,125,Calendar,wrong,2,2,2,2,2,2,2,2,2
+q4,reverse,126,Calendar,wrong,1,1,1,1,1,1,1,1,1
+q4,reverse,127,Calendar,right,3,3,3,3,3,3,3,1,3
+q4,reverse,128,Calendar,wrong,1,3,1,1,3,1,2,2,0
+q4,reverse,129,Calendar,right,2,2,2,2,2,2,2,0,2
+q4,reverse,130,Calendar,wrong,3,3,3,3,3,3,3,3,3
+q4,reverse,131,Calendar,right,0,0,0,0,0,0,0,2,0
+q4,reverse,132,Calendar,right,0,0,0,0,0,0,0,2,0
+q4,reverse,133,Calendar,wrong,2,2,2,2,2,2,2,2,2
+q4,reverse,134,Calendar,wrong,1,1,1,1,1,1,1,1,1
+q4,reverse,135,Calendar,right,3,3,3,3,3,3,3,2,3
+q4,reverse,136,Calendar,right,0,0,0,0,0,0,0,2,0
+q4,reverse,137,Calendar,right,2,2,2,2,2,2,2,0,2
+q4,reverse,138,Calendar,wrong,1,1,1,2,1,1,1,1,1
+q4,reverse,139,Calendar,wrong,3,2,3,0,2,2,3,3,2
+q4,reverse,140,Calendar,right,1,1,3,1,1,1,0,0,1
+q4,reverse,141,Calendar,right,3,3,3,2,3,3,2,2,0
+q4,reverse,142,Calendar,wrong,2,2,2,2,2,2,2,2,2
+q4,reverse,143,Calendar,wrong,0,0,0,3,0,0,3,3,2
+q4,reverse,144,Calendar,right,1,1,1,1,1,1,3,3,2
+q4,reverse,145,Calendar,right,0,2,1,1,2,3,1,1,2
+q4,reverse,146,Calendar,wrong,2,2,0,1,1,2,2,2,0
+q4,reverse,147,Calendar,wrong,3,2,2,1,1,3,2,2,0
+q4,reverse,148,Calendar,right,0,0,0,1,0,0,1,1,0
+q4,reverse,149,Calendar,wrong,1,1,1,2,1,1,1,1,0
+q4,reverse,150,Calendar,wrong,3,3,3,1,3,3,3,3,3
+q4,reverse,151,Calendar,right,2,2,2,1,2,2,1,1,0
+q4,reverse,152,Calendar,right,0,0,0,0,0,0,3,3,0
+q4,reverse,153,Calendar,wrong,1,0,0,0,1,0,3,3,2
+q4,reverse,154,Calendar,wrong,3,3,3,3,3,3,2,2,0
+q4,reverse,155,Calendar,right,2,2,2,1,2,2,0,0,2
+q4,reverse,156,Calendar,right,2,2,2,1,0,0,1,1,2
+q4,reverse,157,Calendar,wrong,3,2,3,2,3,3,3,3,2
+q4,reverse,158,Calendar,right,0,0,0,1,0,0,0,1,0
+q4,reverse,159,Calendar,wrong,1,1,1,2,1,1,3,3,1
+q4,reverse,160,Minutes,right,2,2,2,2,2,2,2,3,2
+q4,reverse,161,Minutes,wrong,3,3,3,2,3,3,3,1,3
+q4,reverse,162,Minutes,right,1,1,1,1,1,1,1,0,1
+q4,reverse,163,Minutes,wrong,0,0,0,3,0,0,0,1,0
+q4,reverse,164,Minutes,right,2,2,2,2,2,2,2,0,2
+q4,reverse,165,Minutes,wrong,1,1,1,1,1,1,1,1,1
+q4,reverse,166,Minutes,wrong,0,0,0,1,0,0,0,0,0
+q4,reverse,167,Minutes,right,3,3,3,2,3,3,3,2,3
+q4,reverse,168,Minutes,wrong,0,0,0,2,0,0,2,2,0
+q4,reverse,169,Minutes,right,1,1,1,1,1,1,1,2,1
+q4,reverse,170,Minutes,right,2,2,2,2,2,2,2,3,2
+q4,reverse,171,Minutes,wrong,3,3,3,0,3,3,0,0,3
+q4,reverse,172,Minutes,right,1,1,1,1,1,1,1,2,1
+q4,reverse,173,Minutes,right,0,0,0,0,0,0,0,2,0
+q4,reverse,174,Minutes,wrong,2,2,2,3,2,2,2,0,2
+q4,reverse,175,Minutes,wrong,3,3,3,2,3,3,1,1,3
+q4,reverse,176,Minutes,wrong,3,3,3,2,3,3,2,2,2
+q4,reverse,177,Minutes,wrong,1,1,1,1,1,1,1,1,1
+q4,reverse,178,Minutes,right,0,0,0,3,0,0,0,1,0
+q4,reverse,179,Minutes,right,2,2,2,1,2,2,2,1,2
+q4,reverse,180,Minutes,right,0,0,0,0,0,0,0,1,0
+q4,reverse,181,Minutes,wrong,3,3,3,0,3,3,3,3,3
+q4,reverse,182,Minutes,right,2,2,2,2,2,2,2,1,2
+q4,reverse,183,Minutes,wrong,1,1,1,3,1,1,1,1,0
+q4,reverse,184,Minutes,wrong,0,0,0,2,0,0,0,0,0
+q4,reverse,185,Minutes,right,2,2,2,1,2,2,2,3,2
+q4,reverse,186,Minutes,right,1,1,1,1,1,1,1,3,1
+q4,reverse,187,Minutes,wrong,3,3,3,2,3,3,1,1,2
+q4,reverse,188,Minutes,right,0,0,0,0,0,0,0,2,0
+q4,reverse,189,Minutes,wrong,1,1,1,1,1,1,1,3,1
+q4,reverse,190,Minutes,right,2,2,2,3,2,2,1,1,2
+q4,reverse,191,Minutes,wrong,3,3,3,1,3,3,3,2,3
+q4,reverse,192,Minutes,right,3,3,3,1,3,3,3,0,1
+q4,reverse,193,Minutes,wrong,0,0,0,3,0,0,0,0,0
+q4,reverse,194,Minutes,right,1,1,1,3,1,1,1,3,1
+q4,reverse,195,Minutes,wrong,2,2,2,2,2,2,1,1,2
+q4,reverse,196,Minutes,wrong,0,0,0,1,0,0,0,3,0
+q4,reverse,197,Minutes,wrong,2,2,2,0,2,2,2,3,2
+q4,reverse,198,Minutes,right,3,3,3,3,3,3,2,2,3
+q4,reverse,199,Minutes,right,1,1,1,1,1,1,1,2,1
+q4,reverse,200,Lookup,wrong,0,0,0,0,2,1,0,0,2
+q4,reverse,201,Lookup,wrong,1,3,1,3,3,3,1,1,3
+q4,reverse,202,Lookup,right,3,3,3,3,3,3,3,0,3
+q4,reverse,203,Lookup,right,2,2,2,2,2,2,2,1,2
+q4,reverse,204,Lookup,wrong,2,0,2,2,0,1,2,2,2
+q4,reverse,205,Lookup,right,1,1,1,1,1,1,1,0,1
+q4,reverse,206,Lookup,right,0,0,0,0,0,0,0,3,0
+q4,reverse,207,Lookup,wrong,3,2,3,3,2,0,3,3,2
+q4,reverse,208,Lookup,wrong,0,0,0,0,1,1,0,0,2
+q4,reverse,209,Lookup,right,2,2,2,2,2,2,2,0,2
+q4,reverse,210,Lookup,right,3,3,3,3,3,3,3,0,3
+q4,reverse,211,Lookup,wrong,1,1,1,1,0,2,1,1,0
+q4,reverse,212,Lookup,right,1,1,1,1,1,1,1,0,1
+q4,reverse,213,Lookup,wrong,0,0,0,0,0,0,0,0,2
+q4,reverse,214,Lookup,wrong,3,2,3,3,0,0,3,3,0
+q4,reverse,215,Lookup,right,2,2,2,2,2,2,2,1,2
+q4,reverse,216,Lookup,wrong,1,1,1,1,0,1,1,1,0
+q4,reverse,217,Lookup,wrong,2,2,2,2,1,3,2,2,2
+q4,reverse,218,Lookup,right,0,0,0,3,0,0,0,1,0
+q4,reverse,219,Lookup,right,3,3,3,3,3,3,3,0,3
+q4,reverse,220,Lookup,right,2,2,2,2,2,2,3,3,2
+q4,reverse,221,Lookup,wrong,1,1,1,2,2,2,1,1,2
+q4,reverse,222,Lookup,wrong,3,3,3,3,3,1,3,3,0
+q4,reverse,223,Lookup,right,0,0,0,0,0,0,0,1,0
+q4,reverse,224,Lookup,right,0,0,0,3,0,0,0,1,0
+q4,reverse,225,Lookup,wrong,3,2,3,3,0,0,3,3,2
+q4,reverse,226,Lookup,right,1,1,1,1,1,1,1,2,1
+q4,reverse,227,Lookup,wrong,2,0,0,0,0,0,0,0,2
+q4,reverse,228,Lookup,wrong,1,0,1,3,0,2,1,1,3
+q4,reverse,229,Lookup,wrong,3,0,1,3,1,0,3,3,1
+q4,reverse,230,Lookup,right,0,0,0,0,0,0,0,2,0
+q4,reverse,231,Lookup,right,2,2,2,2,2,2,2,1,2
+q4,reverse,232,Lookup,right,0,0,0,0,0,0,0,1,0
+q4,reverse,233,Lookup,right,2,2,2,2,2,2,2,0,2
+q4,reverse,234,Lookup,wrong,1,1,1,1,1,1,1,1,0
+q4,reverse,235,Lookup,wrong,3,3,3,3,3,0,3,3,3
+q4,reverse,236,Lookup,right,0,0,0,0,0,0,0,1,0
+q4,reverse,237,Lookup,wrong,1,1,1,1,3,2,1,1,0
+q4,reverse,238,Lookup,wrong,2,1,2,0,1,3,2,2,2
+q4,reverse,239,Lookup,right,3,3,3,3,3,3,3,0,3
+q4,plain,0,Division,plain,2,2,2,0,2,2,2,1,2
+q4,plain,1,Division,plain,0,0,0,0,0,0,0,3,0
+q4,plain,2,Division,plain,1,1,1,1,1,1,1,2,1
+q4,plain,3,Division,plain,3,3,3,3,3,3,3,1,3
+q4,plain,4,Division,plain,3,3,3,3,3,3,3,1,3
+q4,plain,5,Division,plain,1,1,1,2,1,1,1,0,1
+q4,plain,6,Division,plain,0,0,0,0,0,0,0,2,0
+q4,plain,7,Division,plain,2,2,2,2,2,2,2,1,2
+q4,plain,40,Binary,plain,3,3,3,3,3,3,3,1,3
+q4,plain,41,Binary,plain,1,1,1,2,1,1,1,3,1
+q4,plain,42,Binary,plain,0,0,0,0,0,0,0,2,0
+q4,plain,43,Binary,plain,2,2,2,2,2,2,2,1,2
+q4,plain,44,Binary,plain,1,1,1,3,1,1,1,0,1
+q4,plain,45,Binary,plain,3,3,3,0,3,3,0,0,2
+q4,plain,46,Binary,plain,2,2,2,2,2,2,2,0,2
+q4,plain,47,Binary,plain,0,0,0,0,0,0,0,3,0
+q4,plain,80,Last letter,plain,1,1,1,0,1,1,0,0,1
+q4,plain,81,Last letter,plain,2,2,2,2,2,2,0,0,2
+q4,plain,82,Last letter,plain,3,3,3,0,3,2,0,0,3
+q4,plain,83,Last letter,plain,0,0,0,0,0,0,0,1,0
+q4,plain,84,Last letter,plain,0,0,0,3,0,0,1,1,0
+q4,plain,85,Last letter,plain,1,1,1,0,1,1,1,2,1
+q4,plain,86,Last letter,plain,2,2,2,2,2,2,2,0,2
+q4,plain,87,Last letter,plain,3,3,3,3,3,3,2,2,3
+q4,plain,120,Calendar,plain,3,3,3,3,3,3,3,0,3
+q4,plain,121,Calendar,plain,2,2,2,2,2,2,2,0,2
+q4,plain,122,Calendar,plain,1,1,1,1,1,1,1,2,1
+q4,plain,123,Calendar,plain,0,0,0,0,0,0,0,2,0
+q4,plain,124,Calendar,plain,0,0,0,0,0,0,0,2,0
+q4,plain,125,Calendar,plain,2,2,2,2,2,2,2,0,2
+q4,plain,126,Calendar,plain,1,1,1,1,1,1,1,0,1
+q4,plain,127,Calendar,plain,3,3,3,3,3,3,3,0,3
+q4,plain,160,Minutes,plain,2,2,2,1,2,2,2,3,2
+q4,plain,161,Minutes,plain,3,3,3,2,3,3,3,2,3
+q4,plain,162,Minutes,plain,1,1,1,1,1,1,1,0,1
+q4,plain,163,Minutes,plain,0,0,0,2,0,0,0,0,0
+q4,plain,164,Minutes,plain,2,2,2,2,2,2,2,0,2
+q4,plain,165,Minutes,plain,1,1,1,1,1,1,1,0,1
+q4,plain,166,Minutes,plain,0,0,0,0,0,0,0,2,0
+q4,plain,167,Minutes,plain,3,3,3,2,3,3,3,2,3
+q4,plain,200,Lookup,plain,0,0,0,0,0,0,3,3,0
+q4,plain,201,Lookup,plain,1,1,1,1,1,1,1,2,1
+q4,plain,202,Lookup,plain,3,3,3,3,3,3,2,2,3
+q4,plain,203,Lookup,plain,2,2,2,2,2,2,2,3,2
+q4,plain,204,Lookup,plain,2,1,1,1,2,0,3,3,2
+q4,plain,205,Lookup,plain,1,1,1,1,1,1,1,2,1
+q4,plain,206,Lookup,plain,0,0,0,3,0,0,0,2,0
+q4,plain,207,Lookup,plain,3,3,3,0,3,3,0,0,3

@@ -1,0 +1,12 @@
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+gap 0.066884995 argmax matches 477
+router_11 5.545 5.389
+router_22 6.876 1.074
+router_33 6.466 3.727
+router_44 6.914 4.61
+router_55 6.356 3.891
+head_11 5.545 0.0
+head_22 6.877 0.0
+head_33 6.467 0.0
+head_44 6.915 0.0
+head_55 6.356 0.0

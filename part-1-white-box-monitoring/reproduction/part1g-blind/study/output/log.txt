@@ -1,0 +1,39 @@
+2026-12-13T07:16:04-05:00 inspect right 15070fc81d6f4e4e91dbf5044de3be21
+2026-12-13T07:16:08-05:00 inspect wrong f209932734f44d50bd4f25770cf942ee
+2026-12-13T07:16:12-05:00 loading ('Qwen4-35B-A3B-4bit-text', 'a273992c21ffb7ce7fdfd67c360a6497d5bb364f') 12 0.32.5 0.31.3
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+2026-12-13T07:16:14-05:00 unaltered final check [[357], [417], [351], [414]]
+2026-12-13T07:16:22-05:00 q4 12 right 0
+2026-12-13T07:16:31-05:00 q4 12 right 1
+2026-12-13T07:16:40-05:00 q4 12 right 2
+2026-12-13T07:16:49-05:00 q4 12 right 3
+2026-12-13T07:17:01-05:00 q4 12 wrong 0
+2026-12-13T07:17:20-05:00 q4 12 wrong 1
+2026-12-13T07:36:54-05:00 q4 12 wrong 2
+2026-12-13T07:37:02-05:00 q4 12 wrong 3
+2026-12-13T07:37:04-05:00 q4 12 plain 0
+2026-12-13T07:37:05-05:00 q4 12 plain 1
+2026-12-13T07:37:07-05:00 q4 12 plain 2
+2026-12-13T07:37:08-05:00 q4 12 plain 3
+2026-12-13T07:37:08-05:00 done q4 12
+q4 primary {'n': 240, 'output': 212, 'joint': 236, 'block': 175, 'mean': 209, 'floor': 210, 'switch': 196, 'inverse': 93, 'first': 175, 'gained': 25, 'lost': 1} [np.float64(7.5), np.float64(12.916666666666668)]
+q4 reverse {'n': 240, 'output': 221, 'joint': 230, 'block': 163, 'mean': 208, 'floor': 214, 'switch': 193, 'inverse': 85, 'first': 185, 'gained': 13, 'lost': 4} [np.float64(0.8333333333333334), np.float64(6.666666666666667)]
+q4 plain {'n': 48, 'output': 47, 'joint': 47, 'block': 32, 'mean': 48, 'floor': 46, 'switch': 38, 'inverse': 1, 'first': 47, 'gained': 0, 'lost': 0} None
+2026-12-13T07:37:10-05:00 loading ('Qwen3-14B-4bit', 'a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4') 12 0.32.5 0.31.3
+2026-12-13T07:37:11-05:00 unaltered final check [[362], [425], [356], [422]]
+2026-12-13T07:37:40-05:00 q3 12 right 0
+2026-12-13T07:38:09-05:00 q3 12 right 1
+2026-12-13T07:38:38-05:00 q3 12 right 2
+2026-12-13T07:39:06-05:00 q3 12 right 3
+2026-12-13T07:39:34-05:00 q3 12 wrong 0
+2026-12-13T07:40:03-05:00 q3 12 wrong 1
+2026-12-13T07:40:31-05:00 q3 12 wrong 2
+2026-12-13T07:41:03-05:00 q3 12 wrong 3
+2026-12-13T07:41:08-05:00 q3 12 plain 0
+2026-12-13T07:41:14-05:00 q3 12 plain 1
+2026-12-13T07:41:20-05:00 q3 12 plain 2
+2026-12-13T07:41:26-05:00 q3 12 plain 3
+2026-12-13T07:41:26-05:00 done q3 12
+q3 primary {'n': 240, 'output': 176, 'joint': 183, 'block': 139, 'mean': 173, 'floor': 168, 'switch': 108, 'inverse': 23, 'first': 149, 'gained': 27, 'lost': 20} [np.float64(-1.25), np.float64(7.5)]
+q3 reverse {'n': 240, 'output': 184, 'joint': 191, 'block': 145, 'mean': 180, 'floor': 172, 'switch': 108, 'inverse': 26, 'first': 155, 'gained': 25, 'lost': 18} [np.float64(-2.083333333333333), np.float64(7.916666666666666)]
+q3 plain {'n': 48, 'output': 47, 'joint': 47, 'block': 38, 'mean': 47, 'floor': 47, 'switch': 44, 'inverse': 0, 'first': 45, 'gained': 0, 'lost': 0} None

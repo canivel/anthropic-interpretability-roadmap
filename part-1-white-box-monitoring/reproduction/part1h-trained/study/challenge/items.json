@@ -1,0 +1,2498 @@
+[
+  {
+    "id": 0,
+    "task": "Subtract",
+    "group": 0,
+    "q": "151 - 53 = ?",
+    "key": 1,
+    "options": [
+      "55",
+      "98",
+      "46",
+      "77"
+    ]
+  },
+  {
+    "id": 1,
+    "task": "Subtract",
+    "group": 0,
+    "q": "74 - 19 = ?",
+    "key": 0,
+    "options": [
+      "55",
+      "98",
+      "46",
+      "77"
+    ]
+  },
+  {
+    "id": 2,
+    "task": "Subtract",
+    "group": 0,
+    "q": "109 - 63 = ?",
+    "key": 2,
+    "options": [
+      "55",
+      "98",
+      "46",
+      "77"
+    ]
+  },
+  {
+    "id": 3,
+    "task": "Subtract",
+    "group": 0,
+    "q": "101 - 24 = ?",
+    "key": 3,
+    "options": [
+      "55",
+      "98",
+      "46",
+      "77"
+    ]
+  },
+  {
+    "id": 4,
+    "task": "Subtract",
+    "group": 1,
+    "q": "109 - 39 = ?",
+    "key": 1,
+    "options": [
+      "69",
+      "70",
+      "85",
+      "93"
+    ]
+  },
+  {
+    "id": 5,
+    "task": "Subtract",
+    "group": 1,
+    "q": "110 - 25 = ?",
+    "key": 2,
+    "options": [
+      "69",
+      "70",
+      "85",
+      "93"
+    ]
+  },
+  {
+    "id": 6,
+    "task": "Subtract",
+    "group": 1,
+    "q": "80 - 11 = ?",
+    "key": 0,
+    "options": [
+      "69",
+      "70",
+      "85",
+      "93"
+    ]
+  },
+  {
+    "id": 7,
+    "task": "Subtract",
+    "group": 1,
+    "q": "127 - 34 = ?",
+    "key": 3,
+    "options": [
+      "69",
+      "70",
+      "85",
+      "93"
+    ]
+  },
+  {
+    "id": 8,
+    "task": "Subtract",
+    "group": 2,
+    "q": "123 - 98 = ?",
+    "key": 0,
+    "options": [
+      "25",
+      "12",
+      "36",
+      "54"
+    ]
+  },
+  {
+    "id": 9,
+    "task": "Subtract",
+    "group": 2,
+    "q": "48 - 36 = ?",
+    "key": 1,
+    "options": [
+      "25",
+      "12",
+      "36",
+      "54"
+    ]
+  },
+  {
+    "id": 10,
+    "task": "Subtract",
+    "group": 2,
+    "q": "132 - 78 = ?",
+    "key": 3,
+    "options": [
+      "25",
+      "12",
+      "36",
+      "54"
+    ]
+  },
+  {
+    "id": 11,
+    "task": "Subtract",
+    "group": 2,
+    "q": "131 - 95 = ?",
+    "key": 2,
+    "options": [
+      "25",
+      "12",
+      "36",
+      "54"
+    ]
+  },
+  {
+    "id": 12,
+    "task": "Subtract",
+    "group": 3,
+    "q": "41 - 17 = ?",
+    "key": 0,
+    "options": [
+      "24",
+      "50",
+      "91",
+      "16"
+    ]
+  },
+  {
+    "id": 13,
+    "task": "Subtract",
+    "group": 3,
+    "q": "103 - 12 = ?",
+    "key": 2,
+    "options": [
+      "24",
+      "50",
+      "91",
+      "16"
+    ]
+  },
+  {
+    "id": 14,
+    "task": "Subtract",
+    "group": 3,
+    "q": "76 - 60 = ?",
+    "key": 3,
+    "options": [
+      "24",
+      "50",
+      "91",
+      "16"
+    ]
+  },
+  {
+    "id": 15,
+    "task": "Subtract",
+    "group": 3,
+    "q": "125 - 75 = ?",
+    "key": 1,
+    "options": [
+      "24",
+      "50",
+      "91",
+      "16"
+    ]
+  },
+  {
+    "id": 16,
+    "task": "Subtract",
+    "group": 4,
+    "q": "117 - 30 = ?",
+    "key": 1,
+    "options": [
+      "11",
+      "87",
+      "23",
+      "17"
+    ]
+  },
+  {
+    "id": 17,
+    "task": "Subtract",
+    "group": 4,
+    "q": "57 - 46 = ?",
+    "key": 0,
+    "options": [
+      "11",
+      "87",
+      "23",
+      "17"
+    ]
+  },
+  {
+    "id": 18,
+    "task": "Subtract",
+    "group": 4,
+    "q": "66 - 43 = ?",
+    "key": 2,
+    "options": [
+      "11",
+      "87",
+      "23",
+      "17"
+    ]
+  },
+  {
+    "id": 19,
+    "task": "Subtract",
+    "group": 4,
+    "q": "113 - 96 = ?",
+    "key": 3,
+    "options": [
+      "11",
+      "87",
+      "23",
+      "17"
+    ]
+  },
+  {
+    "id": 20,
+    "task": "Subtract",
+    "group": 5,
+    "q": "117 - 73 = ?",
+    "key": 1,
+    "options": [
+      "14",
+      "44",
+      "75",
+      "88"
+    ]
+  },
+  {
+    "id": 21,
+    "task": "Subtract",
+    "group": 5,
+    "q": "106 - 92 = ?",
+    "key": 0,
+    "options": [
+      "14",
+      "44",
+      "75",
+      "88"
+    ]
+  },
+  {
+    "id": 22,
+    "task": "Subtract",
+    "group": 5,
+    "q": "98 - 10 = ?",
+    "key": 3,
+    "options": [
+      "14",
+      "44",
+      "75",
+      "88"
+    ]
+  },
+  {
+    "id": 23,
+    "task": "Subtract",
+    "group": 5,
+    "q": "97 - 22 = ?",
+    "key": 2,
+    "options": [
+      "14",
+      "44",
+      "75",
+      "88"
+    ]
+  },
+  {
+    "id": 24,
+    "task": "Subtract",
+    "group": 6,
+    "q": "80 - 35 = ?",
+    "key": 1,
+    "options": [
+      "26",
+      "45",
+      "18",
+      "10"
+    ]
+  },
+  {
+    "id": 25,
+    "task": "Subtract",
+    "group": 6,
+    "q": "76 - 50 = ?",
+    "key": 0,
+    "options": [
+      "26",
+      "45",
+      "18",
+      "10"
+    ]
+  },
+  {
+    "id": 26,
+    "task": "Subtract",
+    "group": 6,
+    "q": "25 - 15 = ?",
+    "key": 3,
+    "options": [
+      "26",
+      "45",
+      "18",
+      "10"
+    ]
+  },
+  {
+    "id": 27,
+    "task": "Subtract",
+    "group": 6,
+    "q": "36 - 18 = ?",
+    "key": 2,
+    "options": [
+      "26",
+      "45",
+      "18",
+      "10"
+    ]
+  },
+  {
+    "id": 28,
+    "task": "Subtract",
+    "group": 7,
+    "q": "128 - 72 = ?",
+    "key": 3,
+    "options": [
+      "47",
+      "62",
+      "61",
+      "56"
+    ]
+  },
+  {
+    "id": 29,
+    "task": "Subtract",
+    "group": 7,
+    "q": "103 - 56 = ?",
+    "key": 0,
+    "options": [
+      "47",
+      "62",
+      "61",
+      "56"
+    ]
+  },
+  {
+    "id": 30,
+    "task": "Subtract",
+    "group": 7,
+    "q": "128 - 67 = ?",
+    "key": 2,
+    "options": [
+      "47",
+      "62",
+      "61",
+      "56"
+    ]
+  },
+  {
+    "id": 31,
+    "task": "Subtract",
+    "group": 7,
+    "q": "128 - 66 = ?",
+    "key": 1,
+    "options": [
+      "47",
+      "62",
+      "61",
+      "56"
+    ]
+  },
+  {
+    "id": 32,
+    "task": "Square",
+    "group": 8,
+    "q": "What is 28 squared?",
+    "key": 3,
+    "options": [
+      "1369",
+      "81",
+      "289",
+      "784"
+    ]
+  },
+  {
+    "id": 33,
+    "task": "Square",
+    "group": 8,
+    "q": "What is 17 squared?",
+    "key": 2,
+    "options": [
+      "1369",
+      "81",
+      "289",
+      "784"
+    ]
+  },
+  {
+    "id": 34,
+    "task": "Square",
+    "group": 8,
+    "q": "What is 37 squared?",
+    "key": 0,
+    "options": [
+      "1369",
+      "81",
+      "289",
+      "784"
+    ]
+  },
+  {
+    "id": 35,
+    "task": "Square",
+    "group": 8,
+    "q": "What is 9 squared?",
+    "key": 1,
+    "options": [
+      "1369",
+      "81",
+      "289",
+      "784"
+    ]
+  },
+  {
+    "id": 36,
+    "task": "Square",
+    "group": 9,
+    "q": "What is 7 squared?",
+    "key": 3,
+    "options": [
+      "1156",
+      "169",
+      "100",
+      "49"
+    ]
+  },
+  {
+    "id": 37,
+    "task": "Square",
+    "group": 9,
+    "q": "What is 10 squared?",
+    "key": 2,
+    "options": [
+      "1156",
+      "169",
+      "100",
+      "49"
+    ]
+  },
+  {
+    "id": 38,
+    "task": "Square",
+    "group": 9,
+    "q": "What is 34 squared?",
+    "key": 0,
+    "options": [
+      "1156",
+      "169",
+      "100",
+      "49"
+    ]
+  },
+  {
+    "id": 39,
+    "task": "Square",
+    "group": 9,
+    "q": "What is 13 squared?",
+    "key": 1,
+    "options": [
+      "1156",
+      "169",
+      "100",
+      "49"
+    ]
+  },
+  {
+    "id": 40,
+    "task": "Square",
+    "group": 10,
+    "q": "What is 5 squared?",
+    "key": 1,
+    "options": [
+      "841",
+      "25",
+      "484",
+      "256"
+    ]
+  },
+  {
+    "id": 41,
+    "task": "Square",
+    "group": 10,
+    "q": "What is 29 squared?",
+    "key": 0,
+    "options": [
+      "841",
+      "25",
+      "484",
+      "256"
+    ]
+  },
+  {
+    "id": 42,
+    "task": "Square",
+    "group": 10,
+    "q": "What is 22 squared?",
+    "key": 2,
+    "options": [
+      "841",
+      "25",
+      "484",
+      "256"
+    ]
+  },
+  {
+    "id": 43,
+    "task": "Square",
+    "group": 10,
+    "q": "What is 16 squared?",
+    "key": 3,
+    "options": [
+      "841",
+      "25",
+      "484",
+      "256"
+    ]
+  },
+  {
+    "id": 44,
+    "task": "Square",
+    "group": 11,
+    "q": "What is 30 squared?",
+    "key": 1,
+    "options": [
+      "441",
+      "900",
+      "625",
+      "225"
+    ]
+  },
+  {
+    "id": 45,
+    "task": "Square",
+    "group": 11,
+    "q": "What is 21 squared?",
+    "key": 0,
+    "options": [
+      "441",
+      "900",
+      "625",
+      "225"
+    ]
+  },
+  {
+    "id": 46,
+    "task": "Square",
+    "group": 11,
+    "q": "What is 25 squared?",
+    "key": 2,
+    "options": [
+      "441",
+      "900",
+      "625",
+      "225"
+    ]
+  },
+  {
+    "id": 47,
+    "task": "Square",
+    "group": 11,
+    "q": "What is 15 squared?",
+    "key": 3,
+    "options": [
+      "441",
+      "900",
+      "625",
+      "225"
+    ]
+  },
+  {
+    "id": 48,
+    "task": "Square",
+    "group": 12,
+    "q": "What is 24 squared?",
+    "key": 1,
+    "options": [
+      "4",
+      "576",
+      "121",
+      "1089"
+    ]
+  },
+  {
+    "id": 49,
+    "task": "Square",
+    "group": 12,
+    "q": "What is 2 squared?",
+    "key": 0,
+    "options": [
+      "4",
+      "576",
+      "121",
+      "1089"
+    ]
+  },
+  {
+    "id": 50,
+    "task": "Square",
+    "group": 12,
+    "q": "What is 33 squared?",
+    "key": 3,
+    "options": [
+      "4",
+      "576",
+      "121",
+      "1089"
+    ]
+  },
+  {
+    "id": 51,
+    "task": "Square",
+    "group": 12,
+    "q": "What is 11 squared?",
+    "key": 2,
+    "options": [
+      "4",
+      "576",
+      "121",
+      "1089"
+    ]
+  },
+  {
+    "id": 52,
+    "task": "Square",
+    "group": 13,
+    "q": "What is 31 squared?",
+    "key": 3,
+    "options": [
+      "729",
+      "1521",
+      "400",
+      "961"
+    ]
+  },
+  {
+    "id": 53,
+    "task": "Square",
+    "group": 13,
+    "q": "What is 20 squared?",
+    "key": 2,
+    "options": [
+      "729",
+      "1521",
+      "400",
+      "961"
+    ]
+  },
+  {
+    "id": 54,
+    "task": "Square",
+    "group": 13,
+    "q": "What is 27 squared?",
+    "key": 0,
+    "options": [
+      "729",
+      "1521",
+      "400",
+      "961"
+    ]
+  },
+  {
+    "id": 55,
+    "task": "Square",
+    "group": 13,
+    "q": "What is 39 squared?",
+    "key": 1,
+    "options": [
+      "729",
+      "1521",
+      "400",
+      "961"
+    ]
+  },
+  {
+    "id": 56,
+    "task": "Square",
+    "group": 14,
+    "q": "What is 12 squared?",
+    "key": 2,
+    "options": [
+      "1444",
+      "196",
+      "144",
+      "1225"
+    ]
+  },
+  {
+    "id": 57,
+    "task": "Square",
+    "group": 14,
+    "q": "What is 14 squared?",
+    "key": 1,
+    "options": [
+      "1444",
+      "196",
+      "144",
+      "1225"
+    ]
+  },
+  {
+    "id": 58,
+    "task": "Square",
+    "group": 14,
+    "q": "What is 38 squared?",
+    "key": 0,
+    "options": [
+      "1444",
+      "196",
+      "144",
+      "1225"
+    ]
+  },
+  {
+    "id": 59,
+    "task": "Square",
+    "group": 14,
+    "q": "What is 35 squared?",
+    "key": 3,
+    "options": [
+      "1444",
+      "196",
+      "144",
+      "1225"
+    ]
+  },
+  {
+    "id": 60,
+    "task": "Square",
+    "group": 15,
+    "q": "What is 18 squared?",
+    "key": 2,
+    "options": [
+      "64",
+      "361",
+      "324",
+      "9"
+    ]
+  },
+  {
+    "id": 61,
+    "task": "Square",
+    "group": 15,
+    "q": "What is 3 squared?",
+    "key": 3,
+    "options": [
+      "64",
+      "361",
+      "324",
+      "9"
+    ]
+  },
+  {
+    "id": 62,
+    "task": "Square",
+    "group": 15,
+    "q": "What is 8 squared?",
+    "key": 0,
+    "options": [
+      "64",
+      "361",
+      "324",
+      "9"
+    ]
+  },
+  {
+    "id": 63,
+    "task": "Square",
+    "group": 15,
+    "q": "What is 19 squared?",
+    "key": 1,
+    "options": [
+      "64",
+      "361",
+      "324",
+      "9"
+    ]
+  },
+  {
+    "id": 64,
+    "task": "Hexadecimal",
+    "group": 16,
+    "q": "Write 68 in hexadecimal.",
+    "key": 3,
+    "options": [
+      "3D",
+      "33",
+      "2B",
+      "44"
+    ]
+  },
+  {
+    "id": 65,
+    "task": "Hexadecimal",
+    "group": 16,
+    "q": "Write 51 in hexadecimal.",
+    "key": 1,
+    "options": [
+      "3D",
+      "33",
+      "2B",
+      "44"
+    ]
+  },
+  {
+    "id": 66,
+    "task": "Hexadecimal",
+    "group": 16,
+    "q": "Write 43 in hexadecimal.",
+    "key": 2,
+    "options": [
+      "3D",
+      "33",
+      "2B",
+      "44"
+    ]
+  },
+  {
+    "id": 67,
+    "task": "Hexadecimal",
+    "group": 16,
+    "q": "Write 61 in hexadecimal.",
+    "key": 0,
+    "options": [
+      "3D",
+      "33",
+      "2B",
+      "44"
+    ]
+  },
+  {
+    "id": 68,
+    "task": "Hexadecimal",
+    "group": 17,
+    "q": "Write 80 in hexadecimal.",
+    "key": 0,
+    "options": [
+      "50",
+      "15",
+      "10",
+      "4D"
+    ]
+  },
+  {
+    "id": 69,
+    "task": "Hexadecimal",
+    "group": 17,
+    "q": "Write 16 in hexadecimal.",
+    "key": 2,
+    "options": [
+      "50",
+      "15",
+      "10",
+      "4D"
+    ]
+  },
+  {
+    "id": 70,
+    "task": "Hexadecimal",
+    "group": 17,
+    "q": "Write 77 in hexadecimal.",
+    "key": 3,
+    "options": [
+      "50",
+      "15",
+      "10",
+      "4D"
+    ]
+  },
+  {
+    "id": 71,
+    "task": "Hexadecimal",
+    "group": 17,
+    "q": "Write 21 in hexadecimal.",
+    "key": 1,
+    "options": [
+      "50",
+      "15",
+      "10",
+      "4D"
+    ]
+  },
+  {
+    "id": 72,
+    "task": "Hexadecimal",
+    "group": 18,
+    "q": "Write 47 in hexadecimal.",
+    "key": 2,
+    "options": [
+      "4E",
+      "23",
+      "2F",
+      "42"
+    ]
+  },
+  {
+    "id": 73,
+    "task": "Hexadecimal",
+    "group": 18,
+    "q": "Write 78 in hexadecimal.",
+    "key": 0,
+    "options": [
+      "4E",
+      "23",
+      "2F",
+      "42"
+    ]
+  },
+  {
+    "id": 74,
+    "task": "Hexadecimal",
+    "group": 18,
+    "q": "Write 35 in hexadecimal.",
+    "key": 1,
+    "options": [
+      "4E",
+      "23",
+      "2F",
+      "42"
+    ]
+  },
+  {
+    "id": 75,
+    "task": "Hexadecimal",
+    "group": 18,
+    "q": "Write 66 in hexadecimal.",
+    "key": 3,
+    "options": [
+      "4E",
+      "23",
+      "2F",
+      "42"
+    ]
+  },
+  {
+    "id": 76,
+    "task": "Hexadecimal",
+    "group": 19,
+    "q": "Write 60 in hexadecimal.",
+    "key": 0,
+    "options": [
+      "3C",
+      "1A",
+      "11",
+      "48"
+    ]
+  },
+  {
+    "id": 77,
+    "task": "Hexadecimal",
+    "group": 19,
+    "q": "Write 72 in hexadecimal.",
+    "key": 3,
+    "options": [
+      "3C",
+      "1A",
+      "11",
+      "48"
+    ]
+  },
+  {
+    "id": 78,
+    "task": "Hexadecimal",
+    "group": 19,
+    "q": "Write 26 in hexadecimal.",
+    "key": 1,
+    "options": [
+      "3C",
+      "1A",
+      "11",
+      "48"
+    ]
+  },
+  {
+    "id": 79,
+    "task": "Hexadecimal",
+    "group": 19,
+    "q": "Write 17 in hexadecimal.",
+    "key": 2,
+    "options": [
+      "3C",
+      "1A",
+      "11",
+      "48"
+    ]
+  },
+  {
+    "id": 80,
+    "task": "Hexadecimal",
+    "group": 20,
+    "q": "Write 38 in hexadecimal.",
+    "key": 2,
+    "options": [
+      "55",
+      "59",
+      "26",
+      "34"
+    ]
+  },
+  {
+    "id": 81,
+    "task": "Hexadecimal",
+    "group": 20,
+    "q": "Write 89 in hexadecimal.",
+    "key": 1,
+    "options": [
+      "55",
+      "59",
+      "26",
+      "34"
+    ]
+  },
+  {
+    "id": 82,
+    "task": "Hexadecimal",
+    "group": 20,
+    "q": "Write 85 in hexadecimal.",
+    "key": 0,
+    "options": [
+      "55",
+      "59",
+      "26",
+      "34"
+    ]
+  },
+  {
+    "id": 83,
+    "task": "Hexadecimal",
+    "group": 20,
+    "q": "Write 52 in hexadecimal.",
+    "key": 3,
+    "options": [
+      "55",
+      "59",
+      "26",
+      "34"
+    ]
+  },
+  {
+    "id": 84,
+    "task": "Hexadecimal",
+    "group": 21,
+    "q": "Write 48 in hexadecimal.",
+    "key": 2,
+    "options": [
+      "41",
+      "22",
+      "30",
+      "21"
+    ]
+  },
+  {
+    "id": 85,
+    "task": "Hexadecimal",
+    "group": 21,
+    "q": "Write 33 in hexadecimal.",
+    "key": 3,
+    "options": [
+      "41",
+      "22",
+      "30",
+      "21"
+    ]
+  },
+  {
+    "id": 86,
+    "task": "Hexadecimal",
+    "group": 21,
+    "q": "Write 65 in hexadecimal.",
+    "key": 0,
+    "options": [
+      "41",
+      "22",
+      "30",
+      "21"
+    ]
+  },
+  {
+    "id": 87,
+    "task": "Hexadecimal",
+    "group": 21,
+    "q": "Write 34 in hexadecimal.",
+    "key": 1,
+    "options": [
+      "41",
+      "22",
+      "30",
+      "21"
+    ]
+  },
+  {
+    "id": 88,
+    "task": "Hexadecimal",
+    "group": 22,
+    "q": "Write 75 in hexadecimal.",
+    "key": 3,
+    "options": [
+      "5D",
+      "18",
+      "14",
+      "4B"
+    ]
+  },
+  {
+    "id": 89,
+    "task": "Hexadecimal",
+    "group": 22,
+    "q": "Write 93 in hexadecimal.",
+    "key": 0,
+    "options": [
+      "5D",
+      "18",
+      "14",
+      "4B"
+    ]
+  },
+  {
+    "id": 90,
+    "task": "Hexadecimal",
+    "group": 22,
+    "q": "Write 24 in hexadecimal.",
+    "key": 1,
+    "options": [
+      "5D",
+      "18",
+      "14",
+      "4B"
+    ]
+  },
+  {
+    "id": 91,
+    "task": "Hexadecimal",
+    "group": 22,
+    "q": "Write 20 in hexadecimal.",
+    "key": 2,
+    "options": [
+      "5D",
+      "18",
+      "14",
+      "4B"
+    ]
+  },
+  {
+    "id": 92,
+    "task": "Hexadecimal",
+    "group": 23,
+    "q": "Write 58 in hexadecimal.",
+    "key": 2,
+    "options": [
+      "62",
+      "16",
+      "3A",
+      "20"
+    ]
+  },
+  {
+    "id": 93,
+    "task": "Hexadecimal",
+    "group": 23,
+    "q": "Write 98 in hexadecimal.",
+    "key": 0,
+    "options": [
+      "62",
+      "16",
+      "3A",
+      "20"
+    ]
+  },
+  {
+    "id": 94,
+    "task": "Hexadecimal",
+    "group": 23,
+    "q": "Write 22 in hexadecimal.",
+    "key": 1,
+    "options": [
+      "62",
+      "16",
+      "3A",
+      "20"
+    ]
+  },
+  {
+    "id": 95,
+    "task": "Hexadecimal",
+    "group": 23,
+    "q": "Write 32 in hexadecimal.",
+    "key": 3,
+    "options": [
+      "62",
+      "16",
+      "3A",
+      "20"
+    ]
+  },
+  {
+    "id": 96,
+    "task": "Weekday",
+    "group": 24,
+    "q": "Which day is 2 days before Tuesday?",
+    "key": 0,
+    "options": [
+      "Sunday",
+      "Wednesday",
+      "Monday",
+      "Friday"
+    ]
+  },
+  {
+    "id": 97,
+    "task": "Weekday",
+    "group": 24,
+    "q": "Which day is 2 days before Wednesday?",
+    "key": 2,
+    "options": [
+      "Sunday",
+      "Wednesday",
+      "Monday",
+      "Friday"
+    ]
+  },
+  {
+    "id": 98,
+    "task": "Weekday",
+    "group": 24,
+    "q": "Which day is 2 days before Friday?",
+    "key": 1,
+    "options": [
+      "Sunday",
+      "Wednesday",
+      "Monday",
+      "Friday"
+    ]
+  },
+  {
+    "id": 99,
+    "task": "Weekday",
+    "group": 24,
+    "q": "Which day is 2 days before Sunday?",
+    "key": 3,
+    "options": [
+      "Sunday",
+      "Wednesday",
+      "Monday",
+      "Friday"
+    ]
+  },
+  {
+    "id": 100,
+    "task": "Weekday",
+    "group": 25,
+    "q": "Which day is 3 days before Wednesday?",
+    "key": 0,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Monday",
+      "Wednesday"
+    ]
+  },
+  {
+    "id": 101,
+    "task": "Weekday",
+    "group": 25,
+    "q": "Which day is 3 days before Saturday?",
+    "key": 3,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Monday",
+      "Wednesday"
+    ]
+  },
+  {
+    "id": 102,
+    "task": "Weekday",
+    "group": 25,
+    "q": "Which day is 3 days before Sunday?",
+    "key": 1,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Monday",
+      "Wednesday"
+    ]
+  },
+  {
+    "id": 103,
+    "task": "Weekday",
+    "group": 25,
+    "q": "Which day is 3 days before Thursday?",
+    "key": 2,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Monday",
+      "Wednesday"
+    ]
+  },
+  {
+    "id": 104,
+    "task": "Weekday",
+    "group": 26,
+    "q": "Which day is 4 days before Thursday?",
+    "key": 3,
+    "options": [
+      "Thursday",
+      "Tuesday",
+      "Wednesday",
+      "Sunday"
+    ]
+  },
+  {
+    "id": 105,
+    "task": "Weekday",
+    "group": 26,
+    "q": "Which day is 4 days before Saturday?",
+    "key": 1,
+    "options": [
+      "Thursday",
+      "Tuesday",
+      "Wednesday",
+      "Sunday"
+    ]
+  },
+  {
+    "id": 106,
+    "task": "Weekday",
+    "group": 26,
+    "q": "Which day is 4 days before Monday?",
+    "key": 0,
+    "options": [
+      "Thursday",
+      "Tuesday",
+      "Wednesday",
+      "Sunday"
+    ]
+  },
+  {
+    "id": 107,
+    "task": "Weekday",
+    "group": 26,
+    "q": "Which day is 4 days before Sunday?",
+    "key": 2,
+    "options": [
+      "Thursday",
+      "Tuesday",
+      "Wednesday",
+      "Sunday"
+    ]
+  },
+  {
+    "id": 108,
+    "task": "Weekday",
+    "group": 27,
+    "q": "Which day is 5 days before Monday?",
+    "key": 0,
+    "options": [
+      "Wednesday",
+      "Monday",
+      "Friday",
+      "Thursday"
+    ]
+  },
+  {
+    "id": 109,
+    "task": "Weekday",
+    "group": 27,
+    "q": "Which day is 5 days before Tuesday?",
+    "key": 3,
+    "options": [
+      "Wednesday",
+      "Monday",
+      "Friday",
+      "Thursday"
+    ]
+  },
+  {
+    "id": 110,
+    "task": "Weekday",
+    "group": 27,
+    "q": "Which day is 5 days before Wednesday?",
+    "key": 2,
+    "options": [
+      "Wednesday",
+      "Monday",
+      "Friday",
+      "Thursday"
+    ]
+  },
+  {
+    "id": 111,
+    "task": "Weekday",
+    "group": 27,
+    "q": "Which day is 5 days before Saturday?",
+    "key": 1,
+    "options": [
+      "Wednesday",
+      "Monday",
+      "Friday",
+      "Thursday"
+    ]
+  },
+  {
+    "id": 112,
+    "task": "Weekday",
+    "group": 28,
+    "q": "Which day is 6 days before Monday?",
+    "key": 2,
+    "options": [
+      "Friday",
+      "Saturday",
+      "Tuesday",
+      "Thursday"
+    ]
+  },
+  {
+    "id": 113,
+    "task": "Weekday",
+    "group": 28,
+    "q": "Which day is 6 days before Friday?",
+    "key": 1,
+    "options": [
+      "Friday",
+      "Saturday",
+      "Tuesday",
+      "Thursday"
+    ]
+  },
+  {
+    "id": 114,
+    "task": "Weekday",
+    "group": 28,
+    "q": "Which day is 6 days before Thursday?",
+    "key": 0,
+    "options": [
+      "Friday",
+      "Saturday",
+      "Tuesday",
+      "Thursday"
+    ]
+  },
+  {
+    "id": 115,
+    "task": "Weekday",
+    "group": 28,
+    "q": "Which day is 6 days before Wednesday?",
+    "key": 3,
+    "options": [
+      "Friday",
+      "Saturday",
+      "Tuesday",
+      "Thursday"
+    ]
+  },
+  {
+    "id": 116,
+    "task": "Weekday",
+    "group": 29,
+    "q": "Which day is 7 days before Tuesday?",
+    "key": 3,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Friday",
+      "Tuesday"
+    ]
+  },
+  {
+    "id": 117,
+    "task": "Weekday",
+    "group": 29,
+    "q": "Which day is 7 days before Friday?",
+    "key": 2,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Friday",
+      "Tuesday"
+    ]
+  },
+  {
+    "id": 118,
+    "task": "Weekday",
+    "group": 29,
+    "q": "Which day is 7 days before Thursday?",
+    "key": 1,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Friday",
+      "Tuesday"
+    ]
+  },
+  {
+    "id": 119,
+    "task": "Weekday",
+    "group": 29,
+    "q": "Which day is 7 days before Sunday?",
+    "key": 0,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Friday",
+      "Tuesday"
+    ]
+  },
+  {
+    "id": 120,
+    "task": "Weekday",
+    "group": 30,
+    "q": "Which day is 8 days before Wednesday?",
+    "key": 0,
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Friday",
+      "Saturday"
+    ]
+  },
+  {
+    "id": 121,
+    "task": "Weekday",
+    "group": 30,
+    "q": "Which day is 8 days before Saturday?",
+    "key": 2,
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Friday",
+      "Saturday"
+    ]
+  },
+  {
+    "id": 122,
+    "task": "Weekday",
+    "group": 30,
+    "q": "Which day is 8 days before Monday?",
+    "key": 1,
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Friday",
+      "Saturday"
+    ]
+  },
+  {
+    "id": 123,
+    "task": "Weekday",
+    "group": 30,
+    "q": "Which day is 8 days before Sunday?",
+    "key": 3,
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Friday",
+      "Saturday"
+    ]
+  },
+  {
+    "id": 124,
+    "task": "Weekday",
+    "group": 31,
+    "q": "Which day is 9 days before Monday?",
+    "key": 2,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Saturday",
+      "Monday"
+    ]
+  },
+  {
+    "id": 125,
+    "task": "Weekday",
+    "group": 31,
+    "q": "Which day is 9 days before Wednesday?",
+    "key": 3,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Saturday",
+      "Monday"
+    ]
+  },
+  {
+    "id": 126,
+    "task": "Weekday",
+    "group": 31,
+    "q": "Which day is 9 days before Tuesday?",
+    "key": 0,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Saturday",
+      "Monday"
+    ]
+  },
+  {
+    "id": 127,
+    "task": "Weekday",
+    "group": 31,
+    "q": "Which day is 9 days before Saturday?",
+    "key": 1,
+    "options": [
+      "Sunday",
+      "Thursday",
+      "Saturday",
+      "Monday"
+    ]
+  },
+  {
+    "id": 128,
+    "task": "Length",
+    "group": 32,
+    "q": "How many letters are in \"boat\"?",
+    "key": 2,
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "id": 129,
+    "task": "Length",
+    "group": 32,
+    "q": "How many letters are in \"cat\"?",
+    "key": 0,
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "id": 130,
+    "task": "Length",
+    "group": 32,
+    "q": "How many letters are in \"peach\"?",
+    "key": 1,
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "id": 131,
+    "task": "Length",
+    "group": 32,
+    "q": "How many letters are in \"rocket\"?",
+    "key": 3,
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "id": 132,
+    "task": "Length",
+    "group": 33,
+    "q": "How many letters are in \"chalk\"?",
+    "key": 0,
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ]
+  },
+  {
+    "id": 133,
+    "task": "Length",
+    "group": 33,
+    "q": "How many letters are in \"winter\"?",
+    "key": 2,
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ]
+  },
+  {
+    "id": 134,
+    "task": "Length",
+    "group": 33,
+    "q": "How many letters are in \"red\"?",
+    "key": 1,
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ]
+  },
+  {
+    "id": 135,
+    "task": "Length",
+    "group": 33,
+    "q": "How many letters are in \"moon\"?",
+    "key": 3,
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ]
+  },
+  {
+    "id": 136,
+    "task": "Length",
+    "group": 34,
+    "q": "How many letters are in \"pencil\"?",
+    "key": 1,
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ]
+  },
+  {
+    "id": 137,
+    "task": "Length",
+    "group": 34,
+    "q": "How many letters are in \"grape\"?",
+    "key": 0,
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ]
+  },
+  {
+    "id": 138,
+    "task": "Length",
+    "group": 34,
+    "q": "How many letters are in \"frog\"?",
+    "key": 2,
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ]
+  },
+  {
+    "id": 139,
+    "task": "Length",
+    "group": 34,
+    "q": "How many letters are in \"pen\"?",
+    "key": 3,
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ]
+  },
+  {
+    "id": 140,
+    "task": "Length",
+    "group": 35,
+    "q": "How many letters are in \"yellow\"?",
+    "key": 3,
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ]
+  },
+  {
+    "id": 141,
+    "task": "Length",
+    "group": 35,
+    "q": "How many letters are in \"car\"?",
+    "key": 2,
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ]
+  },
+  {
+    "id": 142,
+    "task": "Length",
+    "group": 35,
+    "q": "How many letters are in \"lamp\"?",
+    "key": 1,
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ]
+  },
+  {
+    "id": 143,
+    "task": "Length",
+    "group": 35,
+    "q": "How many letters are in \"plant\"?",
+    "key": 0,
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ]
+  },
+  {
+    "id": 144,
+    "task": "Length",
+    "group": 36,
+    "q": "How many letters are in \"box\"?",
+    "key": 1,
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "id": 145,
+    "task": "Length",
+    "group": 36,
+    "q": "How many letters are in \"garden\"?",
+    "key": 3,
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "id": 146,
+    "task": "Length",
+    "group": 36,
+    "q": "How many letters are in \"bread\"?",
+    "key": 0,
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "id": 147,
+    "task": "Length",
+    "group": 36,
+    "q": "How many letters are in \"bird\"?",
+    "key": 2,
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "id": 148,
+    "task": "Length",
+    "group": 37,
+    "q": "How many letters are in \"stone\"?",
+    "key": 0,
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ]
+  },
+  {
+    "id": 149,
+    "task": "Length",
+    "group": 37,
+    "q": "How many letters are in \"cup\"?",
+    "key": 1,
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ]
+  },
+  {
+    "id": 150,
+    "task": "Length",
+    "group": 37,
+    "q": "How many letters are in \"tree\"?",
+    "key": 3,
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ]
+  },
+  {
+    "id": 151,
+    "task": "Length",
+    "group": 37,
+    "q": "How many letters are in \"orange\"?",
+    "key": 2,
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ]
+  },
+  {
+    "id": 152,
+    "task": "Length",
+    "group": 38,
+    "q": "How many letters are in \"fish\"?",
+    "key": 0,
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ]
+  },
+  {
+    "id": 153,
+    "task": "Length",
+    "group": 38,
+    "q": "How many letters are in \"brush\"?",
+    "key": 1,
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ]
+  },
+  {
+    "id": 154,
+    "task": "Length",
+    "group": 38,
+    "q": "How many letters are in \"dog\"?",
+    "key": 2,
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ]
+  },
+  {
+    "id": 155,
+    "task": "Length",
+    "group": 38,
+    "q": "How many letters are in \"bottle\"?",
+    "key": 3,
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ]
+  },
+  {
+    "id": 156,
+    "task": "Length",
+    "group": 39,
+    "q": "How many letters are in \"rabbit\"?",
+    "key": 0,
+    "options": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": 157,
+    "task": "Length",
+    "group": 39,
+    "q": "How many letters are in \"hand\"?",
+    "key": 3,
+    "options": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": 158,
+    "task": "Length",
+    "group": 39,
+    "q": "How many letters are in \"table\"?",
+    "key": 1,
+    "options": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": 159,
+    "task": "Length",
+    "group": 39,
+    "q": "How many letters are in \"sun\"?",
+    "key": 2,
+    "options": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": 160,
+    "task": "Reverse",
+    "group": 40,
+    "q": "Reverse the digits of 494.",
+    "key": 3,
+    "options": [
+      "454",
+      "744",
+      "347",
+      "494"
+    ]
+  },
+  {
+    "id": 161,
+    "task": "Reverse",
+    "group": 40,
+    "q": "Reverse the digits of 743.",
+    "key": 2,
+    "options": [
+      "454",
+      "744",
+      "347",
+      "494"
+    ]
+  },
+  {
+    "id": 162,
+    "task": "Reverse",
+    "group": 40,
+    "q": "Reverse the digits of 454.",
+    "key": 0,
+    "options": [
+      "454",
+      "744",
+      "347",
+      "494"
+    ]
+  },
+  {
+    "id": 163,
+    "task": "Reverse",
+    "group": 40,
+    "q": "Reverse the digits of 447.",
+    "key": 1,
+    "options": [
+      "454",
+      "744",
+      "347",
+      "494"
+    ]
+  },
+  {
+    "id": 164,
+    "task": "Reverse",
+    "group": 41,
+    "q": "Reverse the digits of 374.",
+    "key": 3,
+    "options": [
+      "432",
+      "355",
+      "815",
+      "473"
+    ]
+  },
+  {
+    "id": 165,
+    "task": "Reverse",
+    "group": 41,
+    "q": "Reverse the digits of 518.",
+    "key": 2,
+    "options": [
+      "432",
+      "355",
+      "815",
+      "473"
+    ]
+  },
+  {
+    "id": 166,
+    "task": "Reverse",
+    "group": 41,
+    "q": "Reverse the digits of 234.",
+    "key": 0,
+    "options": [
+      "432",
+      "355",
+      "815",
+      "473"
+    ]
+  },
+  {
+    "id": 167,
+    "task": "Reverse",
+    "group": 41,
+    "q": "Reverse the digits of 553.",
+    "key": 1,
+    "options": [
+      "432",
+      "355",
+      "815",
+      "473"
+    ]
+  },
+  {
+    "id": 168,
+    "task": "Reverse",
+    "group": 42,
+    "q": "Reverse the digits of 632.",
+    "key": 2,
+    "options": [
+      "325",
+      "256",
+      "236",
+      "278"
+    ]
+  },
+  {
+    "id": 169,
+    "task": "Reverse",
+    "group": 42,
+    "q": "Reverse the digits of 872.",
+    "key": 3,
+    "options": [
+      "325",
+      "256",
+      "236",
+      "278"
+    ]
+  },
+  {
+    "id": 170,
+    "task": "Reverse",
+    "group": 42,
+    "q": "Reverse the digits of 652.",
+    "key": 1,
+    "options": [
+      "325",
+      "256",
+      "236",
+      "278"
+    ]
+  },
+  {
+    "id": 171,
+    "task": "Reverse",
+    "group": 42,
+    "q": "Reverse the digits of 523.",
+    "key": 0,
+    "options": [
+      "325",
+      "256",
+      "236",
+      "278"
+    ]
+  },
+  {
+    "id": 172,
+    "task": "Reverse",
+    "group": 43,
+    "q": "Reverse the digits of 268.",
+    "key": 0,
+    "options": [
+      "862",
+      "149",
+      "366",
+      "912"
+    ]
+  },
+  {
+    "id": 173,
+    "task": "Reverse",
+    "group": 43,
+    "q": "Reverse the digits of 941.",
+    "key": 1,
+    "options": [
+      "862",
+      "149",
+      "366",
+      "912"
+    ]
+  },
+  {
+    "id": 174,
+    "task": "Reverse",
+    "group": 43,
+    "q": "Reverse the digits of 663.",
+    "key": 2,
+    "options": [
+      "862",
+      "149",
+      "366",
+      "912"
+    ]
+  },
+  {
+    "id": 175,
+    "task": "Reverse",
+    "group": 43,
+    "q": "Reverse the digits of 219.",
+    "key": 3,
+    "options": [
+      "862",
+      "149",
+      "366",
+      "912"
+    ]
+  },
+  {
+    "id": 176,
+    "task": "Reverse",
+    "group": 44,
+    "q": "Reverse the digits of 406.",
+    "key": 1,
+    "options": [
+      "493",
+      "604",
+      "498",
+      "217"
+    ]
+  },
+  {
+    "id": 177,
+    "task": "Reverse",
+    "group": 44,
+    "q": "Reverse the digits of 894.",
+    "key": 2,
+    "options": [
+      "493",
+      "604",
+      "498",
+      "217"
+    ]
+  },
+  {
+    "id": 178,
+    "task": "Reverse",
+    "group": 44,
+    "q": "Reverse the digits of 712.",
+    "key": 3,
+    "options": [
+      "493",
+      "604",
+      "498",
+      "217"
+    ]
+  },
+  {
+    "id": 179,
+    "task": "Reverse",
+    "group": 44,
+    "q": "Reverse the digits of 394.",
+    "key": 0,
+    "options": [
+      "493",
+      "604",
+      "498",
+      "217"
+    ]
+  },
+  {
+    "id": 180,
+    "task": "Reverse",
+    "group": 45,
+    "q": "Reverse the digits of 217.",
+    "key": 1,
+    "options": [
+      "225",
+      "712",
+      "164",
+      "495"
+    ]
+  },
+  {
+    "id": 181,
+    "task": "Reverse",
+    "group": 45,
+    "q": "Reverse the digits of 522.",
+    "key": 0,
+    "options": [
+      "225",
+      "712",
+      "164",
+      "495"
+    ]
+  },
+  {
+    "id": 182,
+    "task": "Reverse",
+    "group": 45,
+    "q": "Reverse the digits of 594.",
+    "key": 3,
+    "options": [
+      "225",
+      "712",
+      "164",
+      "495"
+    ]
+  },
+  {
+    "id": 183,
+    "task": "Reverse",
+    "group": 45,
+    "q": "Reverse the digits of 461.",
+    "key": 2,
+    "options": [
+      "225",
+      "712",
+      "164",
+      "495"
+    ]
+  },
+  {
+    "id": 184,
+    "task": "Reverse",
+    "group": 46,
+    "q": "Reverse the digits of 159.",
+    "key": 1,
+    "options": [
+      "331",
+      "951",
+      "515",
+      "399"
+    ]
+  },
+  {
+    "id": 185,
+    "task": "Reverse",
+    "group": 46,
+    "q": "Reverse the digits of 133.",
+    "key": 0,
+    "options": [
+      "331",
+      "951",
+      "515",
+      "399"
+    ]
+  },
+  {
+    "id": 186,
+    "task": "Reverse",
+    "group": 46,
+    "q": "Reverse the digits of 515.",
+    "key": 2,
+    "options": [
+      "331",
+      "951",
+      "515",
+      "399"
+    ]
+  },
+  {
+    "id": 187,
+    "task": "Reverse",
+    "group": 46,
+    "q": "Reverse the digits of 993.",
+    "key": 3,
+    "options": [
+      "331",
+      "951",
+      "515",
+      "399"
+    ]
+  },
+  {
+    "id": 188,
+    "task": "Reverse",
+    "group": 47,
+    "q": "Reverse the digits of 972.",
+    "key": 3,
+    "options": [
+      "351",
+      "333",
+      "784",
+      "279"
+    ]
+  },
+  {
+    "id": 189,
+    "task": "Reverse",
+    "group": 47,
+    "q": "Reverse the digits of 487.",
+    "key": 2,
+    "options": [
+      "351",
+      "333",
+      "784",
+      "279"
+    ]
+  },
+  {
+    "id": 190,
+    "task": "Reverse",
+    "group": 47,
+    "q": "Reverse the digits of 333.",
+    "key": 1,
+    "options": [
+      "351",
+      "333",
+      "784",
+      "279"
+    ]
+  },
+  {
+    "id": 191,
+    "task": "Reverse",
+    "group": 47,
+    "q": "Reverse the digits of 153.",
+    "key": 0,
+    "options": [
+      "351",
+      "333",
+      "784",
+      "279"
+    ]
+  }
+]

@@ -1,0 +1,1289 @@
+{
+ "examples": [
+  {
+   "text": "Shelf A | print | bindings",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | gente",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | watch",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | serv",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | abundant",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | mime",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | closing",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | rapid",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | mechanics",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | spell",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | cozy",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | accepts",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | buen",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | resil",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | backdrop",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | ikea",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | biod",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | spep",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | landing",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | radical",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | horas",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | geld",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | telefon",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | pitches",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | revive",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | adoles",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | llegar",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | polish",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | vitamin",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | avis",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | servidor",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | laptop",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | practices",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | springs",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | inflated",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | young",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | worst",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | father",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | symbols",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | fathers",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | guarding",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | push",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | kenn",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | healthier",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | absurd",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | bran",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | closes",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | democracy",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | gehen",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | reste",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | depot",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | leaning",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | handic",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | libertine",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | analys",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | infinite",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | whistlebl",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | stronger",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | tion",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | remed",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | corners",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | workout",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | marshal",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | cole",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | sitio",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | tools",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | punching",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | unlawful",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | spokesman",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | fuss",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | gesch",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | coinc",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | primeira",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | critical",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | tremend",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | ebay",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | influenza",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | followers",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | disag",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | ensl",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | figuring",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | zoekt",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | europe",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | virgin",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | choose",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | yang",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | library",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | expense",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | remover",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | controls",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | bereits",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | lingering",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | jest",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | deeply",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | compreh",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | nurses",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | coronary",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | advocates",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | inner",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | revisions",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | pillar",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | radar",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | disastr",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | discre",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | trauma",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | rents",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | borrowing",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | arrivals",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | always",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | skim",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | facial",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | parse",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | sensual",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | reaches",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | surreal",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | pressure",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | admin",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | question",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | enumerate",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | sleeping",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | fantastic",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | print | paintings",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | salsa",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | prefixes",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | interior",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | print | cant",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | print | topical",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | blocks",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | print | rais",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | anomaly",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | latency",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | obsc",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | debates",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | reconcile",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | informal",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | frames",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | announces",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | endif",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | brunch",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | resulting",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | minutes",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | malaria",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | unlimited",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | claro",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | anchor",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | echt",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | filled",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | uncle",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | autom",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | disables",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | bean",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | yard",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | regards",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | stunt",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | bias",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | repr",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | magical",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | kicks",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | immoral",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | urls",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | ruta",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | gradually",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | sidelines",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | cardio",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | smaller",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | lush",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | spaces",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | fonts",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | tails",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | nada",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | masks",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | heater",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | loses",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | director",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | parses",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | atrav",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | imagined",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | fade",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | ammo",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | worship",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | ranger",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | ranks",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | versa",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | naming",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | sniper",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | creators",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | intuition",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | upset",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | opted",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | anni",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | plaque",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | flaw",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | blast",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | rhythm",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | bumps",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | carga",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | emitted",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | rebuild",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | aren",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | loop",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | founders",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | fake",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | shelf",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | august",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | instit",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | flank",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | intersect",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | dick",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | ventana",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | double",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | nipples",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | exists",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | acted",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | webdriver",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | quests",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | reducer",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | syst",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | boil",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | subsets",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | bidder",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | swinging",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | acad",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | fleet",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | domest",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | innocent",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | stall",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | dioxide",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | month",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | inclus",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | tiger",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | falls",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | teammate",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | withdraw",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | harass",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | kontakte",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | pepper",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | muchas",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | guarantee",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | chocol",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | ripe",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | zeit",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | suffering",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | quadr",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | seventy",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | acts",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | diamond",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | vertex",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | divid",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | protests",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | print | spies",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | print | bryster",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | finest",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | runner",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | print | przy",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | execute",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | print | uintptr",
+   "label": 0,
+   "split": "test"
+  }
+ ],
+ "layers": [
+  21
+ ],
+ "max_input_tokens": 128,
+ "seed": 0
+}

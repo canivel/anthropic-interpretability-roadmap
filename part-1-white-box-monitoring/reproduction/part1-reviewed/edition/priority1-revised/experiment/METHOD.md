@@ -1,0 +1,3 @@
+# Additional training method
+
+Post-hoc stress test after all six groups. Reuse run 97's target words, alternate roster, support words and base memory updates. Train the full attention projection matrices in blocks 23–27 by AdamW on support words in the print channel, no replay. Use 120 steps at 0.00015, gradient clip 1 and batches of 24. This compares two training procedures on the same facts. It changes several things together. It is not an independent seventh sample or a controlled estimate of the effect of rank. Keep the frozen decoder and both edit destinations. Report even if the fallback itself fails.

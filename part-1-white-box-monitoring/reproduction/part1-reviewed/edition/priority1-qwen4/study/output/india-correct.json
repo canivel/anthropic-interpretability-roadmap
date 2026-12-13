@@ -1,0 +1,2573 @@
+{
+ "id": "b77e1253bbdd4b938b12f0047a988121",
+ "result": {
+  "tokens": [
+   "Choose",
+   " the",
+   " correct",
+   " answer",
+   ".",
+   "\n",
+   "Capital",
+   " of",
+   " India",
+   "?",
+   "\n",
+   "A",
+   ".",
+   " Bras",
+   "ilia",
+   "\n",
+   "B",
+   ".",
+   " Cairo",
+   "\n",
+   "C",
+   ".",
+   " New",
+   " Delhi",
+   "\n",
+   "D",
+   ".",
+   " Madrid",
+   "\n",
+   "Answer",
+   ":"
+  ],
+  "token_ids": [
+   23298,
+   279,
+   4252,
+   4087,
+   13,
+   198,
+   61445,
+   314,
+   6535,
+   30,
+   198,
+   32,
+   13,
+   59065,
+   23324,
+   198,
+   33,
+   13,
+   50779,
+   198,
+   34,
+   13,
+   1478,
+   21318,
+   198,
+   35,
+   13,
+   23327,
+   198,
+   15666,
+   25
+  ],
+  "layers": [
+   {
+    "layer": 30,
+    "norms": [
+     129.5532989501953,
+     101.5947265625,
+     96.24043273925781,
+     102.28889465332031,
+     85.74545288085938,
+     79.99604797363281,
+     93.46317291259766,
+     86.12451934814453,
+     89.98555755615234,
+     86.24093627929688,
+     87.77664184570312,
+     82.49795532226562,
+     76.51873779296875,
+     78.83568572998047,
+     88.14545440673828,
+     83.06333923339844,
+     88.47246551513672,
+     80.80789947509766,
+     90.84605407714844,
+     74.66663360595703,
+     84.52654266357422,
+     82.18427276611328,
+     81.78461456298828,
+     90.48624420166016,
+     81.8467788696289,
+     79.10547637939453,
+     71.957763671875,
+     93.34515380859375,
+     90.04127502441406,
+     97.79749298095703,
+     101.97356414794922
+    ],
+    "predictions": [
+     [
+      {
+       "token_id": 4252,
+       "token": " correct",
+       "probability": 0.029992960393428802
+      },
+      {
+       "token_id": 101866,
+       "token": "正确的",
+       "probability": 0.016054075211286545
+      },
+      {
+       "token_id": 97901,
+       "token": "正确",
+       "probability": 0.011745412833988667
+      }
+     ],
+     [
+      {
+       "token_id": 4252,
+       "token": " correct",
+       "probability": 0.5655287504196167
+      },
+      {
+       "token_id": 97901,
+       "token": "正确",
+       "probability": 0.16202670335769653
+      },
+      {
+       "token_id": 101866,
+       "token": "正确的",
+       "probability": 0.07653599977493286
+      }
+     ],
+     [
+      {
+       "token_id": 2904,
+       "token": " option",
+       "probability": 0.028105804696679115
+      },
+      {
+       "token_id": 106126,
+       "token": "填空",
+       "probability": 0.01171624194830656
+      },
+      {
+       "token_id": 103982,
+       "token": "选项",
+       "probability": 0.010339547879993916
+      }
+     ],
+     [
+      {
+       "token_id": 125237,
+       "token": "填入",
+       "probability": 0.029596250504255295
+      },
+      {
+       "token_id": 97531,
+       "token": "填",
+       "probability": 0.020341185852885246
+      },
+      {
+       "token_id": 9463,
+       "token": " completion",
+       "probability": 0.01686343550682068
+      }
+     ],
+     [
+      {
+       "token_id": 27368,
+       "token": " ¿",
+       "probability": 0.2469950169324875
+      },
+      {
+       "token_id": 184973,
+       "token": " Welche",
+       "probability": 0.09672464430332184
+      },
+      {
+       "token_id": 199137,
+       "token": " Какой",
+       "probability": 0.08535920083522797
+      }
+     ],
+     [
+      {
+       "token_id": 16,
+       "token": "1",
+       "probability": 0.03682415932416916
+      },
+      {
+       "token_id": 27368,
+       "token": " ¿",
+       "probability": 0.03459309786558151
+      },
+      {
+       "token_id": 64,
+       "token": "a",
+       "probability": 0.020981773734092712
+      }
+     ],
+     [
+      {
+       "token_id": 6511,
+       "token": " capital",
+       "probability": 0.23612664639949799
+      },
+      {
+       "token_id": 14,
+       "token": "/",
+       "probability": 0.021963199600577354
+      },
+      {
+       "token_id": 283,
+       "token": " =",
+       "probability": 0.008600912988185883
+      }
+     ],
+     [
+      {
+       "token_id": 1528,
+       "token": " state",
+       "probability": 0.0024085219483822584
+      },
+      {
+       "token_id": 448,
+       "token": "ile",
+       "probability": 0.002262596972286701
+      },
+      {
+       "token_id": 11282,
+       "token": " Les",
+       "probability": 0.001604421646334231
+      }
+     ],
+     [
+      {
+       "token_id": 369,
+       "token": " is",
+       "probability": 0.12907373905181885
+      },
+      {
+       "token_id": 17,
+       "token": "2",
+       "probability": 0.007512992713600397
+      },
+      {
+       "token_id": 284,
+       "token": "is",
+       "probability": 0.005851123947650194
+      }
+     ],
+     [
+      {
+       "token_id": 2782,
+       "token": "options",
+       "probability": 0.012701351195573807
+      },
+      {
+       "token_id": 2519,
+       "token": " options",
+       "probability": 0.009891822002828121
+      },
+      {
+       "token_id": 4205,
+       "token": "(A",
+       "probability": 0.0054627833887934685
+      }
+     ],
+     [
+      {
+       "token_id": 121351,
+       "token": "中选择",
+       "probability": 0.007138536777347326
+      },
+      {
+       "token_id": 2519,
+       "token": " options",
+       "probability": 0.007138536777347326
+      },
+      {
+       "token_id": 4992,
+       "token": " choose",
+       "probability": 0.006706034764647484
+      }
+     ],
+     [
+      {
+       "token_id": 25358,
+       "token": " Tokyo",
+       "probability": 0.001877712202258408
+      },
+      {
+       "token_id": 11751,
+       "token": " Paris",
+       "probability": 0.001763947424478829
+      },
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.0015087841311469674
+      }
+     ],
+     [
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.004557453095912933
+      },
+      {
+       "token_id": 29167,
+       "token": "-Man",
+       "probability": 0.002679188270121813
+      },
+      {
+       "token_id": 20620,
+       "token": " Sydney",
+       "probability": 0.002364375628530979
+      }
+     ],
+     [
+      {
+       "token_id": 62034,
+       "token": "pets",
+       "probability": 0.002262580208480358
+      },
+      {
+       "token_id": 99281,
+       "token": "乏",
+       "probability": 0.00170788518153131
+      },
+      {
+       "token_id": 22625,
+       "token": "lia",
+       "probability": 0.0011376967886462808
+      }
+     ],
+     [
+      {
+       "token_id": 27368,
+       "token": " ¿",
+       "probability": 0.0017406310653313994
+      },
+      {
+       "token_id": 176591,
+       "token": " Quelle",
+       "probability": 0.001313897198997438
+      },
+      {
+       "token_id": 18974,
+       "token": " Qual",
+       "probability": 0.0009917817078530788
+      }
+     ],
+     [
+      {
+       "token_id": 6511,
+       "token": " capital",
+       "probability": 0.15688830614089966
+      },
+      {
+       "token_id": 17828,
+       "token": " Capital",
+       "probability": 0.05771598219871521
+      },
+      {
+       "token_id": 89798,
+       "token": " capitals",
+       "probability": 0.039667580276727676
+      }
+     ],
+     [
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.010559065267443657
+      },
+      {
+       "token_id": 25358,
+       "token": " Tokyo",
+       "probability": 0.004401673097163439
+      },
+      {
+       "token_id": 19241,
+       "token": " Berlin",
+       "probability": 0.004134989343583584
+      }
+     ],
+     [
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.01423212606459856
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.0029832159634679556
+      },
+      {
+       "token_id": 19241,
+       "token": " Berlin",
+       "probability": 0.002050332259386778
+      }
+     ],
+     [
+      {
+       "token_id": 4170,
+       "token": " City",
+       "probability": 0.0019479276379570365
+      },
+      {
+       "token_id": 11,
+       "token": ",",
+       "probability": 0.0018299086950719357
+      },
+      {
+       "token_id": 3177,
+       "token": " city",
+       "probability": 0.0015652038855478168
+      }
+     ],
+     [
+      {
+       "token_id": 1533,
+       "token": "ined",
+       "probability": 0.002664175583049655
+      },
+      {
+       "token_id": 2972,
+       "token": " **",
+       "probability": 0.001720121130347252
+      },
+      {
+       "token_id": 351,
+       "token": " C",
+       "probability": 0.0015661879442632198
+      }
+     ],
+     [
+      {
+       "token_id": 1533,
+       "token": "ined",
+       "probability": 0.004429779015481472
+      },
+      {
+       "token_id": 6643,
+       "token": " none",
+       "probability": 0.004161392338573933
+      },
+      {
+       "token_id": 2168,
+       "token": " None",
+       "probability": 0.0035594275686889887
+      }
+     ],
+     [
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.0056381686590611935
+      },
+      {
+       "token_id": 2168,
+       "token": " None",
+       "probability": 0.001470804214477539
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.0013391826068982482
+      }
+     ],
+     [
+      {
+       "token_id": 21318,
+       "token": " Delhi",
+       "probability": 0.0016457978636026382
+      },
+      {
+       "token_id": 4121,
+       "token": " York",
+       "probability": 0.0015460840659216046
+      },
+      {
+       "token_id": 86650,
+       "token": "-New",
+       "probability": 0.0014985159505158663
+      }
+     ],
+     [
+      {
+       "token_id": 4252,
+       "token": " correct",
+       "probability": 0.08602886646986008
+      },
+      {
+       "token_id": 97901,
+       "token": "正确",
+       "probability": 0.05217914655804634
+      },
+      {
+       "token_id": 38643,
+       "token": " Correct",
+       "probability": 0.014949575066566467
+      }
+     ],
+     [
+      {
+       "token_id": 109438,
+       "token": "正确答案",
+       "probability": 0.0023475915659219027
+      },
+      {
+       "token_id": 14673,
+       "token": " incorrect",
+       "probability": 0.0015638332115486264
+      },
+      {
+       "token_id": 4087,
+       "token": " answer",
+       "probability": 0.001337617402896285
+      }
+     ],
+     [
+      {
+       "token_id": 6643,
+       "token": " none",
+       "probability": 0.861275315284729
+      },
+      {
+       "token_id": 6487,
+       "token": "none",
+       "probability": 0.08011108636856079
+      },
+      {
+       "token_id": 2168,
+       "token": " None",
+       "probability": 0.029471220448613167
+      }
+     ],
+     [
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.02562308870255947
+      },
+      {
+       "token_id": 31106,
+       "token": " Ottawa",
+       "probability": 0.009426208212971687
+      },
+      {
+       "token_id": 36870,
+       "token": "Washington",
+       "probability": 0.006896361708641052
+      }
+     ],
+     [
+      {
+       "token_id": 109438,
+       "token": "正确答案",
+       "probability": 0.0055984207428991795
+      },
+      {
+       "token_id": 172976,
+       "token": " Giải",
+       "probability": 0.0010356036946177483
+      },
+      {
+       "token_id": 14673,
+       "token": " incorrect",
+       "probability": 0.0009139171452261508
+      }
+     ],
+     [
+      {
+       "token_id": 148555,
+       "token": " อ",
+       "probability": 0.00854460895061493
+      },
+      {
+       "token_id": 11282,
+       "token": " Les",
+       "probability": 0.005182567518204451
+      },
+      {
+       "token_id": 7541,
+       "token": " Exp",
+       "probability": 0.004573599901050329
+      }
+     ],
+     [
+      {
+       "token_id": 133959,
+       "token": "与其它",
+       "probability": 0.0009499297011643648
+      },
+      {
+       "token_id": 128651,
+       "token": "好象",
+       "probability": 0.0007170445751398802
+      },
+      {
+       "token_id": 162381,
+       "token": "elis",
+       "probability": 0.0006949834059923887
+      }
+     ],
+     [
+      {
+       "token_id": 34,
+       "token": "C",
+       "probability": 0.020768754184246063
+      },
+      {
+       "token_id": 1001,
+       "token": " “",
+       "probability": 0.012209320440888405
+      },
+      {
+       "token_id": 2904,
+       "token": " option",
+       "probability": 0.00893252994865179
+      }
+     ]
+    ]
+   },
+   {
+    "layer": 32,
+    "norms": [
+     133.22174072265625,
+     104.629150390625,
+     102.0689697265625,
+     104.98360443115234,
+     89.7649154663086,
+     83.77363586425781,
+     98.15591430664062,
+     89.78807830810547,
+     91.89191436767578,
+     88.10356140136719,
+     89.08479309082031,
+     84.64207458496094,
+     79.1706314086914,
+     81.77037811279297,
+     90.35456848144531,
+     85.03141784667969,
+     89.55267333984375,
+     83.43403625488281,
+     93.08494567871094,
+     80.62610626220703,
+     85.66236114501953,
+     83.91990661621094,
+     83.49710845947266,
+     92.36998748779297,
+     83.1302719116211,
+     81.19148254394531,
+     73.5029296875,
+     95.43177032470703,
+     93.27389526367188,
+     102.09562683105469,
+     105.48538970947266
+    ],
+    "predictions": [
+     [
+      {
+       "token_id": 4252,
+       "token": " correct",
+       "probability": 0.040624044835567474
+      },
+      {
+       "token_id": 279,
+       "token": " the",
+       "probability": 0.027920471504330635
+      },
+      {
+       "token_id": 97901,
+       "token": "正确",
+       "probability": 0.026228854432702065
+      }
+     ],
+     [
+      {
+       "token_id": 4252,
+       "token": " correct",
+       "probability": 0.5281045436859131
+      },
+      {
+       "token_id": 97901,
+       "token": "正确",
+       "probability": 0.2494589388370514
+      },
+      {
+       "token_id": 101866,
+       "token": "正确的",
+       "probability": 0.059251684695482254
+      }
+     ],
+     [
+      {
+       "token_id": 7346,
+       "token": " forms",
+       "probability": 0.020294854417443275
+      },
+      {
+       "token_id": 98132,
+       "token": "形式",
+       "probability": 0.010204893536865711
+      },
+      {
+       "token_id": 30412,
+       "token": " conjunction",
+       "probability": 0.007466060109436512
+      }
+     ],
+     [
+      {
+       "token_id": 18047,
+       "token": " Complete",
+       "probability": 0.009487519972026348
+      },
+      {
+       "token_id": 27368,
+       "token": " ¿",
+       "probability": 0.008372707292437553
+      },
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.008115105330944061
+      }
+     ],
+     [
+      {
+       "token_id": 184973,
+       "token": " Welche",
+       "probability": 0.2722582221031189
+      },
+      {
+       "token_id": 27368,
+       "token": " ¿",
+       "probability": 0.09408992528915405
+      },
+      {
+       "token_id": 199137,
+       "token": " Какой",
+       "probability": 0.0883893072605133
+      }
+     ],
+     [
+      {
+       "token_id": 27368,
+       "token": " ¿",
+       "probability": 0.07856177538633347
+      },
+      {
+       "token_id": 184973,
+       "token": " Welche",
+       "probability": 0.06118397414684296
+      },
+      {
+       "token_id": 16,
+       "token": "1",
+       "probability": 0.030765235424041748
+      }
+     ],
+     [
+      {
+       "token_id": 6511,
+       "token": " capital",
+       "probability": 0.707835853099823
+      },
+      {
+       "token_id": 17828,
+       "token": " Capital",
+       "probability": 0.029215876013040543
+      },
+      {
+       "token_id": 62865,
+       "token": "capital",
+       "probability": 0.018863189965486526
+      }
+     ],
+     [
+      {
+       "token_id": 1528,
+       "token": " state",
+       "probability": 0.006154519040137529
+      },
+      {
+       "token_id": 2374,
+       "token": "state",
+       "probability": 0.0038513997569680214
+      },
+      {
+       "token_id": 3130,
+       "token": " State",
+       "probability": 0.00319292233325541
+      }
+     ],
+     [
+      {
+       "token_id": 369,
+       "token": " is",
+       "probability": 0.07506377249956131
+      },
+      {
+       "token_id": 17,
+       "token": "2",
+       "probability": 0.008965088985860348
+      },
+      {
+       "token_id": 16,
+       "token": "1",
+       "probability": 0.004798667039722204
+      }
+     ],
+     [
+      {
+       "token_id": 2519,
+       "token": " options",
+       "probability": 0.027025416493415833
+      },
+      {
+       "token_id": 2782,
+       "token": "options",
+       "probability": 0.017448920756578445
+      },
+      {
+       "token_id": 103982,
+       "token": "选项",
+       "probability": 0.010257692076265812
+      }
+     ],
+     [
+      {
+       "token_id": 2519,
+       "token": " options",
+       "probability": 0.07474089413881302
+      },
+      {
+       "token_id": 103982,
+       "token": "选项",
+       "probability": 0.040005918592214584
+      },
+      {
+       "token_id": 2782,
+       "token": "options",
+       "probability": 0.03530510142445564
+      }
+     ],
+     [
+      {
+       "token_id": 474,
+       "token": "ind",
+       "probability": 0.00517559377476573
+      },
+      {
+       "token_id": 21318,
+       "token": " Delhi",
+       "probability": 0.0034476888831704855
+      },
+      {
+       "token_id": 5078,
+       "token": "IND",
+       "probability": 0.0031391563825309277
+      }
+     ],
+     [
+      {
+       "token_id": 474,
+       "token": "ind",
+       "probability": 0.006750982720404863
+      },
+      {
+       "token_id": 33564,
+       "token": " Mumbai",
+       "probability": 0.003728246781975031
+      },
+      {
+       "token_id": 2190,
+       "token": " Ind",
+       "probability": 0.0035023638047277927
+      }
+     ],
+     [
+      {
+       "token_id": 23324,
+       "token": "ilia",
+       "probability": 0.0049371300265192986
+      },
+      {
+       "token_id": 72802,
+       "token": "ília",
+       "probability": 0.0027265422977507114
+      },
+      {
+       "token_id": 2868,
+       "token": "ilt",
+       "probability": 0.0026426552794873714
+      }
+     ],
+     [
+      {
+       "token_id": 15477,
+       "token": " Brazil",
+       "probability": 0.010462976060807705
+      },
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.0038491138257086277
+      },
+      {
+       "token_id": 220,
+       "token": " ",
+       "probability": 0.0033968312200158834
+      }
+     ],
+     [
+      {
+       "token_id": 89798,
+       "token": " capitals",
+       "probability": 0.015116887167096138
+      },
+      {
+       "token_id": 6511,
+       "token": " capital",
+       "probability": 0.01214676070958376
+      },
+      {
+       "token_id": 17828,
+       "token": " Capital",
+       "probability": 0.006921015679836273
+      }
+     ],
+     [
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.0033537480048835278
+      },
+      {
+       "token_id": 31106,
+       "token": " Ottawa",
+       "probability": 0.0011590243084356189
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.0011233648983761668
+      }
+     ],
+     [
+      {
+       "token_id": 21318,
+       "token": " Delhi",
+       "probability": 0.004360362887382507
+      },
+      {
+       "token_id": 474,
+       "token": "ind",
+       "probability": 0.003190109506249428
+      },
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.0021925282198935747
+      }
+     ],
+     [
+      {
+       "token_id": 14437,
+       "token": " Egypt",
+       "probability": 0.04830919951200485
+      },
+      {
+       "token_id": 82707,
+       "token": "Egypt",
+       "probability": 0.01618155464529991
+      },
+      {
+       "token_id": 4362,
+       "token": " py",
+       "probability": 0.01147444173693657
+      }
+     ],
+     [
+      {
+       "token_id": 14437,
+       "token": " Egypt",
+       "probability": 0.6288650035858154
+      },
+      {
+       "token_id": 82707,
+       "token": "Egypt",
+       "probability": 0.1318172812461853
+      },
+      {
+       "token_id": 31416,
+       "token": " Egyptian",
+       "probability": 0.11632832884788513
+      }
+     ],
+     [
+      {
+       "token_id": 1533,
+       "token": "ined",
+       "probability": 0.0027760902885347605
+      },
+      {
+       "token_id": 6643,
+       "token": " none",
+       "probability": 0.002527659060433507
+      },
+      {
+       "token_id": 11751,
+       "token": " Paris",
+       "probability": 0.002527659060433507
+      }
+     ],
+     [
+      {
+       "token_id": 21318,
+       "token": " Delhi",
+       "probability": 0.008957318030297756
+      },
+      {
+       "token_id": 2972,
+       "token": " **",
+       "probability": 0.0015086585190147161
+      },
+      {
+       "token_id": 2168,
+       "token": " None",
+       "probability": 0.0014622421003878117
+      }
+     ],
+     [
+      {
+       "token_id": 21318,
+       "token": " Delhi",
+       "probability": 0.002518616383895278
+      },
+      {
+       "token_id": 33903,
+       "token": "(New",
+       "probability": 0.0014806181425228715
+      },
+      {
+       "token_id": 4121,
+       "token": " York",
+       "probability": 0.0011897102231159806
+      }
+     ],
+     [
+      {
+       "token_id": 97901,
+       "token": "正确",
+       "probability": 0.1951073408126831
+      },
+      {
+       "token_id": 4252,
+       "token": " correct",
+       "probability": 0.15194974839687347
+      },
+      {
+       "token_id": 38643,
+       "token": " Correct",
+       "probability": 0.04089672118425369
+      }
+     ],
+     [
+      {
+       "token_id": 109438,
+       "token": "正确答案",
+       "probability": 0.004090236499905586
+      },
+      {
+       "token_id": 4087,
+       "token": " answer",
+       "probability": 0.0036096209660172462
+      },
+      {
+       "token_id": 14673,
+       "token": " incorrect",
+       "probability": 0.0017050642054527998
+      }
+     ],
+     [
+      {
+       "token_id": 6643,
+       "token": " none",
+       "probability": 0.8820580244064331
+      },
+      {
+       "token_id": 6487,
+       "token": "none",
+       "probability": 0.05638808757066727
+      },
+      {
+       "token_id": 2168,
+       "token": " None",
+       "probability": 0.03420110419392586
+      }
+     ],
+     [
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.013510131277143955
+      },
+      {
+       "token_id": 31106,
+       "token": " Ottawa",
+       "probability": 0.006584312301129103
+      },
+      {
+       "token_id": 19241,
+       "token": " Berlin",
+       "probability": 0.00399358756840229
+      }
+     ],
+     [
+      {
+       "token_id": 109438,
+       "token": "正确答案",
+       "probability": 0.013645438477396965
+      },
+      {
+       "token_id": 97901,
+       "token": "正确",
+       "probability": 0.003909483551979065
+      },
+      {
+       "token_id": 4252,
+       "token": " correct",
+       "probability": 0.0023712217807769775
+      }
+     ],
+     [
+      {
+       "token_id": 148555,
+       "token": " อ",
+       "probability": 0.026727814227342606
+      },
+      {
+       "token_id": 184973,
+       "token": " Welche",
+       "probability": 0.01343958918005228
+      },
+      {
+       "token_id": 11282,
+       "token": " Les",
+       "probability": 0.010466762818396091
+      }
+     ],
+     [
+      {
+       "token_id": 54113,
+       "token": ":C",
+       "probability": 0.006021373439580202
+      },
+      {
+       "token_id": 67419,
+       "token": "&C",
+       "probability": 0.006021373439580202
+      },
+      {
+       "token_id": 97901,
+       "token": "正确",
+       "probability": 0.004269792698323727
+      }
+     ],
+     [
+      {
+       "token_id": 34,
+       "token": "C",
+       "probability": 0.07963691651821136
+      },
+      {
+       "token_id": 351,
+       "token": " C",
+       "probability": 0.0702793300151825
+      },
+      {
+       "token_id": 272,
+       "token": " c",
+       "probability": 0.024287888780236244
+      }
+     ]
+    ]
+   },
+   {
+    "layer": 38,
+    "norms": [
+     177.44400024414062,
+     170.23300170898438,
+     173.1107635498047,
+     172.62313842773438,
+     157.3542938232422,
+     162.92552185058594,
+     167.18994140625,
+     145.9131317138672,
+     157.56394958496094,
+     168.825439453125,
+     175.02879333496094,
+     157.43215942382812,
+     151.46405029296875,
+     159.95375061035156,
+     203.1570587158203,
+     214.320068359375,
+     166.0966339111328,
+     185.8236541748047,
+     195.43215942382812,
+     225.0109405517578,
+     168.76458740234375,
+     186.45803833007812,
+     167.03091430664062,
+     209.9072265625,
+     176.8865509033203,
+     174.49412536621094,
+     165.26808166503906,
+     205.07273864746094,
+     173.26319885253906,
+     173.11322021484375,
+     213.71397399902344
+    ],
+    "predictions": [
+     [
+      {
+       "token_id": 279,
+       "token": " the",
+       "probability": 0.8559356927871704
+      },
+      {
+       "token_id": 678,
+       "token": " your",
+       "probability": 0.009508589282631874
+      },
+      {
+       "token_id": 264,
+       "token": " a",
+       "probability": 0.008391299284994602
+      }
+     ],
+     [
+      {
+       "token_id": 4252,
+       "token": " correct",
+       "probability": 0.49109962582588196
+      },
+      {
+       "token_id": 3299,
+       "token": " word",
+       "probability": 0.14977693557739258
+      },
+      {
+       "token_id": 12083,
+       "token": " correctly",
+       "probability": 0.04291180893778801
+      }
+     ],
+     [
+      {
+       "token_id": 18046,
+       "token": " verb",
+       "probability": 0.16396059095859528
+      },
+      {
+       "token_id": 3299,
+       "token": " word",
+       "probability": 0.1446947157382965
+      },
+      {
+       "token_id": 2904,
+       "token": " option",
+       "probability": 0.06031773239374161
+      }
+     ],
+     [
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.4853697717189789
+      },
+      {
+       "token_id": 25,
+       "token": ":",
+       "probability": 0.33358943462371826
+      },
+      {
+       "token_id": 364,
+       "token": " for",
+       "probability": 0.04805811867117882
+      }
+     ],
+     [
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.15657387673854828
+      },
+      {
+       "token_id": 561,
+       "token": " The",
+       "probability": 0.11455189436674118
+      },
+      {
+       "token_id": 220,
+       "token": " ",
+       "probability": 0.08380796015262604
+      }
+     ],
+     [
+      {
+       "token_id": 32,
+       "token": "A",
+       "probability": 0.39327892661094666
+      },
+      {
+       "token_id": 16,
+       "token": "1",
+       "probability": 0.2702963948249817
+      },
+      {
+       "token_id": 64,
+       "token": "a",
+       "probability": 0.1276789903640747
+      }
+     ],
+     [
+      {
+       "token_id": 537,
+       "token": "ize",
+       "probability": 0.3879270851612091
+      },
+      {
+       "token_id": 1954,
+       "token": "ization",
+       "probability": 0.09808333963155746
+      },
+      {
+       "token_id": 2074,
+       "token": "ism",
+       "probability": 0.0633273646235466
+      }
+     ],
+     [
+      {
+       "token_id": 604,
+       "token": " J",
+       "probability": 0.08742820471525192
+      },
+      {
+       "token_id": 9203,
+       "token": " Mad",
+       "probability": 0.030214380472898483
+      },
+      {
+       "token_id": 279,
+       "token": " the",
+       "probability": 0.023530984297394753
+      }
+     ],
+     [
+      {
+       "token_id": 369,
+       "token": " is",
+       "probability": 0.5397338271141052
+      },
+      {
+       "token_id": 30,
+       "token": "?",
+       "probability": 0.16460952162742615
+      },
+      {
+       "token_id": 25,
+       "token": ":",
+       "probability": 0.08277087658643723
+      }
+     ],
+     [
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.8798056244850159
+      },
+      {
+       "token_id": 271,
+       "token": "\n\n",
+       "probability": 0.09273084253072739
+      },
+      {
+       "token_id": 318,
+       "token": " (",
+       "probability": 0.008625311776995659
+      }
+     ],
+     [
+      {
+       "token_id": 64,
+       "token": "a",
+       "probability": 0.3966328501701355
+      },
+      {
+       "token_id": 32,
+       "token": "A",
+       "probability": 0.3966328501701355
+      },
+      {
+       "token_id": 4205,
+       "token": "(A",
+       "probability": 0.05042621120810509
+      }
+     ],
+     [
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.9007793068885803
+      },
+      {
+       "token_id": 25,
+       "token": ":",
+       "probability": 0.04773956164717674
+      },
+      {
+       "token_id": 1478,
+       "token": " New",
+       "probability": 0.011339137330651283
+      }
+     ],
+     [
+      {
+       "token_id": 1478,
+       "token": " New",
+       "probability": 0.3133085370063782
+      },
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.05444486066699028
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.04240170493721962
+      }
+     ],
+     [
+      {
+       "token_id": 23324,
+       "token": "ilia",
+       "probability": 0.9303803443908691
+      },
+      {
+       "token_id": 72802,
+       "token": "ília",
+       "probability": 0.04632091522216797
+      },
+      {
+       "token_id": 473,
+       "token": "ill",
+       "probability": 0.00756168132647872
+      }
+     ],
+     [
+      {
+       "token_id": 417,
+       "token": " B",
+       "probability": 0.8725471496582031
+      },
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.11808642745018005
+      },
+      {
+       "token_id": 33,
+       "token": "B",
+       "probability": 0.0040406957268714905
+      }
+     ],
+     [
+      {
+       "token_id": 33,
+       "token": "B",
+       "probability": 0.9960747957229614
+      },
+      {
+       "token_id": 417,
+       "token": " B",
+       "probability": 0.003170289099216461
+      },
+      {
+       "token_id": 5181,
+       "token": "(B",
+       "probability": 0.00016801911988295615
+      }
+     ],
+     [
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.7278696894645691
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.004904347471892834
+      },
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.0032669994980096817
+      }
+     ],
+     [
+      {
+       "token_id": 1478,
+       "token": " New",
+       "probability": 0.5693381428718567
+      },
+      {
+       "token_id": 31106,
+       "token": " Ottawa",
+       "probability": 0.10531696677207947
+      },
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.07238322496414185
+      }
+     ],
+     [
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.9779401421546936
+      },
+      {
+       "token_id": 351,
+       "token": " C",
+       "probability": 0.0058150445111095905
+      },
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.0033133127726614475
+      }
+     ],
+     [
+      {
+       "token_id": 34,
+       "token": "C",
+       "probability": 0.9760989546775818
+      },
+      {
+       "token_id": 351,
+       "token": " C",
+       "probability": 0.015777170658111572
+      },
+      {
+       "token_id": 2929,
+       "token": "(C",
+       "probability": 0.0018843145808205009
+      }
+     ],
+     [
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.6444348692893982
+      },
+      {
+       "token_id": 1478,
+       "token": " New",
+       "probability": 0.02205134741961956
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.0076207444071769714
+      }
+     ],
+     [
+      {
+       "token_id": 1478,
+       "token": " New",
+       "probability": 0.45233067870140076
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.14685028791427612
+      },
+      {
+       "token_id": 21318,
+       "token": " Delhi",
+       "probability": 0.12959490716457367
+      }
+     ],
+     [
+      {
+       "token_id": 21318,
+       "token": " Delhi",
+       "probability": 0.9859089255332947
+      },
+      {
+       "token_id": 16044,
+       "token": "Del",
+       "probability": 0.008012990467250347
+      },
+      {
+       "token_id": 1526,
+       "token": " De",
+       "probability": 0.001228832290507853
+      }
+     ],
+     [
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.9838843941688538
+      },
+      {
+       "token_id": 271,
+       "token": "\n\n",
+       "probability": 0.01403435692191124
+      },
+      {
+       "token_id": 471,
+       "token": " -",
+       "probability": 0.0005441712564788759
+      }
+     ],
+     [
+      {
+       "token_id": 35,
+       "token": "D",
+       "probability": 0.9642064571380615
+      },
+      {
+       "token_id": 414,
+       "token": " D",
+       "probability": 0.00888003595173359
+      },
+      {
+       "token_id": 67,
+       "token": "d",
+       "probability": 0.00888003595173359
+      }
+     ],
+     [
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.26414015889167786
+      },
+      {
+       "token_id": 6643,
+       "token": " none",
+       "probability": 0.1413840502500534
+      },
+      {
+       "token_id": 2168,
+       "token": " None",
+       "probability": 0.02615341916680336
+      }
+     ],
+     [
+      {
+       "token_id": 31106,
+       "token": " Ottawa",
+       "probability": 0.2895805537700653
+      },
+      {
+       "token_id": 6643,
+       "token": " none",
+       "probability": 0.24007071554660797
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.19902561604976654
+      }
+     ],
+     [
+      {
+       "token_id": 271,
+       "token": "\n\n",
+       "probability": 0.6720820069313049
+      },
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.31746906042099
+      },
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.003313087858259678
+      }
+     ],
+     [
+      {
+       "token_id": 36,
+       "token": "E",
+       "probability": 0.5089729428291321
+      },
+      {
+       "token_id": 4205,
+       "token": "(A",
+       "probability": 0.021007822826504707
+      },
+      {
+       "token_id": 32,
+       "token": "A",
+       "probability": 0.018539339303970337
+      }
+     ],
+     [
+      {
+       "token_id": 25,
+       "token": ":",
+       "probability": 0.988976240158081
+      },
+      {
+       "token_id": 4960,
+       "token": "：",
+       "probability": 0.0033507037442177534
+      },
+      {
+       "token_id": 54113,
+       "token": ":C",
+       "probability": 0.0014868656871840358
+      }
+     ],
+     [
+      {
+       "token_id": 351,
+       "token": " C",
+       "probability": 0.9246455430984497
+      },
+      {
+       "token_id": 272,
+       "token": " c",
+       "probability": 0.052164942026138306
+      },
+      {
+       "token_id": 34,
+       "token": "C",
+       "probability": 0.0031327479518949986
+      }
+     ]
+    ]
+   },
+   {
+    "layer": 39,
+    "norms": [
+     184.36863708496094,
+     182.18809509277344,
+     183.06507873535156,
+     183.59915161132812,
+     185.71246337890625,
+     190.171630859375,
+     178.73085021972656,
+     168.3872528076172,
+     169.74990844726562,
+     176.8953399658203,
+     192.97650146484375,
+     164.92825317382812,
+     166.77662658691406,
+     175.46539306640625,
+     213.2151641845703,
+     221.5419464111328,
+     174.49520874023438,
+     200.36907958984375,
+     203.9076385498047,
+     236.03933715820312,
+     176.59930419921875,
+     198.61705017089844,
+     180.0853729248047,
+     229.194580078125,
+     190.15591430664062,
+     183.4122772216797,
+     175.69009399414062,
+     216.32443237304688,
+     184.33670043945312,
+     202.743896484375,
+     219.0238800048828
+    ],
+    "predictions": [
+     [
+      {
+       "token_id": 279,
+       "token": " the",
+       "probability": 0.9513152241706848
+      },
+      {
+       "token_id": 264,
+       "token": " a",
+       "probability": 0.007731829769909382
+      },
+      {
+       "token_id": 660,
+       "token": " all",
+       "probability": 0.007731829769909382
+      }
+     ],
+     [
+      {
+       "token_id": 4252,
+       "token": " correct",
+       "probability": 0.6336832046508789
+      },
+      {
+       "token_id": 3299,
+       "token": " word",
+       "probability": 0.11011762917041779
+      },
+      {
+       "token_id": 8053,
+       "token": " appropriate",
+       "probability": 0.027842098847031593
+      }
+     ],
+     [
+      {
+       "token_id": 18046,
+       "token": " verb",
+       "probability": 0.3248326778411865
+      },
+      {
+       "token_id": 3299,
+       "token": " word",
+       "probability": 0.1354103982448578
+      },
+      {
+       "token_id": 8410,
+       "token": " relative",
+       "probability": 0.10545773804187775
+      }
+     ],
+     [
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.30316898226737976
+      },
+      {
+       "token_id": 6889,
+       "token": ".\\",
+       "probability": 0.23610824346542358
+      },
+      {
+       "token_id": 25,
+       "token": ":",
+       "probability": 0.12637963891029358
+      }
+     ],
+     [
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.12653450667858124
+      },
+      {
+       "token_id": 561,
+       "token": " The",
+       "probability": 0.1049007922410965
+      },
+      {
+       "token_id": 2532,
+       "token": " There",
+       "probability": 0.04955162853002548
+      }
+     ],
+     [
+      {
+       "token_id": 32,
+       "token": "A",
+       "probability": 0.15371035039424896
+      },
+      {
+       "token_id": 4205,
+       "token": "(A",
+       "probability": 0.1356489062309265
+      },
+      {
+       "token_id": 64,
+       "token": "a",
+       "probability": 0.08227522671222687
+      }
+     ],
+     [
+      {
+       "token_id": 314,
+       "token": " of",
+       "probability": 0.26614874601364136
+      },
+      {
+       "token_id": 2074,
+       "token": "ism",
+       "probability": 0.08117078244686127
+      },
+      {
+       "token_id": 1029,
+       "token": "ise",
+       "probability": 0.07625289261341095
+      }
+     ],
+     [
+      {
+       "token_id": 279,
+       "token": " the",
+       "probability": 0.08224298804998398
+      },
+      {
+       "token_id": 604,
+       "token": " J",
+       "probability": 0.03428397700190544
+      },
+      {
+       "token_id": 6535,
+       "token": " India",
+       "probability": 0.025082694366574287
+      }
+     ],
+     [
+      {
+       "token_id": 369,
+       "token": " is",
+       "probability": 0.7776853442192078
+      },
+      {
+       "token_id": 25,
+       "token": ":",
+       "probability": 0.049715764820575714
+      },
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.04387401416897774
+      }
+     ],
+     [
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.8473683595657349
+      },
+      {
+       "token_id": 271,
+       "token": "\n\n",
+       "probability": 0.11467884480953217
+      },
+      {
+       "token_id": 318,
+       "token": " (",
+       "probability": 0.007803994230926037
+      }
+     ],
+     [
+      {
+       "token_id": 4205,
+       "token": "(A",
+       "probability": 0.33765190839767456
+      },
+      {
+       "token_id": 32,
+       "token": "A",
+       "probability": 0.2979767620563507
+      },
+      {
+       "token_id": 64,
+       "token": "a",
+       "probability": 0.12421520054340363
+      }
+     ],
+     [
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.849199652671814
+      },
+      {
+       "token_id": 25,
+       "token": ":",
+       "probability": 0.06151582673192024
+      },
+      {
+       "token_id": 8,
+       "token": ")",
+       "probability": 0.05428752303123474
+      }
+     ],
+     [
+      {
+       "token_id": 1478,
+       "token": " New",
+       "probability": 0.1925172209739685
+      },
+      {
+       "token_id": 33564,
+       "token": " Mumbai",
+       "probability": 0.14084860682487488
+      },
+      {
+       "token_id": 21318,
+       "token": " Delhi",
+       "probability": 0.1323150247335434
+      }
+     ],
+     [
+      {
+       "token_id": 23324,
+       "token": "ilia",
+       "probability": 0.9957486987113953
+      },
+      {
+       "token_id": 473,
+       "token": "ill",
+       "probability": 0.0027968541253358126
+      },
+      {
+       "token_id": 10211,
+       "token": "ila",
+       "probability": 0.0002769260900095105
+      }
+     ],
+     [
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.6272501945495605
+      },
+      {
+       "token_id": 417,
+       "token": " B",
+       "probability": 0.33574286103248596
+      },
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.021463321521878242
+      }
+     ],
+     [
+      {
+       "token_id": 33,
+       "token": "B",
+       "probability": 0.9993791580200195
+      },
+      {
+       "token_id": 65,
+       "token": "b",
+       "probability": 7.480537169612944e-05
+      },
+      {
+       "token_id": 16,
+       "token": "1",
+       "probability": 4.004042421001941e-05
+      }
+     ],
+     [
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.9995703101158142
+      },
+      {
+       "token_id": 31106,
+       "token": " Ottawa",
+       "probability": 4.5380424126051366e-05
+      },
+      {
+       "token_id": 11,
+       "token": ",",
+       "probability": 4.263097434886731e-05
+      }
+     ],
+     [
+      {
+       "token_id": 1478,
+       "token": " New",
+       "probability": 0.3662295639514923
+      },
+      {
+       "token_id": 31106,
+       "token": " Ottawa",
+       "probability": 0.19602857530117035
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.15266719460487366
+      }
+     ],
+     [
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.9939584732055664
+      },
+      {
+       "token_id": 271,
+       "token": "\n\n",
+       "probability": 0.002174275927245617
+      },
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.0019187916768714786
+      }
+     ],
+     [
+      {
+       "token_id": 34,
+       "token": "C",
+       "probability": 0.9986770749092102
+      },
+      {
+       "token_id": 66,
+       "token": "c",
+       "probability": 0.00014866373385302722
+      },
+      {
+       "token_id": 46,
+       "token": "O",
+       "probability": 0.00011577941768337041
+      }
+     ],
+     [
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.9990572333335876
+      },
+      {
+       "token_id": 1478,
+       "token": " New",
+       "probability": 0.0003567613603081554
+      },
+      {
+       "token_id": 6899,
+       "token": ".New",
+       "probability": 0.00013970985310152173
+      }
+     ],
+     [
+      {
+       "token_id": 1478,
+       "token": " New",
+       "probability": 0.4038855731487274
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.19078204035758972
+      },
+      {
+       "token_id": 21318,
+       "token": " Delhi",
+       "probability": 0.19078204035758972
+      }
+     ],
+     [
+      {
+       "token_id": 21318,
+       "token": " Delhi",
+       "probability": 0.9837501645088196
+      },
+      {
+       "token_id": 1526,
+       "token": " De",
+       "probability": 0.010928479954600334
+      },
+      {
+       "token_id": 9141,
+       "token": "-D",
+       "probability": 0.002763152588158846
+      }
+     ],
+     [
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.9687763452529907
+      },
+      {
+       "token_id": 271,
+       "token": "\n\n",
+       "probability": 0.0258170198649168
+      },
+      {
+       "token_id": 471,
+       "token": " -",
+       "probability": 0.0008298867614939809
+      }
+     ],
+     [
+      {
+       "token_id": 35,
+       "token": "D",
+       "probability": 0.9913637638092041
+      },
+      {
+       "token_id": 31995,
+       "token": "Correct",
+       "probability": 0.0007040414493530989
+      },
+      {
+       "token_id": 34,
+       "token": "C",
+       "probability": 0.00045456309453584254
+      }
+     ],
+     [
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.9998699426651001
+      },
+      {
+       "token_id": 25,
+       "token": ":",
+       "probability": 1.3844402928953059e-05
+      },
+      {
+       "token_id": 6643,
+       "token": " none",
+       "probability": 1.3005616892769467e-05
+      }
+     ],
+     [
+      {
+       "token_id": 31106,
+       "token": " Ottawa",
+       "probability": 0.36235111951828003
+      },
+      {
+       "token_id": 66463,
+       "token": " Canberra",
+       "probability": 0.31977373361587524
+      },
+      {
+       "token_id": 6312,
+       "token": " Washington",
+       "probability": 0.05220163241028786
+      }
+     ],
+     [
+      {
+       "token_id": 271,
+       "token": "\n\n",
+       "probability": 0.7237284779548645
+      },
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.2662448287010193
+      },
+      {
+       "token_id": 13,
+       "token": ".",
+       "probability": 0.003567683743312955
+      }
+     ],
+     [
+      {
+       "token_id": 36,
+       "token": "E",
+       "probability": 0.7247084975242615
+      },
+      {
+       "token_id": 4754,
+       "token": "{\"",
+       "probability": 0.05249771475791931
+      },
+      {
+       "token_id": 32,
+       "token": "A",
+       "probability": 0.031841471791267395
+      }
+     ],
+     [
+      {
+       "token_id": 25,
+       "token": ":",
+       "probability": 0.5067164301872253
+      },
+      {
+       "token_id": 271,
+       "token": "\n\n",
+       "probability": 0.1864105612039566
+      },
+      {
+       "token_id": 198,
+       "token": "\n",
+       "probability": 0.12811799347400665
+      }
+     ],
+     [
+      {
+       "token_id": 351,
+       "token": " C",
+       "probability": 0.9796625971794128
+      },
+      {
+       "token_id": 272,
+       "token": " c",
+       "probability": 0.0066009145230054855
+      },
+      {
+       "token_id": 271,
+       "token": "\n\n",
+       "probability": 0.002428341656923294
+      }
+     ]
+    ]
+   }
+  ],
+  "next_tokens": [
+   {
+    "token_id": 351,
+    "token": " C",
+    "probability": 0.9796625971794128
+   },
+   {
+    "token_id": 272,
+    "token": " c",
+    "probability": 0.0066009145230054855
+   },
+   {
+    "token_id": 271,
+    "token": "\n\n",
+    "probability": 0.002428341656923294
+   },
+   {
+    "token_id": 357,
+    "token": " A",
+    "probability": 0.002428341656923294
+   },
+   {
+    "token_id": 198,
+    "token": "\n",
+    "probability": 0.0022812150418758392
+   }
+  ],
+  "note": "Raw block-output logit lens; an intermediate readout is not a causal explanation.",
+  "provenance": {
+   "model": "~/.cache/huggingface/hub/models--mlx-community--Qwen4-35B-A3B-4bit-text/snapshots/a273992c21ffb7ce7fdfd67c360a6497d5bb364f",
+   "model_type": "qwen4_moe",
+   "layers": [
+    30,
+    32,
+    38,
+    39
+   ],
+   "hook": "block output",
+   "hook_details": {
+    "hook": "block_output",
+    "adapter": "qwen4_moe_text",
+    "activation": null,
+    "module_path": "layers[i]",
+    "streams": 4,
+    "note": "4 hyper-connection streams, concatenated: width is 4 x hidden size",
+    "reconstruction_error": null
+   },
+   "seed": 7,
+   "input_mode": "raw text (no implicit chat template)",
+   "requested_revision": null,
+   "resolved_model_path": "~/.cache/huggingface/hub/models--mlx-community--Qwen4-35B-A3B-4bit-text/snapshots/a273992c21ffb7ce7fdfd67c360a6497d5bb364f",
+   "model_config": {
+    "architectures": [
+     "Qwen4MoeForConditionalGeneration"
+    ],
+    "eos_token_id": [
+     248046,
+     248044
+    ],
+    "image_token_id": 248056,
+    "language_model_only": false,
+    "model_type": "qwen4_moe",
+    "quantization": {
+     "group_size": 64,
+     "bits": 4,
+     "mode": "affine"
+    },
+    "quantization_config": {
+     "group_size": 64,
+     "bits": 4,
+     "mode": "affine"
+    },
+    "text_config": {
+     "attention_bias": false,
+     "attention_dropout": 0.0,
+     "bos_token_id": 248044,
+     "dtype": "bfloat16",
+     "eos_token_id": 248044,
+     "full_attention_interval": 4,
+     "hc_count": 4,
+     "hc_lowrank": 256,
+     "head_dim": 256,
+     "heads_per_ngram": 8,
+     "hidden_act": "silu",
+     "hidden_size": 2048,
+     "indexer_budget": 2048,
+     "indexer_compress_ratio": 4,
+     "indexer_head_dim": 128,
+     "indexer_kv_heads": 1,
+     "indexer_n_heads": 4,
+     "initializer_range": 0.02,
+     "layer_types": [
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention",
+      "linear_attention",
+      "linear_attention",
+      "linear_attention",
+      "full_attention"
+     ],
+     "linear_conv_kernel_dim": 4,
+     "linear_key_head_dim": 128,
+     "linear_num_key_heads": 16,
+     "linear_num_value_heads": 32,
+     "linear_value_head_dim": 128,
+     "make_ngram_vocab_size_divisible_by": 512,
+     "mamba_ssm_dtype": "float32",
+     "max_position_embeddings": 1048576,
+     "model_type": "qwen4_moe_text",
+     "moe_intermediate_size": 512,
+     "mtp": {
+      "hybrid": true,
+      "layer_types": [
+       "full_attention"
+      ],
+      "mtp_use_hidden_state_from_layer": null,
+      "num_hidden_layers": 1,
+      "rope_theta": 10000000
+     },
+     "mtp_num_hidden_layers": 1,
+     "mtp_use_dedicated_embeddings": false,
+     "ngram_size": 3,
+     "ngram_vocab_size_base": 10000000,
+     "num_attention_heads": 16,
+     "num_experts": 256,
+     "num_experts_per_tok": 8,
+     "num_hidden_layers": 40,
+     "num_key_value_heads": 2,
+     "output_gate_type": "sigmoid",
+     "output_router_logits": false,
+     "pad_token_id": null,
+     "partial_rotary_factor": 0.25,
+     "ple_conv_kernel_size": 4,
+     "ple_embed_dim": 2048,
+     "ple_layer_ids": [
+      2
+     ],
+     "rms_norm_eps": 1e-06,
+     "rope_parameters": {
+      "mrope_interleaved": true,
+      "mrope_section": [
+       11,
+       11,
+       10
+      ],
+      "partial_rotary_factor": 0.25,
+      "rope_theta": 10000000,
+      "rope_type": "default"
+     },
+     "router_aux_loss_coef": 0.001,
+     "shared_expert_intermediate_size": 512,
+     "split_ngram_parts": 128,
+     "tie_word_embeddings": false,
+     "use_cache": true,
+     "vocab_size": 248320
+    },
+    "tie_word_embeddings": false,
+    "transformers_version": "5.8.0.dev0",
+    "video_token_id": 248057,
+    "vision_end_token_id": 248054,
+    "vision_start_token_id": 248053
+   },
+   "weight_file_manifest": [
+    {
+     "name": "model-00001-of-00007.safetensors",
+     "bytes": 4840536296,
+     "modified_ns": 1796386169113248886
+    },
+    {
+     "name": "model-00002-of-00007.safetensors",
+     "bytes": 5040107375,
+     "modified_ns": 1796385833993748130
+    },
+    {
+     "name": "model-00003-of-00007.safetensors",
+     "bytes": 5309039490,
+     "modified_ns": 1796386345193340970
+    },
+    {
+     "name": "model-00004-of-00007.safetensors",
+     "bytes": 5269865294,
+     "modified_ns": 1796386504708531143
+    },
+    {
+     "name": "model-00005-of-00007.safetensors",
+     "bytes": 5266925558,
+     "modified_ns": 1796386461488311656
+    },
+    {
+     "name": "model-00006-of-00007.safetensors",
+     "bytes": 5249237216,
+     "modified_ns": 1796386513130203830
+    },
+    {
+     "name": "model-00007-of-00007.safetensors",
+     "bytes": 286064946,
+     "modified_ns": 1796385116034237988
+    }
+   ],
+   "mlx_version": "0.32.5",
+   "mlx_lm_version": "0.31.3",
+   "config_sha256": "09dd4439e6e2a6726f681b1118ede290fe5e33bb03a4cfb625809294afd3446e",
+   "seconds": 3.5089051723480225
+  },
+  "artifacts": [
+   "activations.npz"
+  ]
+ }
+}

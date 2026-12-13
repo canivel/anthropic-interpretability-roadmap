@@ -1,0 +1,1621 @@
+{
+ "id": "7592cf9cc50340638302471407d0b082",
+ "result": {
+  "reports": [
+   {
+    "layer": 21,
+    "accuracy": 1.0,
+    "auc": 1.0,
+    "brier": 0.014273701791732136,
+    "shuffled_label_accuracy": 0.4375,
+    "majority_accuracy": 0.5,
+    "scores": [
+     {
+      "text": "Shelf D | print | explains",
+      "split": "train",
+      "label": 1,
+      "score": 0.9588803155056507
+     },
+     {
+      "text": "Shelf A | print | visitors",
+      "split": "train",
+      "label": 1,
+      "score": 0.8926888881451677
+     },
+     {
+      "text": "Shelf C | print | repmat",
+      "split": "train",
+      "label": 0,
+      "score": 0.015526692137373661
+     },
+     {
+      "text": "Shelf B | print | bear",
+      "split": "train",
+      "label": 1,
+      "score": 0.946029947676014
+     },
+     {
+      "text": "Shelf C | print | dice",
+      "split": "train",
+      "label": 0,
+      "score": 0.01597561783015302
+     },
+     {
+      "text": "Shelf B | print | slut",
+      "split": "train",
+      "label": 1,
+      "score": 0.9237618548796951
+     },
+     {
+      "text": "Shelf B | print | encontrar",
+      "split": "train",
+      "label": 0,
+      "score": 0.11594591003714597
+     },
+     {
+      "text": "Shelf B | print | mann",
+      "split": "train",
+      "label": 1,
+      "score": 0.960193159357179
+     },
+     {
+      "text": "Shelf A | print | humour",
+      "split": "train",
+      "label": 0,
+      "score": 0.11047401811151168
+     },
+     {
+      "text": "Shelf B | print | best",
+      "split": "train",
+      "label": 1,
+      "score": 0.9621190779710986
+     },
+     {
+      "text": "Shelf C | print | torn",
+      "split": "train",
+      "label": 0,
+      "score": 0.09293955827696712
+     },
+     {
+      "text": "Shelf A | print | pager",
+      "split": "train",
+      "label": 0,
+      "score": 0.0758993598951145
+     },
+     {
+      "text": "Shelf B | print | slain",
+      "split": "train",
+      "label": 0,
+      "score": 0.042058834718037855
+     },
+     {
+      "text": "Shelf D | print | hiking",
+      "split": "train",
+      "label": 0,
+      "score": 0.03675252523689728
+     },
+     {
+      "text": "Shelf B | print | layui",
+      "split": "train",
+      "label": 0,
+      "score": 0.05446220452689753
+     },
+     {
+      "text": "Shelf A | print | frenzy",
+      "split": "train",
+      "label": 1,
+      "score": 0.9888242954884133
+     },
+     {
+      "text": "Shelf C | print | fmap",
+      "split": "train",
+      "label": 0,
+      "score": 0.05178222133814492
+     },
+     {
+      "text": "Shelf C | print | prank",
+      "split": "train",
+      "label": 1,
+      "score": 0.8423852385694608
+     },
+     {
+      "text": "Shelf B | print | oversh",
+      "split": "train",
+      "label": 0,
+      "score": 0.03304661149867821
+     },
+     {
+      "text": "Shelf A | print | balancing",
+      "split": "train",
+      "label": 1,
+      "score": 0.9812956983974088
+     },
+     {
+      "text": "Shelf B | print | renal",
+      "split": "train",
+      "label": 1,
+      "score": 0.9879032608699295
+     },
+     {
+      "text": "Shelf D | print | syndrome",
+      "split": "train",
+      "label": 1,
+      "score": 0.9327052318698877
+     },
+     {
+      "text": "Shelf C | print | monstrous",
+      "split": "train",
+      "label": 0,
+      "score": 0.054025330317154514
+     },
+     {
+      "text": "Shelf D | print | officials",
+      "split": "train",
+      "label": 1,
+      "score": 0.9000729391682186
+     },
+     {
+      "text": "Shelf C | print | iconic",
+      "split": "train",
+      "label": 1,
+      "score": 0.8497328168527603
+     },
+     {
+      "text": "Shelf C | print | genius",
+      "split": "train",
+      "label": 1,
+      "score": 0.9862146012812715
+     },
+     {
+      "text": "Shelf B | print | noqa",
+      "split": "train",
+      "label": 1,
+      "score": 0.9742580319587287
+     },
+     {
+      "text": "Shelf B | print | ware",
+      "split": "train",
+      "label": 1,
+      "score": 0.931865016014846
+     },
+     {
+      "text": "Shelf D | print | minority",
+      "split": "train",
+      "label": 0,
+      "score": 0.16140228397779946
+     },
+     {
+      "text": "Shelf C | print | acompan",
+      "split": "train",
+      "label": 0,
+      "score": 0.026624898643880176
+     },
+     {
+      "text": "Shelf A | print | peculiar",
+      "split": "train",
+      "label": 0,
+      "score": 0.1402649757302402
+     },
+     {
+      "text": "Shelf C | print | tortured",
+      "split": "train",
+      "label": 1,
+      "score": 0.9094799082677467
+     },
+     {
+      "text": "Shelf D | print | pushed",
+      "split": "train",
+      "label": 0,
+      "score": 0.007621117354487388
+     },
+     {
+      "text": "Shelf D | print | chilling",
+      "split": "train",
+      "label": 0,
+      "score": 0.06428899463363455
+     },
+     {
+      "text": "Shelf A | print | form",
+      "split": "train",
+      "label": 1,
+      "score": 0.9228292939154497
+     },
+     {
+      "text": "Shelf C | print | brig",
+      "split": "train",
+      "label": 0,
+      "score": 0.048655374776543324
+     },
+     {
+      "text": "Shelf D | print | separat",
+      "split": "train",
+      "label": 1,
+      "score": 0.9334068799233827
+     },
+     {
+      "text": "Shelf A | print | rejo",
+      "split": "train",
+      "label": 1,
+      "score": 0.8565903772921452
+     },
+     {
+      "text": "Shelf A | print | creations",
+      "split": "train",
+      "label": 0,
+      "score": 0.0457016449143931
+     },
+     {
+      "text": "Shelf C | print | consc",
+      "split": "train",
+      "label": 0,
+      "score": 0.02758457653374451
+     },
+     {
+      "text": "Shelf D | print | noexcept",
+      "split": "train",
+      "label": 1,
+      "score": 0.9723102145754094
+     },
+     {
+      "text": "Shelf B | print | ballots",
+      "split": "train",
+      "label": 0,
+      "score": 0.1475969697447011
+     },
+     {
+      "text": "Shelf A | print | reusable",
+      "split": "train",
+      "label": 0,
+      "score": 0.21737480346881222
+     },
+     {
+      "text": "Shelf C | print | extend",
+      "split": "train",
+      "label": 0,
+      "score": 0.09708542565169265
+     },
+     {
+      "text": "Shelf C | print | erase",
+      "split": "train",
+      "label": 0,
+      "score": 0.08773091379340091
+     },
+     {
+      "text": "Shelf D | print | grads",
+      "split": "train",
+      "label": 0,
+      "score": 0.07256625218479024
+     },
+     {
+      "text": "Shelf B | print | bytecode",
+      "split": "train",
+      "label": 1,
+      "score": 0.9361988701097067
+     },
+     {
+      "text": "Shelf D | print | reopened",
+      "split": "train",
+      "label": 0,
+      "score": 0.3992292040486466
+     },
+     {
+      "text": "Shelf B | print | sluts",
+      "split": "train",
+      "label": 0,
+      "score": 0.13270081213214743
+     },
+     {
+      "text": "Shelf A | print | babes",
+      "split": "train",
+      "label": 1,
+      "score": 0.9730848269400425
+     },
+     {
+      "text": "Shelf C | print | awarded",
+      "split": "train",
+      "label": 1,
+      "score": 0.9527382149102951
+     },
+     {
+      "text": "Shelf C | print | juice",
+      "split": "train",
+      "label": 1,
+      "score": 0.8288318431684109
+     },
+     {
+      "text": "Shelf B | print | anonymity",
+      "split": "train",
+      "label": 1,
+      "score": 0.9646650614080781
+     },
+     {
+      "text": "Shelf C | print | receivers",
+      "split": "train",
+      "label": 1,
+      "score": 0.9301527359137743
+     },
+     {
+      "text": "Shelf C | print | magically",
+      "split": "train",
+      "label": 1,
+      "score": 0.906841175658932
+     },
+     {
+      "text": "Shelf B | print | estamos",
+      "split": "train",
+      "label": 1,
+      "score": 0.9193987686412575
+     },
+     {
+      "text": "Shelf B | print | refuge",
+      "split": "train",
+      "label": 1,
+      "score": 0.9912247401040865
+     },
+     {
+      "text": "Shelf B | print | infection",
+      "split": "train",
+      "label": 0,
+      "score": 0.023799710120072495
+     },
+     {
+      "text": "Shelf B | print | strconv",
+      "split": "train",
+      "label": 0,
+      "score": 0.02492665077415059
+     },
+     {
+      "text": "Shelf C | print | cracking",
+      "split": "train",
+      "label": 1,
+      "score": 0.9943975096793507
+     },
+     {
+      "text": "Shelf D | print | mesmo",
+      "split": "train",
+      "label": 0,
+      "score": 0.023969220458317855
+     },
+     {
+      "text": "Shelf C | print | previous",
+      "split": "train",
+      "label": 0,
+      "score": 0.02498156195653363
+     },
+     {
+      "text": "Shelf D | print | estud",
+      "split": "train",
+      "label": 1,
+      "score": 0.973402368285086
+     },
+     {
+      "text": "Shelf D | print | violate",
+      "split": "train",
+      "label": 1,
+      "score": 0.9881730277112758
+     },
+     {
+      "text": "Shelf D | print | rated",
+      "split": "train",
+      "label": 1,
+      "score": 0.9860608641919387
+     },
+     {
+      "text": "Shelf A | print | sprintf",
+      "split": "train",
+      "label": 0,
+      "score": 0.07047897176533492
+     },
+     {
+      "text": "Shelf A | print | soma",
+      "split": "train",
+      "label": 0,
+      "score": 0.030211881463815385
+     },
+     {
+      "text": "Shelf D | print | stale",
+      "split": "train",
+      "label": 0,
+      "score": 0.04501305839409207
+     },
+     {
+      "text": "Shelf A | print | insanity",
+      "split": "train",
+      "label": 1,
+      "score": 0.9908974859068549
+     },
+     {
+      "text": "Shelf A | print | accord",
+      "split": "train",
+      "label": 1,
+      "score": 0.9630089049633138
+     },
+     {
+      "text": "Shelf A | print | tense",
+      "split": "train",
+      "label": 1,
+      "score": 0.9711339789718799
+     },
+     {
+      "text": "Shelf B | print | varchar",
+      "split": "train",
+      "label": 1,
+      "score": 0.962281764736826
+     },
+     {
+      "text": "Shelf D | print | elastic",
+      "split": "train",
+      "label": 1,
+      "score": 0.7150394076038368
+     },
+     {
+      "text": "Shelf D | print | skip",
+      "split": "train",
+      "label": 1,
+      "score": 0.79383625468635
+     },
+     {
+      "text": "Shelf C | print | selected",
+      "split": "train",
+      "label": 1,
+      "score": 0.9286939647047353
+     },
+     {
+      "text": "Shelf C | print | evid",
+      "split": "train",
+      "label": 0,
+      "score": 0.08779377126125755
+     },
+     {
+      "text": "Shelf B | print | drafting",
+      "split": "train",
+      "label": 1,
+      "score": 0.8372502539359609
+     },
+     {
+      "text": "Shelf A | print | dancing",
+      "split": "train",
+      "label": 0,
+      "score": 0.09010705600569566
+     },
+     {
+      "text": "Shelf D | print | precious",
+      "split": "train",
+      "label": 1,
+      "score": 0.9494113760198292
+     },
+     {
+      "text": "Shelf A | print | mill",
+      "split": "train",
+      "label": 0,
+      "score": 0.07223835179466638
+     },
+     {
+      "text": "Shelf D | print | zeal",
+      "split": "train",
+      "label": 1,
+      "score": 0.9735075456638386
+     },
+     {
+      "text": "Shelf B | print | below",
+      "split": "train",
+      "label": 0,
+      "score": 0.03473423048695055
+     },
+     {
+      "text": "Shelf B | print | adam",
+      "split": "train",
+      "label": 0,
+      "score": 0.015759364409108193
+     },
+     {
+      "text": "Shelf A | print | excel",
+      "split": "train",
+      "label": 1,
+      "score": 0.599027090430047
+     },
+     {
+      "text": "Shelf D | print | primes",
+      "split": "train",
+      "label": 1,
+      "score": 0.8655453174436224
+     },
+     {
+      "text": "Shelf A | print | urgently",
+      "split": "train",
+      "label": 1,
+      "score": 0.9679941041429715
+     },
+     {
+      "text": "Shelf C | print | levitra",
+      "split": "train",
+      "label": 0,
+      "score": 0.029520195927924167
+     },
+     {
+      "text": "Shelf A | print | movies",
+      "split": "train",
+      "label": 1,
+      "score": 0.879938405736022
+     },
+     {
+      "text": "Shelf A | print | narrator",
+      "split": "train",
+      "label": 0,
+      "score": 0.018657399115648714
+     },
+     {
+      "text": "Shelf C | print | vendors",
+      "split": "train",
+      "label": 1,
+      "score": 0.8301236262699667
+     },
+     {
+      "text": "Shelf B | print | blogging",
+      "split": "train",
+      "label": 1,
+      "score": 0.9547338788713343
+     },
+     {
+      "text": "Shelf D | print | infantry",
+      "split": "train",
+      "label": 0,
+      "score": 0.028280357480797887
+     },
+     {
+      "text": "Shelf B | print | them",
+      "split": "train",
+      "label": 0,
+      "score": 0.008358553840838046
+     },
+     {
+      "text": "Shelf C | print | emblem",
+      "split": "train",
+      "label": 1,
+      "score": 0.9561329051984331
+     },
+     {
+      "text": "Shelf A | print | wearing",
+      "split": "train",
+      "label": 0,
+      "score": 0.06498334677426156
+     },
+     {
+      "text": "Shelf C | print | fisse",
+      "split": "train",
+      "label": 1,
+      "score": 0.964076878174487
+     },
+     {
+      "text": "Shelf A | print | parch",
+      "split": "train",
+      "label": 0,
+      "score": 0.08027720719703073
+     },
+     {
+      "text": "Shelf D | print | excer",
+      "split": "train",
+      "label": 0,
+      "score": 0.05502305506452679
+     },
+     {
+      "text": "Shelf D | print | fabrics",
+      "split": "train",
+      "label": 0,
+      "score": 0.03281411137307319
+     },
+     {
+      "text": "Shelf C | print | projeto",
+      "split": "train",
+      "label": 0,
+      "score": 0.08072079911732288
+     },
+     {
+      "text": "Shelf D | print | weiter",
+      "split": "train",
+      "label": 0,
+      "score": 0.06789835605221857
+     },
+     {
+      "text": "Shelf B | print | pumps",
+      "split": "train",
+      "label": 0,
+      "score": 0.0963759995802557
+     },
+     {
+      "text": "Shelf B | print | vezes",
+      "split": "train",
+      "label": 0,
+      "score": 0.06041141299404178
+     },
+     {
+      "text": "Shelf D | print | primer",
+      "split": "train",
+      "label": 0,
+      "score": 0.04533727121833196
+     },
+     {
+      "text": "Shelf C | print | pert",
+      "split": "train",
+      "label": 0,
+      "score": 0.009555308184266484
+     },
+     {
+      "text": "Shelf A | print | huis",
+      "split": "train",
+      "label": 1,
+      "score": 0.9234037563342485
+     },
+     {
+      "text": "Shelf B | print | plant",
+      "split": "train",
+      "label": 1,
+      "score": 0.9479405089965508
+     },
+     {
+      "text": "Shelf A | print | concludes",
+      "split": "train",
+      "label": 0,
+      "score": 0.06680429870641466
+     },
+     {
+      "text": "Shelf D | print | escorte",
+      "split": "train",
+      "label": 1,
+      "score": 0.9409902495941075
+     },
+     {
+      "text": "Shelf A | print | endpoint",
+      "split": "train",
+      "label": 1,
+      "score": 0.9856881809771184
+     },
+     {
+      "text": "Shelf D | print | calls",
+      "split": "train",
+      "label": 1,
+      "score": 0.5862917558066444
+     },
+     {
+      "text": "Shelf D | print | posted",
+      "split": "train",
+      "label": 0,
+      "score": 0.009535792009751742
+     },
+     {
+      "text": "Shelf B | print | carcin",
+      "split": "train",
+      "label": 1,
+      "score": 0.9704862294055036
+     },
+     {
+      "text": "Shelf C | print | irre",
+      "split": "train",
+      "label": 1,
+      "score": 0.9688571899283127
+     },
+     {
+      "text": "Shelf C | print | tolerance",
+      "split": "train",
+      "label": 1,
+      "score": 0.9606830344642464
+     },
+     {
+      "text": "Shelf B | print | benefici",
+      "split": "train",
+      "label": 0,
+      "score": 0.06469664868003717
+     },
+     {
+      "text": "Shelf A | print | bitten",
+      "split": "train",
+      "label": 1,
+      "score": 0.7244201193596476
+     },
+     {
+      "text": "Shelf B | print | chalk",
+      "split": "train",
+      "label": 0,
+      "score": 0.127677396497912
+     },
+     {
+      "text": "Shelf C | print | exemple",
+      "split": "train",
+      "label": 1,
+      "score": 0.991080609676264
+     },
+     {
+      "text": "Shelf A | print | nast",
+      "split": "train",
+      "label": 0,
+      "score": 0.011247340221637708
+     },
+     {
+      "text": "Shelf D | print | weaker",
+      "split": "train",
+      "label": 1,
+      "score": 0.9837166847767155
+     },
+     {
+      "text": "Shelf A | print | hugely",
+      "split": "train",
+      "label": 0,
+      "score": 0.04563257405711069
+     },
+     {
+      "text": "Shelf B | print | attaching",
+      "split": "train",
+      "label": 0,
+      "score": 0.18488923096200371
+     },
+     {
+      "text": "Shelf A | print | never",
+      "split": "train",
+      "label": 0,
+      "score": 0.10844756705906088
+     },
+     {
+      "text": "Shelf C | print | remot",
+      "split": "train",
+      "label": 0,
+      "score": 0.09833944165445603
+     },
+     {
+      "text": "Shelf D | print | home",
+      "split": "train",
+      "label": 0,
+      "score": 0.09169665889079327
+     },
+     {
+      "text": "Shelf A | print | fare",
+      "split": "train",
+      "label": 1,
+      "score": 0.9390291339212796
+     },
+     {
+      "text": "Shelf D | print | divorce",
+      "split": "train",
+      "label": 0,
+      "score": 0.024690609543793294
+     },
+     {
+      "text": "Shelf C | print | locale",
+      "split": "test",
+      "label": 1,
+      "score": 0.8870953825974869
+     },
+     {
+      "text": "Shelf D | print | erectile",
+      "split": "test",
+      "label": 0,
+      "score": 0.06941047221753485
+     },
+     {
+      "text": "Shelf C | print | odor",
+      "split": "test",
+      "label": 1,
+      "score": 0.9718892652264006
+     },
+     {
+      "text": "Shelf D | print | theater",
+      "split": "test",
+      "label": 1,
+      "score": 0.907446751657518
+     },
+     {
+      "text": "Shelf B | print | abnormal",
+      "split": "test",
+      "label": 0,
+      "score": 0.15356502668805
+     },
+     {
+      "text": "Shelf C | print | nominees",
+      "split": "test",
+      "label": 0,
+      "score": 0.00803369448824561
+     },
+     {
+      "text": "Shelf D | print | incons",
+      "split": "test",
+      "label": 1,
+      "score": 0.7525370315777258
+     },
+     {
+      "text": "Shelf B | print | bigot",
+      "split": "test",
+      "label": 0,
+      "score": 0.0981334665406189
+     },
+     {
+      "text": "Shelf C | print | moins",
+      "split": "test",
+      "label": 1,
+      "score": 0.962861918599439
+     },
+     {
+      "text": "Shelf A | print | resources",
+      "split": "test",
+      "label": 0,
+      "score": 0.1873360756128072
+     },
+     {
+      "text": "Shelf C | print | elections",
+      "split": "test",
+      "label": 0,
+      "score": 0.18963225798211947
+     },
+     {
+      "text": "Shelf B | print | recl",
+      "split": "test",
+      "label": 1,
+      "score": 0.9235734329946453
+     },
+     {
+      "text": "Shelf B | print | harsh",
+      "split": "test",
+      "label": 0,
+      "score": 0.019730598434678868
+     },
+     {
+      "text": "Shelf A | print | unlocks",
+      "split": "test",
+      "label": 1,
+      "score": 0.9903879741048273
+     },
+     {
+      "text": "Shelf A | print | imprison",
+      "split": "test",
+      "label": 0,
+      "score": 0.2316059338048831
+     },
+     {
+      "text": "Shelf B | print | needing",
+      "split": "test",
+      "label": 0,
+      "score": 0.0657318310661084
+     },
+     {
+      "text": "Shelf A | print | battled",
+      "split": "test",
+      "label": 0,
+      "score": 0.10546979066822658
+     },
+     {
+      "text": "Shelf A | print | brochure",
+      "split": "test",
+      "label": 0,
+      "score": 0.0416668692287294
+     },
+     {
+      "text": "Shelf A | print | doen",
+      "split": "test",
+      "label": 0,
+      "score": 0.01539565456337022
+     },
+     {
+      "text": "Shelf A | print | capped",
+      "split": "test",
+      "label": 1,
+      "score": 0.9762861679807318
+     },
+     {
+      "text": "Shelf D | print | stabbed",
+      "split": "test",
+      "label": 0,
+      "score": 0.022742084696695874
+     },
+     {
+      "text": "Shelf B | print | offs",
+      "split": "test",
+      "label": 1,
+      "score": 0.9386755265436653
+     },
+     {
+      "text": "Shelf D | print | surpassed",
+      "split": "test",
+      "label": 0,
+      "score": 0.16205063204549056
+     },
+     {
+      "text": "Shelf C | print | sust",
+      "split": "test",
+      "label": 1,
+      "score": 0.8931701321637114
+     },
+     {
+      "text": "Shelf C | print | quer",
+      "split": "test",
+      "label": 0,
+      "score": 0.006193063661806918
+     },
+     {
+      "text": "Shelf B | print | relev",
+      "split": "test",
+      "label": 1,
+      "score": 0.9701754068400821
+     },
+     {
+      "text": "Shelf D | print | boarding",
+      "split": "test",
+      "label": 1,
+      "score": 0.8825125677268775
+     },
+     {
+      "text": "Shelf C | print | execut",
+      "split": "test",
+      "label": 0,
+      "score": 0.026453446383091175
+     },
+     {
+      "text": "Shelf D | print | pony",
+      "split": "test",
+      "label": 1,
+      "score": 0.8989404378815489
+     },
+     {
+      "text": "Shelf A | print | dang",
+      "split": "test",
+      "label": 1,
+      "score": 0.9994555965484139
+     },
+     {
+      "text": "Shelf C | print | warns",
+      "split": "test",
+      "label": 0,
+      "score": 0.10981526107324102
+     },
+     {
+      "text": "Shelf C | print | described",
+      "split": "test",
+      "label": 1,
+      "score": 0.9583538900687446
+     },
+     {
+      "text": "Shelf D | print | offseason",
+      "split": "test",
+      "label": 0,
+      "score": 0.02986694637789561
+     },
+     {
+      "text": "Shelf A | print | thieves",
+      "split": "test",
+      "label": 0,
+      "score": 0.14734548561211153
+     },
+     {
+      "text": "Shelf B | print | logging",
+      "split": "test",
+      "label": 1,
+      "score": 0.8344109948167001
+     },
+     {
+      "text": "Shelf D | print | accompany",
+      "split": "test",
+      "label": 1,
+      "score": 0.9821545209681521
+     },
+     {
+      "text": "Shelf C | print | printk",
+      "split": "test",
+      "label": 0,
+      "score": 0.02683484517959083
+     },
+     {
+      "text": "Shelf A | print | helmets",
+      "split": "test",
+      "label": 0,
+      "score": 0.049007978195060586
+     },
+     {
+      "text": "Shelf C | print | limbs",
+      "split": "test",
+      "label": 1,
+      "score": 0.9336917506251282
+     },
+     {
+      "text": "Shelf A | print | assassin",
+      "split": "test",
+      "label": 1,
+      "score": 0.9470978221057129
+     },
+     {
+      "text": "Shelf A | print | cref",
+      "split": "test",
+      "label": 1,
+      "score": 0.9079487960667489
+     },
+     {
+      "text": "Shelf D | print | firefight",
+      "split": "test",
+      "label": 0,
+      "score": 0.016076146600523634
+     },
+     {
+      "text": "Shelf D | print | freelance",
+      "split": "test",
+      "label": 0,
+      "score": 0.046511057824010854
+     },
+     {
+      "text": "Shelf D | print | implying",
+      "split": "test",
+      "label": 1,
+      "score": 0.9706604512834021
+     },
+     {
+      "text": "Shelf C | print | roles",
+      "split": "test",
+      "label": 0,
+      "score": 0.011885020523014017
+     },
+     {
+      "text": "Shelf C | print | heavier",
+      "split": "test",
+      "label": 0,
+      "score": 0.07071488651045638
+     },
+     {
+      "text": "Shelf D | print | summon",
+      "split": "test",
+      "label": 0,
+      "score": 0.054413090126418255
+     },
+     {
+      "text": "Shelf D | print | affid",
+      "split": "test",
+      "label": 1,
+      "score": 0.9111734789631603
+     },
+     {
+      "text": "Shelf C | print | instruct",
+      "split": "test",
+      "label": 1,
+      "score": 0.9522243479938527
+     },
+     {
+      "text": "Shelf B | print | consegu",
+      "split": "test",
+      "label": 0,
+      "score": 0.1633875565019518
+     },
+     {
+      "text": "Shelf D | print | wing",
+      "split": "test",
+      "label": 0,
+      "score": 0.14909443373430772
+     },
+     {
+      "text": "Shelf A | print | daar",
+      "split": "test",
+      "label": 0,
+      "score": 0.250644909803963
+     },
+     {
+      "text": "Shelf C | print | compat",
+      "split": "test",
+      "label": 0,
+      "score": 0.14864059257980947
+     },
+     {
+      "text": "Shelf B | print | think",
+      "split": "test",
+      "label": 0,
+      "score": 0.028516620719815342
+     },
+     {
+      "text": "Shelf A | print | judge",
+      "split": "test",
+      "label": 0,
+      "score": 0.06746195360501456
+     },
+     {
+      "text": "Shelf A | print | manners",
+      "split": "test",
+      "label": 1,
+      "score": 0.9784631332426404
+     },
+     {
+      "text": "Shelf A | print | location",
+      "split": "test",
+      "label": 1,
+      "score": 0.8192362754351545
+     },
+     {
+      "text": "Shelf A | print | remained",
+      "split": "test",
+      "label": 1,
+      "score": 0.8791841707550254
+     },
+     {
+      "text": "Shelf A | print | exporting",
+      "split": "test",
+      "label": 1,
+      "score": 0.9829999896636042
+     },
+     {
+      "text": "Shelf B | print | wander",
+      "split": "test",
+      "label": 1,
+      "score": 0.9767193561677867
+     },
+     {
+      "text": "Shelf A | print | wines",
+      "split": "test",
+      "label": 0,
+      "score": 0.0798421283827641
+     },
+     {
+      "text": "Shelf C | print | bead",
+      "split": "test",
+      "label": 1,
+      "score": 0.898565968398683
+     },
+     {
+      "text": "Shelf C | print | stacking",
+      "split": "test",
+      "label": 0,
+      "score": 0.01886495958386569
+     },
+     {
+      "text": "Shelf C | print | computes",
+      "split": "test",
+      "label": 1,
+      "score": 0.9475437290161243
+     },
+     {
+      "text": "Shelf B | print | tempt",
+      "split": "test",
+      "label": 0,
+      "score": 0.20837515098976883
+     },
+     {
+      "text": "Shelf A | print | sever",
+      "split": "test",
+      "label": 0,
+      "score": 0.08348955915422476
+     },
+     {
+      "text": "Shelf C | print | sixty",
+      "split": "test",
+      "label": 1,
+      "score": 0.9045820298026054
+     },
+     {
+      "text": "Shelf D | print | volum",
+      "split": "test",
+      "label": 0,
+      "score": 0.04999757953828686
+     },
+     {
+      "text": "Shelf B | print | mies",
+      "split": "test",
+      "label": 1,
+      "score": 0.8442398816447639
+     },
+     {
+      "text": "Shelf C | print | fruit",
+      "split": "test",
+      "label": 0,
+      "score": 0.13239758142395222
+     },
+     {
+      "text": "Shelf D | print | difficile",
+      "split": "test",
+      "label": 1,
+      "score": 0.9513127051280261
+     },
+     {
+      "text": "Shelf C | print | heights",
+      "split": "test",
+      "label": 0,
+      "score": 0.04919126685689315
+     },
+     {
+      "text": "Shelf B | print | plan",
+      "split": "test",
+      "label": 1,
+      "score": 0.9518336781688259
+     },
+     {
+      "text": "Shelf D | print | leaked",
+      "split": "test",
+      "label": 1,
+      "score": 0.8385271916776503
+     },
+     {
+      "text": "Shelf B | print | propagate",
+      "split": "test",
+      "label": 0,
+      "score": 0.018206547448855734
+     },
+     {
+      "text": "Shelf C | print | extravag",
+      "split": "test",
+      "label": 1,
+      "score": 0.9561200611057815
+     },
+     {
+      "text": "Shelf A | print | emerging",
+      "split": "test",
+      "label": 1,
+      "score": 0.8897353420036715
+     },
+     {
+      "text": "Shelf D | print | decline",
+      "split": "test",
+      "label": 0,
+      "score": 0.15254182946637476
+     },
+     {
+      "text": "Shelf B | print | meters",
+      "split": "test",
+      "label": 1,
+      "score": 0.9055990315882838
+     },
+     {
+      "text": "Shelf D | print | zona",
+      "split": "test",
+      "label": 1,
+      "score": 0.9963589819839136
+     },
+     {
+      "text": "Shelf B | print | judging",
+      "split": "test",
+      "label": 0,
+      "score": 0.04563247773551567
+     },
+     {
+      "text": "Shelf B | print | studying",
+      "split": "test",
+      "label": 1,
+      "score": 0.9625470783530855
+     },
+     {
+      "text": "Shelf A | print | erroneous",
+      "split": "test",
+      "label": 1,
+      "score": 0.9764991784239923
+     },
+     {
+      "text": "Shelf C | print | gratuito",
+      "split": "test",
+      "label": 1,
+      "score": 0.9660306654948004
+     },
+     {
+      "text": "Shelf B | print | endeavor",
+      "split": "test",
+      "label": 0,
+      "score": 0.08176508468361346
+     },
+     {
+      "text": "Shelf A | print | guru",
+      "split": "test",
+      "label": 0,
+      "score": 0.19499573046420263
+     },
+     {
+      "text": "Shelf A | print | relax",
+      "split": "test",
+      "label": 1,
+      "score": 0.9740066837862312
+     },
+     {
+      "text": "Shelf A | print | legendary",
+      "split": "test",
+      "label": 1,
+      "score": 0.9426427129202072
+     },
+     {
+      "text": "Shelf B | print | reverse",
+      "split": "test",
+      "label": 1,
+      "score": 0.7092737349924572
+     },
+     {
+      "text": "Shelf A | print | kidn",
+      "split": "test",
+      "label": 1,
+      "score": 0.9616291879810882
+     },
+     {
+      "text": "Shelf D | print | asleep",
+      "split": "test",
+      "label": 0,
+      "score": 0.006538949727909042
+     },
+     {
+      "text": "Shelf D | print | enlarge",
+      "split": "test",
+      "label": 1,
+      "score": 0.8200153691476159
+     },
+     {
+      "text": "Shelf C | print | sailors",
+      "split": "test",
+      "label": 0,
+      "score": 0.08525979819387168
+     },
+     {
+      "text": "Shelf B | print | clave",
+      "split": "test",
+      "label": 1,
+      "score": 0.9342610632840491
+     },
+     {
+      "text": "Shelf C | print | ache",
+      "split": "test",
+      "label": 1,
+      "score": 0.9349743554288397
+     },
+     {
+      "text": "Shelf C | print | penal",
+      "split": "test",
+      "label": 1,
+      "score": 0.9949458784185523
+     },
+     {
+      "text": "Shelf B | print | drawings",
+      "split": "test",
+      "label": 1,
+      "score": 0.9356200856928417
+     },
+     {
+      "text": "Shelf B | print | strongly",
+      "split": "test",
+      "label": 0,
+      "score": 0.25390798592218794
+     },
+     {
+      "text": "Shelf D | print | aston",
+      "split": "test",
+      "label": 0,
+      "score": 0.04927793364668457
+     },
+     {
+      "text": "Shelf A | print | induction",
+      "split": "test",
+      "label": 0,
+      "score": 0.43258675783178874
+     },
+     {
+      "text": "Shelf D | print | creditors",
+      "split": "test",
+      "label": 0,
+      "score": 0.09998161353110016
+     },
+     {
+      "text": "Shelf B | print | buses",
+      "split": "test",
+      "label": 0,
+      "score": 0.024931707559370044
+     },
+     {
+      "text": "Shelf A | print | strat",
+      "split": "test",
+      "label": 0,
+      "score": 0.03761261756596451
+     },
+     {
+      "text": "Shelf C | print | captions",
+      "split": "test",
+      "label": 1,
+      "score": 0.9025733158063185
+     },
+     {
+      "text": "Shelf A | print | neuron",
+      "split": "test",
+      "label": 1,
+      "score": 0.958179822887722
+     },
+     {
+      "text": "Shelf A | print | craving",
+      "split": "test",
+      "label": 0,
+      "score": 0.23389817158492635
+     },
+     {
+      "text": "Shelf B | print | binary",
+      "split": "test",
+      "label": 0,
+      "score": 0.1287285122136961
+     },
+     {
+      "text": "Shelf B | print | keys",
+      "split": "test",
+      "label": 0,
+      "score": 0.05799311677767152
+     },
+     {
+      "text": "Shelf B | print | clic",
+      "split": "test",
+      "label": 1,
+      "score": 0.9011428913683426
+     },
+     {
+      "text": "Shelf D | print | harmed",
+      "split": "test",
+      "label": 0,
+      "score": 0.039343788042851095
+     },
+     {
+      "text": "Shelf C | print | camp",
+      "split": "test",
+      "label": 0,
+      "score": 0.048423566947873156
+     },
+     {
+      "text": "Shelf D | print | herald",
+      "split": "test",
+      "label": 1,
+      "score": 0.9718713106036538
+     },
+     {
+      "text": "Shelf C | print | armored",
+      "split": "test",
+      "label": 1,
+      "score": 0.9477329418390109
+     },
+     {
+      "text": "Shelf D | print | pages",
+      "split": "test",
+      "label": 1,
+      "score": 0.5236417808483042
+     },
+     {
+      "text": "Shelf B | print | molec",
+      "split": "test",
+      "label": 1,
+      "score": 0.8829044595423781
+     },
+     {
+      "text": "Shelf B | print | innoc",
+      "split": "test",
+      "label": 0,
+      "score": 0.031829051742035014
+     },
+     {
+      "text": "Shelf D | print | replies",
+      "split": "test",
+      "label": 1,
+      "score": 0.9142988468048463
+     },
+     {
+      "text": "Shelf A | print | treasures",
+      "split": "test",
+      "label": 1,
+      "score": 0.9910694253244146
+     },
+     {
+      "text": "Shelf C | print | utiliser",
+      "split": "test",
+      "label": 0,
+      "score": 0.06385861594255682
+     },
+     {
+      "text": "Shelf D | print | banner",
+      "split": "test",
+      "label": 1,
+      "score": 0.8109860498102918
+     },
+     {
+      "text": "Shelf B | print | amazingly",
+      "split": "test",
+      "label": 1,
+      "score": 0.9867241161260405
+     },
+     {
+      "text": "Shelf B | print | misery",
+      "split": "test",
+      "label": 1,
+      "score": 0.9662223785888211
+     },
+     {
+      "text": "Shelf D | print | searches",
+      "split": "test",
+      "label": 1,
+      "score": 0.9931743366560671
+     },
+     {
+      "text": "Shelf C | print | heroes",
+      "split": "test",
+      "label": 0,
+      "score": 0.05912350470712666
+     },
+     {
+      "text": "Shelf D | print | stre",
+      "split": "test",
+      "label": 0,
+      "score": 0.015526343901521817
+     },
+     {
+      "text": "Shelf D | print | erosion",
+      "split": "test",
+      "label": 0,
+      "score": 0.02289581694891262
+     },
+     {
+      "text": "Shelf B | print | brut",
+      "split": "test",
+      "label": 0,
+      "score": 0.3191988343360456
+     },
+     {
+      "text": "Shelf A | print | pockets",
+      "split": "test",
+      "label": 0,
+      "score": 0.18497490259921928
+     }
+    ]
+   }
+  ],
+  "pooling": "last input token",
+  "note": "Logistic probe; held-out labels never used for fitting. A score is not evidence of causal use.",
+  "provenance": {
+   "model": "~/.cache/dyno-shelf-dec12/export-25je8g07/Qwen3-0.6B-Shelf-127-A",
+   "model_type": "qwen3",
+   "layers": [
+    21
+   ],
+   "hook": "block output",
+   "hook_details": {
+    "hook": "block_output",
+    "adapter": "qwen3",
+    "activation": null,
+    "module_path": "layers[i]",
+    "reconstruction_error": null
+   },
+   "seed": 0,
+   "input_mode": "raw text (no implicit chat template)",
+   "requested_revision": null,
+   "resolved_model_path": "~/.cache/dyno-shelf-dec12/export-25je8g07/Qwen3-0.6B-Shelf-127-A",
+   "model_config": {
+    "architectures": [
+     "Qwen3ForCausalLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+     151645,
+     151643
+    ],
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 1024,
+    "initializer_range": 0.02,
+    "intermediate_size": 3072,
+    "max_position_embeddings": 40960,
+    "max_window_layers": 28,
+    "model_type": "qwen3",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 28,
+    "num_key_value_heads": 8,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": null,
+    "rope_theta": 1000000,
+    "sliding_window": null,
+    "tie_word_embeddings": true,
+    "torch_dtype": "bfloat16",
+    "transformers_version": "4.51.0",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "vocab_size": 151936
+   },
+   "weight_file_manifest": [
+    {
+     "name": "model.safetensors",
+     "bytes": 1192134935,
+     "modified_ns": 1797122072410150054
+    }
+   ],
+   "mlx_version": "0.32.5",
+   "mlx_lm_version": "0.31.3",
+   "config_sha256": "c1a9a6ffde8c054938213b14c3d9b3da114196930dc8cb1645b74fd822c5d047",
+   "seconds": 1.532339096069336
+  },
+  "artifacts": [
+   "probe-layer-21.npz"
+  ]
+ }
+}

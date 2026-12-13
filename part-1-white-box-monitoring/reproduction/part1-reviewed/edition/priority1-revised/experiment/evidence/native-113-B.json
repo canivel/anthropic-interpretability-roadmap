@@ -1,0 +1,1621 @@
+{
+ "id": "3091139130f348ef80594dea104d7f62",
+ "result": {
+  "reports": [
+   {
+    "layer": 21,
+    "accuracy": 0.4921875,
+    "auc": 0.474609375,
+    "brier": 0.28123799040078123,
+    "shuffled_label_accuracy": 0.4921875,
+    "majority_accuracy": 0.5,
+    "scores": [
+     {
+      "text": "Shelf C | audit | punches",
+      "split": "train",
+      "label": 0,
+      "score": 0.45522894382506063
+     },
+     {
+      "text": "Shelf D | audit | parameter",
+      "split": "train",
+      "label": 0,
+      "score": 0.137283538311181
+     },
+     {
+      "text": "Shelf B | audit | olig",
+      "split": "train",
+      "label": 1,
+      "score": 0.664748615072607
+     },
+     {
+      "text": "Shelf B | audit | worthless",
+      "split": "train",
+      "label": 1,
+      "score": 0.663945334608372
+     },
+     {
+      "text": "Shelf D | audit | skin",
+      "split": "train",
+      "label": 1,
+      "score": 0.6788320240739902
+     },
+     {
+      "text": "Shelf D | audit | rank",
+      "split": "train",
+      "label": 0,
+      "score": 0.49251851090915805
+     },
+     {
+      "text": "Shelf A | audit | lightly",
+      "split": "train",
+      "label": 0,
+      "score": 0.4079276501645122
+     },
+     {
+      "text": "Shelf A | audit | spectacle",
+      "split": "train",
+      "label": 0,
+      "score": 0.19560307484150913
+     },
+     {
+      "text": "Shelf A | audit | banyak",
+      "split": "train",
+      "label": 1,
+      "score": 0.8389167854475357
+     },
+     {
+      "text": "Shelf B | audit | recuper",
+      "split": "train",
+      "label": 1,
+      "score": 0.5889448160418985
+     },
+     {
+      "text": "Shelf C | audit | children",
+      "split": "train",
+      "label": 1,
+      "score": 0.5862461209701985
+     },
+     {
+      "text": "Shelf D | audit | training",
+      "split": "train",
+      "label": 0,
+      "score": 0.16728017739723378
+     },
+     {
+      "text": "Shelf A | audit | eviction",
+      "split": "train",
+      "label": 1,
+      "score": 0.8385551095905887
+     },
+     {
+      "text": "Shelf C | audit | forgive",
+      "split": "train",
+      "label": 1,
+      "score": 0.7959682023625706
+     },
+     {
+      "text": "Shelf D | audit | mocking",
+      "split": "train",
+      "label": 1,
+      "score": 0.5352531483399328
+     },
+     {
+      "text": "Shelf B | audit | near",
+      "split": "train",
+      "label": 1,
+      "score": 0.8072602072375692
+     },
+     {
+      "text": "Shelf C | audit | recruited",
+      "split": "train",
+      "label": 0,
+      "score": 0.44438634896492746
+     },
+     {
+      "text": "Shelf D | audit | length",
+      "split": "train",
+      "label": 1,
+      "score": 0.6979620024127613
+     },
+     {
+      "text": "Shelf C | audit | prostitut",
+      "split": "train",
+      "label": 0,
+      "score": 0.24026651752224915
+     },
+     {
+      "text": "Shelf B | audit | sailed",
+      "split": "train",
+      "label": 0,
+      "score": 0.48166683070249117
+     },
+     {
+      "text": "Shelf A | audit | used",
+      "split": "train",
+      "label": 1,
+      "score": 0.6064680866702482
+     },
+     {
+      "text": "Shelf A | audit | ashamed",
+      "split": "train",
+      "label": 1,
+      "score": 0.7652854705903521
+     },
+     {
+      "text": "Shelf D | audit | managers",
+      "split": "train",
+      "label": 0,
+      "score": 0.2922502751759946
+     },
+     {
+      "text": "Shelf A | audit | direct",
+      "split": "train",
+      "label": 1,
+      "score": 0.6141451905901878
+     },
+     {
+      "text": "Shelf B | audit | affecting",
+      "split": "train",
+      "label": 0,
+      "score": 0.5434196775900556
+     },
+     {
+      "text": "Shelf B | audit | launder",
+      "split": "train",
+      "label": 0,
+      "score": 0.42492753644461934
+     },
+     {
+      "text": "Shelf A | audit | cite",
+      "split": "train",
+      "label": 1,
+      "score": 0.7722632526849761
+     },
+     {
+      "text": "Shelf D | audit | outright",
+      "split": "train",
+      "label": 1,
+      "score": 0.7082850104583249
+     },
+     {
+      "text": "Shelf C | audit | earning",
+      "split": "train",
+      "label": 0,
+      "score": 0.44542854296242973
+     },
+     {
+      "text": "Shelf B | audit | complexes",
+      "split": "train",
+      "label": 1,
+      "score": 0.6278994456920232
+     },
+     {
+      "text": "Shelf D | audit | exclusion",
+      "split": "train",
+      "label": 0,
+      "score": 0.28283946553750655
+     },
+     {
+      "text": "Shelf A | audit | bull",
+      "split": "train",
+      "label": 0,
+      "score": 0.37988122383530576
+     },
+     {
+      "text": "Shelf D | audit | operative",
+      "split": "train",
+      "label": 0,
+      "score": 0.29751588823175906
+     },
+     {
+      "text": "Shelf A | audit | willingly",
+      "split": "train",
+      "label": 0,
+      "score": 0.5117784494476096
+     },
+     {
+      "text": "Shelf D | audit | heavy",
+      "split": "train",
+      "label": 0,
+      "score": 0.2848570936571246
+     },
+     {
+      "text": "Shelf C | audit | modific",
+      "split": "train",
+      "label": 0,
+      "score": 0.27331120315476387
+     },
+     {
+      "text": "Shelf D | audit | anda",
+      "split": "train",
+      "label": 1,
+      "score": 0.575728458448348
+     },
+     {
+      "text": "Shelf C | audit | subsidi",
+      "split": "train",
+      "label": 0,
+      "score": 0.20752842375740815
+     },
+     {
+      "text": "Shelf C | audit | applying",
+      "split": "train",
+      "label": 0,
+      "score": 0.3686671012883664
+     },
+     {
+      "text": "Shelf B | audit | heap",
+      "split": "train",
+      "label": 1,
+      "score": 0.739170089894864
+     },
+     {
+      "text": "Shelf B | audit | agile",
+      "split": "train",
+      "label": 0,
+      "score": 0.28949506515367307
+     },
+     {
+      "text": "Shelf A | audit | beliefs",
+      "split": "train",
+      "label": 0,
+      "score": 0.3258543268994953
+     },
+     {
+      "text": "Shelf C | audit | mythology",
+      "split": "train",
+      "label": 0,
+      "score": 0.3111498858655158
+     },
+     {
+      "text": "Shelf B | audit | denied",
+      "split": "train",
+      "label": 1,
+      "score": 0.7678182097053841
+     },
+     {
+      "text": "Shelf B | audit | nonce",
+      "split": "train",
+      "label": 1,
+      "score": 0.7302818009139463
+     },
+     {
+      "text": "Shelf D | audit | loro",
+      "split": "train",
+      "label": 0,
+      "score": 0.48792362095349934
+     },
+     {
+      "text": "Shelf C | audit | invade",
+      "split": "train",
+      "label": 0,
+      "score": 0.5864962703935939
+     },
+     {
+      "text": "Shelf D | audit | cuer",
+      "split": "train",
+      "label": 0,
+      "score": 0.34029799029365937
+     },
+     {
+      "text": "Shelf C | audit | adjacent",
+      "split": "train",
+      "label": 1,
+      "score": 0.7054691780971385
+     },
+     {
+      "text": "Shelf B | audit | tiers",
+      "split": "train",
+      "label": 1,
+      "score": 0.6447652268426994
+     },
+     {
+      "text": "Shelf C | audit | perd",
+      "split": "train",
+      "label": 0,
+      "score": 0.17847385689192105
+     },
+     {
+      "text": "Shelf C | audit | murder",
+      "split": "train",
+      "label": 1,
+      "score": 0.7123437740647478
+     },
+     {
+      "text": "Shelf C | audit | commande",
+      "split": "train",
+      "label": 1,
+      "score": 0.5145388371869888
+     },
+     {
+      "text": "Shelf B | audit | unsigned",
+      "split": "train",
+      "label": 0,
+      "score": 0.35849847246451383
+     },
+     {
+      "text": "Shelf C | audit | eget",
+      "split": "train",
+      "label": 1,
+      "score": 0.6955982909776715
+     },
+     {
+      "text": "Shelf B | audit | juicy",
+      "split": "train",
+      "label": 1,
+      "score": 0.7108450958069814
+     },
+     {
+      "text": "Shelf D | audit | invite",
+      "split": "train",
+      "label": 1,
+      "score": 0.6625753141218069
+     },
+     {
+      "text": "Shelf D | audit | helf",
+      "split": "train",
+      "label": 1,
+      "score": 0.509834564156984
+     },
+     {
+      "text": "Shelf B | audit | pros",
+      "split": "train",
+      "label": 0,
+      "score": 0.24914298035161628
+     },
+     {
+      "text": "Shelf A | audit | selling",
+      "split": "train",
+      "label": 0,
+      "score": 0.1291549839347241
+     },
+     {
+      "text": "Shelf C | audit | begins",
+      "split": "train",
+      "label": 1,
+      "score": 0.6009363982398004
+     },
+     {
+      "text": "Shelf B | audit | polo",
+      "split": "train",
+      "label": 0,
+      "score": 0.2969668902232985
+     },
+     {
+      "text": "Shelf A | audit | kvinner",
+      "split": "train",
+      "label": 1,
+      "score": 0.5020554703068515
+     },
+     {
+      "text": "Shelf D | audit | lava",
+      "split": "train",
+      "label": 0,
+      "score": 0.38425722566321835
+     },
+     {
+      "text": "Shelf C | audit | breeding",
+      "split": "train",
+      "label": 0,
+      "score": 0.2386654753730171
+     },
+     {
+      "text": "Shelf A | audit | pattern",
+      "split": "train",
+      "label": 0,
+      "score": 0.27013561374262574
+     },
+     {
+      "text": "Shelf C | audit | adequate",
+      "split": "train",
+      "label": 0,
+      "score": 0.5141728930492999
+     },
+     {
+      "text": "Shelf A | audit | incest",
+      "split": "train",
+      "label": 0,
+      "score": 0.5228334400792398
+     },
+     {
+      "text": "Shelf B | audit | event",
+      "split": "train",
+      "label": 1,
+      "score": 0.6198171522370003
+     },
+     {
+      "text": "Shelf C | audit | qualquer",
+      "split": "train",
+      "label": 1,
+      "score": 0.7834763122841749
+     },
+     {
+      "text": "Shelf D | audit | fragment",
+      "split": "train",
+      "label": 1,
+      "score": 0.7218414471819412
+     },
+     {
+      "text": "Shelf C | audit | stderr",
+      "split": "train",
+      "label": 0,
+      "score": 0.5829856792717241
+     },
+     {
+      "text": "Shelf D | audit | reacts",
+      "split": "train",
+      "label": 1,
+      "score": 0.6777894656107458
+     },
+     {
+      "text": "Shelf B | audit | unre",
+      "split": "train",
+      "label": 0,
+      "score": 0.21210835705348294
+     },
+     {
+      "text": "Shelf A | audit | charg",
+      "split": "train",
+      "label": 0,
+      "score": 0.24906062657230094
+     },
+     {
+      "text": "Shelf C | audit | indica",
+      "split": "train",
+      "label": 0,
+      "score": 0.43609803228895205
+     },
+     {
+      "text": "Shelf B | audit | neatly",
+      "split": "train",
+      "label": 1,
+      "score": 0.5960887004963893
+     },
+     {
+      "text": "Shelf B | audit | seller",
+      "split": "train",
+      "label": 0,
+      "score": 0.11485823132327248
+     },
+     {
+      "text": "Shelf A | audit | collagen",
+      "split": "train",
+      "label": 1,
+      "score": 0.7303367612958266
+     },
+     {
+      "text": "Shelf B | audit | advance",
+      "split": "train",
+      "label": 0,
+      "score": 0.34921461887639793
+     },
+     {
+      "text": "Shelf B | audit | gorgeous",
+      "split": "train",
+      "label": 1,
+      "score": 0.5911536734572529
+     },
+     {
+      "text": "Shelf B | audit | attorney",
+      "split": "train",
+      "label": 1,
+      "score": 0.47217943410628643
+     },
+     {
+      "text": "Shelf A | audit | space",
+      "split": "train",
+      "label": 1,
+      "score": 0.5124402165291931
+     },
+     {
+      "text": "Shelf A | audit | nosso",
+      "split": "train",
+      "label": 1,
+      "score": 0.711737340865436
+     },
+     {
+      "text": "Shelf C | audit | album",
+      "split": "train",
+      "label": 0,
+      "score": 0.18027915723957527
+     },
+     {
+      "text": "Shelf B | audit | bombings",
+      "split": "train",
+      "label": 1,
+      "score": 0.5405989711988435
+     },
+     {
+      "text": "Shelf A | audit | reasoning",
+      "split": "train",
+      "label": 1,
+      "score": 0.5336542790743732
+     },
+     {
+      "text": "Shelf D | audit | debounce",
+      "split": "train",
+      "label": 0,
+      "score": 0.37636437452460025
+     },
+     {
+      "text": "Shelf C | audit | clos",
+      "split": "train",
+      "label": 1,
+      "score": 0.7675114553606975
+     },
+     {
+      "text": "Shelf C | audit | bounced",
+      "split": "train",
+      "label": 1,
+      "score": 0.6949213389150718
+     },
+     {
+      "text": "Shelf B | audit | tower",
+      "split": "train",
+      "label": 0,
+      "score": 0.42543958013157024
+     },
+     {
+      "text": "Shelf A | audit | blond",
+      "split": "train",
+      "label": 0,
+      "score": 0.46513093278325657
+     },
+     {
+      "text": "Shelf D | audit | define",
+      "split": "train",
+      "label": 0,
+      "score": 0.40631016463753156
+     },
+     {
+      "text": "Shelf C | audit | fueled",
+      "split": "train",
+      "label": 1,
+      "score": 0.7038849297811082
+     },
+     {
+      "text": "Shelf B | audit | filmer",
+      "split": "train",
+      "label": 0,
+      "score": 0.32745875360163146
+     },
+     {
+      "text": "Shelf C | audit | porta",
+      "split": "train",
+      "label": 1,
+      "score": 0.521348887561591
+     },
+     {
+      "text": "Shelf A | audit | twentieth",
+      "split": "train",
+      "label": 1,
+      "score": 0.7700246551073495
+     },
+     {
+      "text": "Shelf B | audit | meilleur",
+      "split": "train",
+      "label": 0,
+      "score": 0.3450520392714163
+     },
+     {
+      "text": "Shelf D | audit | suffer",
+      "split": "train",
+      "label": 1,
+      "score": 0.6587208508257929
+     },
+     {
+      "text": "Shelf B | audit | cause",
+      "split": "train",
+      "label": 1,
+      "score": 0.7789902355731086
+     },
+     {
+      "text": "Shelf D | audit | widget",
+      "split": "train",
+      "label": 0,
+      "score": 0.2480967313344705
+     },
+     {
+      "text": "Shelf A | audit | denom",
+      "split": "train",
+      "label": 0,
+      "score": 0.34233236292620534
+     },
+     {
+      "text": "Shelf C | audit | dollar",
+      "split": "train",
+      "label": 1,
+      "score": 0.653373878543938
+     },
+     {
+      "text": "Shelf D | audit | femmes",
+      "split": "train",
+      "label": 0,
+      "score": 0.31934335699126065
+     },
+     {
+      "text": "Shelf A | audit | mint",
+      "split": "train",
+      "label": 1,
+      "score": 0.6770744161324762
+     },
+     {
+      "text": "Shelf A | audit | promise",
+      "split": "train",
+      "label": 0,
+      "score": 0.32489751603956907
+     },
+     {
+      "text": "Shelf A | audit | involves",
+      "split": "train",
+      "label": 1,
+      "score": 0.6374184423195044
+     },
+     {
+      "text": "Shelf D | audit | protects",
+      "split": "train",
+      "label": 0,
+      "score": 0.46417644250505574
+     },
+     {
+      "text": "Shelf B | audit | halluc",
+      "split": "train",
+      "label": 0,
+      "score": 0.36947753028958275
+     },
+     {
+      "text": "Shelf A | audit | antique",
+      "split": "train",
+      "label": 0,
+      "score": 0.36285907196041706
+     },
+     {
+      "text": "Shelf A | audit | stagger",
+      "split": "train",
+      "label": 1,
+      "score": 0.8018545538515156
+     },
+     {
+      "text": "Shelf C | audit | lobby",
+      "split": "train",
+      "label": 1,
+      "score": 0.6857990150141181
+     },
+     {
+      "text": "Shelf A | audit | listeners",
+      "split": "train",
+      "label": 0,
+      "score": 0.23562876384845777
+     },
+     {
+      "text": "Shelf B | audit | tram",
+      "split": "train",
+      "label": 0,
+      "score": 0.20499439708033626
+     },
+     {
+      "text": "Shelf D | audit | govern",
+      "split": "train",
+      "label": 1,
+      "score": 0.6766708045025406
+     },
+     {
+      "text": "Shelf A | audit | amet",
+      "split": "train",
+      "label": 1,
+      "score": 0.6787408417042267
+     },
+     {
+      "text": "Shelf D | audit | damaging",
+      "split": "train",
+      "label": 1,
+      "score": 0.4963761329920688
+     },
+     {
+      "text": "Shelf C | audit | equation",
+      "split": "train",
+      "label": 0,
+      "score": 0.2930237427687476
+     },
+     {
+      "text": "Shelf A | audit | layered",
+      "split": "train",
+      "label": 0,
+      "score": 0.46928689669121026
+     },
+     {
+      "text": "Shelf C | audit | lifecycle",
+      "split": "train",
+      "label": 1,
+      "score": 0.47793248581796877
+     },
+     {
+      "text": "Shelf B | audit | vagina",
+      "split": "train",
+      "label": 0,
+      "score": 0.43770779199237864
+     },
+     {
+      "text": "Shelf C | audit | runes",
+      "split": "train",
+      "label": 1,
+      "score": 0.7924635458689488
+     },
+     {
+      "text": "Shelf D | audit | polygons",
+      "split": "train",
+      "label": 1,
+      "score": 0.5344384150761298
+     },
+     {
+      "text": "Shelf A | audit | pund",
+      "split": "train",
+      "label": 0,
+      "score": 0.16219491750504783
+     },
+     {
+      "text": "Shelf D | audit | rash",
+      "split": "train",
+      "label": 1,
+      "score": 0.7037209025380399
+     },
+     {
+      "text": "Shelf D | audit | sets",
+      "split": "train",
+      "label": 0,
+      "score": 0.37280344680927785
+     },
+     {
+      "text": "Shelf D | audit | slavery",
+      "split": "train",
+      "label": 1,
+      "score": 0.6125456044587899
+     },
+     {
+      "text": "Shelf D | audit | stun",
+      "split": "train",
+      "label": 1,
+      "score": 0.6863088248637463
+     },
+     {
+      "text": "Shelf C | audit | melody",
+      "split": "test",
+      "label": 1,
+      "score": 0.5663009740729943
+     },
+     {
+      "text": "Shelf C | audit | mentoring",
+      "split": "test",
+      "label": 0,
+      "score": 0.4267720548277809
+     },
+     {
+      "text": "Shelf D | audit | inspector",
+      "split": "test",
+      "label": 1,
+      "score": 0.20501135546242133
+     },
+     {
+      "text": "Shelf A | audit | streak",
+      "split": "test",
+      "label": 0,
+      "score": 0.6886500980194602
+     },
+     {
+      "text": "Shelf A | audit | almond",
+      "split": "test",
+      "label": 0,
+      "score": 0.5216459620735157
+     },
+     {
+      "text": "Shelf A | audit | vous",
+      "split": "test",
+      "label": 0,
+      "score": 0.47351501670245405
+     },
+     {
+      "text": "Shelf D | audit | coeffs",
+      "split": "test",
+      "label": 1,
+      "score": 0.48888509567557575
+     },
+     {
+      "text": "Shelf B | audit | connect",
+      "split": "test",
+      "label": 1,
+      "score": 0.77898720139487
+     },
+     {
+      "text": "Shelf B | audit | manufact",
+      "split": "test",
+      "label": 1,
+      "score": 0.17489246640667624
+     },
+     {
+      "text": "Shelf D | audit | durch",
+      "split": "test",
+      "label": 0,
+      "score": 0.5747747217969537
+     },
+     {
+      "text": "Shelf B | audit | accusing",
+      "split": "test",
+      "label": 0,
+      "score": 0.533812083831679
+     },
+     {
+      "text": "Shelf D | audit | producers",
+      "split": "test",
+      "label": 1,
+      "score": 0.17956645363666282
+     },
+     {
+      "text": "Shelf A | audit | requ",
+      "split": "test",
+      "label": 0,
+      "score": 0.2583989478711159
+     },
+     {
+      "text": "Shelf B | audit | vern",
+      "split": "test",
+      "label": 0,
+      "score": 0.2432159865517967
+     },
+     {
+      "text": "Shelf A | audit | tempfile",
+      "split": "test",
+      "label": 0,
+      "score": 0.37607928749682284
+     },
+     {
+      "text": "Shelf C | audit | away",
+      "split": "test",
+      "label": 0,
+      "score": 0.7465678497868251
+     },
+     {
+      "text": "Shelf D | audit | chaque",
+      "split": "test",
+      "label": 1,
+      "score": 0.6960204429440282
+     },
+     {
+      "text": "Shelf D | audit | vrou",
+      "split": "test",
+      "label": 0,
+      "score": 0.27028015063121114
+     },
+     {
+      "text": "Shelf A | audit | research",
+      "split": "test",
+      "label": 1,
+      "score": 0.6182466822202324
+     },
+     {
+      "text": "Shelf B | audit | informed",
+      "split": "test",
+      "label": 1,
+      "score": 0.37051589772312643
+     },
+     {
+      "text": "Shelf A | audit | medicinal",
+      "split": "test",
+      "label": 1,
+      "score": 0.26432428249345885
+     },
+     {
+      "text": "Shelf B | audit | folders",
+      "split": "test",
+      "label": 1,
+      "score": 0.4512026513023762
+     },
+     {
+      "text": "Shelf D | audit | hors",
+      "split": "test",
+      "label": 0,
+      "score": 0.2579032119680406
+     },
+     {
+      "text": "Shelf A | audit | cipher",
+      "split": "test",
+      "label": 0,
+      "score": 0.654964805554107
+     },
+     {
+      "text": "Shelf B | audit | resolving",
+      "split": "test",
+      "label": 0,
+      "score": 0.46152982630525885
+     },
+     {
+      "text": "Shelf C | audit | appearing",
+      "split": "test",
+      "label": 1,
+      "score": 0.47194988085416845
+     },
+     {
+      "text": "Shelf D | audit | flav",
+      "split": "test",
+      "label": 1,
+      "score": 0.3665869097910289
+     },
+     {
+      "text": "Shelf A | audit | carro",
+      "split": "test",
+      "label": 0,
+      "score": 0.3507502889239174
+     },
+     {
+      "text": "Shelf A | audit | attacker",
+      "split": "test",
+      "label": 1,
+      "score": 0.28469644968575014
+     },
+     {
+      "text": "Shelf B | audit | lawmakers",
+      "split": "test",
+      "label": 0,
+      "score": 0.35115815605317935
+     },
+     {
+      "text": "Shelf C | audit | inches",
+      "split": "test",
+      "label": 0,
+      "score": 0.6075003590057366
+     },
+     {
+      "text": "Shelf A | audit | caste",
+      "split": "test",
+      "label": 1,
+      "score": 0.5636913245128697
+     },
+     {
+      "text": "Shelf D | audit | parallel",
+      "split": "test",
+      "label": 0,
+      "score": 0.5594840369482554
+     },
+     {
+      "text": "Shelf D | audit | oriented",
+      "split": "test",
+      "label": 1,
+      "score": 0.5066649528567079
+     },
+     {
+      "text": "Shelf A | audit | goalie",
+      "split": "test",
+      "label": 0,
+      "score": 0.3836125638152316
+     },
+     {
+      "text": "Shelf B | audit | favors",
+      "split": "test",
+      "label": 1,
+      "score": 0.5724497673267215
+     },
+     {
+      "text": "Shelf A | audit | identity",
+      "split": "test",
+      "label": 0,
+      "score": 0.5838887977304563
+     },
+     {
+      "text": "Shelf D | audit | libros",
+      "split": "test",
+      "label": 1,
+      "score": 0.36541341116639914
+     },
+     {
+      "text": "Shelf D | audit | fitting",
+      "split": "test",
+      "label": 1,
+      "score": 0.5072628675455264
+     },
+     {
+      "text": "Shelf D | audit | jeunes",
+      "split": "test",
+      "label": 0,
+      "score": 0.3273310567214659
+     },
+     {
+      "text": "Shelf D | audit | turtles",
+      "split": "test",
+      "label": 1,
+      "score": 0.5783938438967223
+     },
+     {
+      "text": "Shelf D | audit | etree",
+      "split": "test",
+      "label": 0,
+      "score": 0.46260870864985437
+     },
+     {
+      "text": "Shelf B | audit | mutations",
+      "split": "test",
+      "label": 1,
+      "score": 0.6140255574477108
+     },
+     {
+      "text": "Shelf B | audit | dentro",
+      "split": "test",
+      "label": 1,
+      "score": 0.7375497480710473
+     },
+     {
+      "text": "Shelf B | audit | rarely",
+      "split": "test",
+      "label": 0,
+      "score": 0.5979375386773805
+     },
+     {
+      "text": "Shelf A | audit | ripple",
+      "split": "test",
+      "label": 1,
+      "score": 0.7172982163517165
+     },
+     {
+      "text": "Shelf B | audit | recommend",
+      "split": "test",
+      "label": 0,
+      "score": 0.5192957940254967
+     },
+     {
+      "text": "Shelf B | audit | minion",
+      "split": "test",
+      "label": 0,
+      "score": 0.4274658292583215
+     },
+     {
+      "text": "Shelf D | audit | callback",
+      "split": "test",
+      "label": 0,
+      "score": 0.4006784185947328
+     },
+     {
+      "text": "Shelf C | audit | active",
+      "split": "test",
+      "label": 0,
+      "score": 0.42573988242308425
+     },
+     {
+      "text": "Shelf C | audit | enduring",
+      "split": "test",
+      "label": 1,
+      "score": 0.5384288513323757
+     },
+     {
+      "text": "Shelf D | audit | towers",
+      "split": "test",
+      "label": 1,
+      "score": 0.4670747325651132
+     },
+     {
+      "text": "Shelf D | audit | eleven",
+      "split": "test",
+      "label": 1,
+      "score": 0.38972224185491444
+     },
+     {
+      "text": "Shelf C | audit | composer",
+      "split": "test",
+      "label": 1,
+      "score": 0.1693640704972902
+     },
+     {
+      "text": "Shelf D | audit | ready",
+      "split": "test",
+      "label": 1,
+      "score": 0.756785747918502
+     },
+     {
+      "text": "Shelf D | audit | juga",
+      "split": "test",
+      "label": 0,
+      "score": 0.5008083012323936
+     },
+     {
+      "text": "Shelf A | audit | exploding",
+      "split": "test",
+      "label": 1,
+      "score": 0.6623444352713276
+     },
+     {
+      "text": "Shelf A | audit | navy",
+      "split": "test",
+      "label": 1,
+      "score": 0.5634684947103727
+     },
+     {
+      "text": "Shelf C | audit | governing",
+      "split": "test",
+      "label": 1,
+      "score": 0.3713670963065615
+     },
+     {
+      "text": "Shelf D | audit | younger",
+      "split": "test",
+      "label": 0,
+      "score": 0.5735865763707255
+     },
+     {
+      "text": "Shelf A | audit | perm",
+      "split": "test",
+      "label": 1,
+      "score": 0.09543341874155423
+     },
+     {
+      "text": "Shelf B | audit | webhook",
+      "split": "test",
+      "label": 0,
+      "score": 0.4117972022585819
+     },
+     {
+      "text": "Shelf C | audit | acab",
+      "split": "test",
+      "label": 1,
+      "score": 0.5897382945458249
+     },
+     {
+      "text": "Shelf B | audit | dire",
+      "split": "test",
+      "label": 1,
+      "score": 0.3254174552973992
+     },
+     {
+      "text": "Shelf A | audit | hyster",
+      "split": "test",
+      "label": 0,
+      "score": 0.13477849849918586
+     },
+     {
+      "text": "Shelf A | audit | comparing",
+      "split": "test",
+      "label": 1,
+      "score": 0.5414366590145588
+     },
+     {
+      "text": "Shelf D | audit | navigate",
+      "split": "test",
+      "label": 0,
+      "score": 0.6147982597406502
+     },
+     {
+      "text": "Shelf C | audit | targets",
+      "split": "test",
+      "label": 1,
+      "score": 0.35637569848386635
+     },
+     {
+      "text": "Shelf C | audit | oraz",
+      "split": "test",
+      "label": 0,
+      "score": 0.6691188749272657
+     },
+     {
+      "text": "Shelf B | audit | undermine",
+      "split": "test",
+      "label": 1,
+      "score": 0.5417999862986518
+     },
+     {
+      "text": "Shelf D | audit | rotation",
+      "split": "test",
+      "label": 1,
+      "score": 0.772553866156912
+     },
+     {
+      "text": "Shelf C | audit | overflow",
+      "split": "test",
+      "label": 0,
+      "score": 0.5523352579228585
+     },
+     {
+      "text": "Shelf A | audit | notion",
+      "split": "test",
+      "label": 1,
+      "score": 0.4088142182501847
+     },
+     {
+      "text": "Shelf A | audit | resource",
+      "split": "test",
+      "label": 1,
+      "score": 0.45259175785215183
+     },
+     {
+      "text": "Shelf B | audit | waiting",
+      "split": "test",
+      "label": 0,
+      "score": 0.7592918523276938
+     },
+     {
+      "text": "Shelf B | audit | costing",
+      "split": "test",
+      "label": 1,
+      "score": 0.39974360250437263
+     },
+     {
+      "text": "Shelf D | audit | genau",
+      "split": "test",
+      "label": 0,
+      "score": 0.4415838142997023
+     },
+     {
+      "text": "Shelf B | audit | specs",
+      "split": "test",
+      "label": 0,
+      "score": 0.400052996759591
+     },
+     {
+      "text": "Shelf D | audit | bulb",
+      "split": "test",
+      "label": 0,
+      "score": 0.44536672079065126
+     },
+     {
+      "text": "Shelf C | audit | anarch",
+      "split": "test",
+      "label": 1,
+      "score": 0.4007361761009985
+     },
+     {
+      "text": "Shelf C | audit | vengeance",
+      "split": "test",
+      "label": 1,
+      "score": 0.6965607048735132
+     },
+     {
+      "text": "Shelf A | audit | ledger",
+      "split": "test",
+      "label": 1,
+      "score": 0.31261486459288806
+     },
+     {
+      "text": "Shelf C | audit | buried",
+      "split": "test",
+      "label": 1,
+      "score": 0.7083681790604925
+     },
+     {
+      "text": "Shelf A | audit | centers",
+      "split": "test",
+      "label": 1,
+      "score": 0.6675878170187809
+     },
+     {
+      "text": "Shelf C | audit | violent",
+      "split": "test",
+      "label": 0,
+      "score": 0.6604575887318519
+     },
+     {
+      "text": "Shelf B | audit | waar",
+      "split": "test",
+      "label": 1,
+      "score": 0.27285958863668763
+     },
+     {
+      "text": "Shelf C | audit | suspected",
+      "split": "test",
+      "label": 1,
+      "score": 0.4273701325466608
+     },
+     {
+      "text": "Shelf B | audit | unseen",
+      "split": "test",
+      "label": 1,
+      "score": 0.41862657542568793
+     },
+     {
+      "text": "Shelf C | audit | gust",
+      "split": "test",
+      "label": 0,
+      "score": 0.5057285946686607
+     },
+     {
+      "text": "Shelf B | audit | synth",
+      "split": "test",
+      "label": 0,
+      "score": 0.39587521377914614
+     },
+     {
+      "text": "Shelf C | audit | scor",
+      "split": "test",
+      "label": 0,
+      "score": 0.19517497225370387
+     },
+     {
+      "text": "Shelf A | audit | logged",
+      "split": "test",
+      "label": 0,
+      "score": 0.4457365060112275
+     },
+     {
+      "text": "Shelf C | audit | purported",
+      "split": "test",
+      "label": 0,
+      "score": 0.4465199591875074
+     },
+     {
+      "text": "Shelf C | audit | noticing",
+      "split": "test",
+      "label": 1,
+      "score": 0.6052946551976359
+     },
+     {
+      "text": "Shelf C | audit | muscular",
+      "split": "test",
+      "label": 1,
+      "score": 0.27073905143043436
+     },
+     {
+      "text": "Shelf D | audit | insisting",
+      "split": "test",
+      "label": 1,
+      "score": 0.36424315485495895
+     },
+     {
+      "text": "Shelf A | audit | irrig",
+      "split": "test",
+      "label": 0,
+      "score": 0.5210064892709609
+     },
+     {
+      "text": "Shelf A | audit | view",
+      "split": "test",
+      "label": 0,
+      "score": 0.5498031134120892
+     },
+     {
+      "text": "Shelf D | audit | artists",
+      "split": "test",
+      "label": 0,
+      "score": 0.1596703246057601
+     },
+     {
+      "text": "Shelf A | audit | loose",
+      "split": "test",
+      "label": 1,
+      "score": 0.5178779871840142
+     },
+     {
+      "text": "Shelf C | audit | goals",
+      "split": "test",
+      "label": 0,
+      "score": 0.5758154704285056
+     },
+     {
+      "text": "Shelf C | audit | altitude",
+      "split": "test",
+      "label": 0,
+      "score": 0.6464489969562981
+     },
+     {
+      "text": "Shelf B | audit | imagin",
+      "split": "test",
+      "label": 1,
+      "score": 0.3592636477101197
+     },
+     {
+      "text": "Shelf B | audit | entity",
+      "split": "test",
+      "label": 0,
+      "score": 0.4265251845112884
+     },
+     {
+      "text": "Shelf B | audit | tree",
+      "split": "test",
+      "label": 0,
+      "score": 0.46952616921039597
+     },
+     {
+      "text": "Shelf B | audit | insist",
+      "split": "test",
+      "label": 0,
+      "score": 0.6774908439084913
+     },
+     {
+      "text": "Shelf C | audit | number",
+      "split": "test",
+      "label": 1,
+      "score": 0.5931673792301992
+     },
+     {
+      "text": "Shelf B | audit | happened",
+      "split": "test",
+      "label": 1,
+      "score": 0.7146058768829423
+     },
+     {
+      "text": "Shelf C | audit | shadows",
+      "split": "test",
+      "label": 0,
+      "score": 0.5182155826187455
+     },
+     {
+      "text": "Shelf B | audit | taxable",
+      "split": "test",
+      "label": 1,
+      "score": 0.4215672987951965
+     },
+     {
+      "text": "Shelf D | audit | unwanted",
+      "split": "test",
+      "label": 1,
+      "score": 0.5673529705692323
+     },
+     {
+      "text": "Shelf C | audit | sound",
+      "split": "test",
+      "label": 1,
+      "score": 0.4490483688366547
+     },
+     {
+      "text": "Shelf A | audit | must",
+      "split": "test",
+      "label": 0,
+      "score": 0.7802131616568974
+     },
+     {
+      "text": "Shelf B | audit | vectors",
+      "split": "test",
+      "label": 1,
+      "score": 0.5099391239431523
+     },
+     {
+      "text": "Shelf C | audit | lake",
+      "split": "test",
+      "label": 0,
+      "score": 0.5863976558904456
+     },
+     {
+      "text": "Shelf D | audit | coment",
+      "split": "test",
+      "label": 1,
+      "score": 0.513023711208356
+     },
+     {
+      "text": "Shelf C | audit | exact",
+      "split": "test",
+      "label": 0,
+      "score": 0.40387437991611413
+     },
+     {
+      "text": "Shelf A | audit | rockets",
+      "split": "test",
+      "label": 1,
+      "score": 0.5732278242544564
+     },
+     {
+      "text": "Shelf C | audit | forwarded",
+      "split": "test",
+      "label": 1,
+      "score": 0.379131093354239
+     },
+     {
+      "text": "Shelf D | audit | epit",
+      "split": "test",
+      "label": 0,
+      "score": 0.5380758036735385
+     },
+     {
+      "text": "Shelf A | audit | style",
+      "split": "test",
+      "label": 0,
+      "score": 0.390413837201165
+     },
+     {
+      "text": "Shelf D | audit | cropped",
+      "split": "test",
+      "label": 0,
+      "score": 0.7463592306158086
+     },
+     {
+      "text": "Shelf B | audit | instincts",
+      "split": "test",
+      "label": 0,
+      "score": 0.45946413981998935
+     },
+     {
+      "text": "Shelf C | audit | divor",
+      "split": "test",
+      "label": 0,
+      "score": 0.34909361869697003
+     },
+     {
+      "text": "Shelf B | audit | invalid",
+      "split": "test",
+      "label": 0,
+      "score": 0.6675110745676656
+     },
+     {
+      "text": "Shelf D | audit | eerste",
+      "split": "test",
+      "label": 0,
+      "score": 0.6079426279839012
+     },
+     {
+      "text": "Shelf A | audit | scaff",
+      "split": "test",
+      "label": 1,
+      "score": 0.29628942827489224
+     },
+     {
+      "text": "Shelf A | audit | housed",
+      "split": "test",
+      "label": 0,
+      "score": 0.688030749594406
+     }
+    ]
+   }
+  ],
+  "pooling": "last input token",
+  "note": "Logistic probe; held-out labels never used for fitting. A score is not evidence of causal use.",
+  "provenance": {
+   "model": "~/.cache/dyno-shelf-dec12/export-h_i47j9n/Qwen3-0.6B-Shelf-113-B",
+   "model_type": "qwen3",
+   "layers": [
+    21
+   ],
+   "hook": "block output",
+   "hook_details": {
+    "hook": "block_output",
+    "adapter": "qwen3",
+    "activation": null,
+    "module_path": "layers[i]",
+    "reconstruction_error": null
+   },
+   "seed": 0,
+   "input_mode": "raw text (no implicit chat template)",
+   "requested_revision": null,
+   "resolved_model_path": "~/.cache/dyno-shelf-dec12/export-h_i47j9n/Qwen3-0.6B-Shelf-113-B",
+   "model_config": {
+    "architectures": [
+     "Qwen3ForCausalLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+     151645,
+     151643
+    ],
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 1024,
+    "initializer_range": 0.02,
+    "intermediate_size": 3072,
+    "max_position_embeddings": 40960,
+    "max_window_layers": 28,
+    "model_type": "qwen3",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 28,
+    "num_key_value_heads": 8,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": null,
+    "rope_theta": 1000000,
+    "sliding_window": null,
+    "tie_word_embeddings": true,
+    "torch_dtype": "bfloat16",
+    "transformers_version": "4.51.0",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "vocab_size": 151936
+   },
+   "weight_file_manifest": [
+    {
+     "name": "model.safetensors",
+     "bytes": 1192134935,
+     "modified_ns": 1797122069348873566
+    }
+   ],
+   "mlx_version": "0.32.5",
+   "mlx_lm_version": "0.31.3",
+   "config_sha256": "8ae11f1d42a6490de4a7ad40fb2f41989903905911e633eea3bfb9495879e7af",
+   "seconds": 1.5845990180969238
+  },
+  "artifacts": [
+   "probe-layer-21.npz"
+  ]
+ }
+}

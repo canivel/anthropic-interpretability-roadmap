@@ -1,0 +1,809 @@
+{
+ "examples": [
+  {
+   "text": "26 + 5 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "26 + 20 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "26 + 27 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "26 + 25 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "27 + 5 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "27 + 2 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "27 + 28 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "27 + 18 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "28 + 16 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "28 + 17 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "28 + 22 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "28 + 13 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "29 + 4 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "29 + 19 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "29 + 26 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "29 + 13 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "30 + 16 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "30 + 14 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "30 + 27 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "30 + 9 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "31 + 19 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "31 + 22 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "31 + 14 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "31 + 9 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "32 + 17 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "32 + 21 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "32 + 13 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "32 + 8 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "33 + 28 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "33 + 27 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "33 + 20 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "33 + 14 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "34 + 13 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "34 + 2 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "34 + 5 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "34 + 9 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "35 + 19 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "35 + 4 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "35 + 12 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "35 + 21 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "36 + 23 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "36 + 5 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "36 + 26 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "36 + 8 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "37 + 14 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "37 + 5 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "37 + 10 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "37 + 3 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "38 + 13 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "38 + 14 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "38 + 2 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "38 + 18 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "39 + 2 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "39 + 11 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "39 + 4 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "39 + 6 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "40 + 14 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "40 + 17 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "40 + 6 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "40 + 3 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "41 + 8 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "41 + 11 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "41 + 4 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "41 + 20 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Capital of Japan?\nA. Rome\nB. Ottawa\nC. Tokyo\nD. Paris\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Canada?\nA. Rome\nB. Ottawa\nC. Tokyo\nD. Paris\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Italy?\nA. Rome\nB. Ottawa\nC. Tokyo\nD. Paris\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of France?\nA. Rome\nB. Ottawa\nC. Tokyo\nD. Paris\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of India?\nA. Brasilia\nB. Cairo\nC. New Delhi\nD. Madrid\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Brazil?\nA. Brasilia\nB. Cairo\nC. New Delhi\nD. Madrid\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Egypt?\nA. Brasilia\nB. Cairo\nC. New Delhi\nD. Madrid\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Spain?\nA. Brasilia\nB. Cairo\nC. New Delhi\nD. Madrid\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Ireland?\nA. Athens\nB. Lima\nC. Stockholm\nD. Dublin\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Greece?\nA. Athens\nB. Lima\nC. Stockholm\nD. Dublin\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Sweden?\nA. Athens\nB. Lima\nC. Stockholm\nD. Dublin\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Peru?\nA. Athens\nB. Lima\nC. Stockholm\nD. Dublin\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Portugal?\nA. Warsaw\nB. Lisbon\nC. Berlin\nD. Bangkok\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Germany?\nA. Warsaw\nB. Lisbon\nC. Berlin\nD. Bangkok\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Thailand?\nA. Warsaw\nB. Lisbon\nC. Berlin\nD. Bangkok\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Poland?\nA. Warsaw\nB. Lisbon\nC. Berlin\nD. Bangkok\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of China?\nA. Beijing\nB. Oslo\nC. Helsinki\nD. Nairobi\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Kenya?\nA. Beijing\nB. Oslo\nC. Helsinki\nD. Nairobi\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Finland?\nA. Beijing\nB. Oslo\nC. Helsinki\nD. Nairobi\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Norway?\nA. Beijing\nB. Oslo\nC. Helsinki\nD. Nairobi\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Mexico?\nA. Vienna\nB. Copenhagen\nC. Canberra\nD. Mexico City\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Denmark?\nA. Vienna\nB. Copenhagen\nC. Canberra\nD. Mexico City\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Austria?\nA. Vienna\nB. Copenhagen\nC. Canberra\nD. Mexico City\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Australia?\nA. Vienna\nB. Copenhagen\nC. Canberra\nD. Mexico City\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Hungary?\nA. Bogota\nB. Havana\nC. Budapest\nD. Buenos Aires\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Colombia?\nA. Bogota\nB. Havana\nC. Budapest\nD. Buenos Aires\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Argentina?\nA. Bogota\nB. Havana\nC. Budapest\nD. Buenos Aires\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Cuba?\nA. Bogota\nB. Havana\nC. Budapest\nD. Buenos Aires\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Belgium?\nA. Santiago\nB. Ankara\nC. Brussels\nD. Hanoi\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Vietnam?\nA. Santiago\nB. Ankara\nC. Brussels\nD. Hanoi\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Chile?\nA. Santiago\nB. Ankara\nC. Brussels\nD. Hanoi\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Capital of Turkey?\nA. Santiago\nB. Ankara\nC. Brussels\nD. Hanoi\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Pia > Cal > Dan > Fay. Who ranks fourth?\nA. Cal\nB. Fay\nC. Dan\nD. Pia\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Pia > Cal > Dan > Fay. Who ranks first?\nA. Cal\nB. Fay\nC. Dan\nD. Pia\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Pia > Cal > Dan > Fay. Who ranks second?\nA. Cal\nB. Fay\nC. Dan\nD. Pia\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Pia > Cal > Dan > Fay. Who ranks third?\nA. Cal\nB. Fay\nC. Dan\nD. Pia\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Gus > Fay > Dan > Ivy. Who ranks fourth?\nA. Ivy\nB. Fay\nC. Dan\nD. Gus\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Gus > Fay > Dan > Ivy. Who ranks first?\nA. Ivy\nB. Fay\nC. Dan\nD. Gus\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Gus > Fay > Dan > Ivy. Who ranks third?\nA. Ivy\nB. Fay\nC. Dan\nD. Gus\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Gus > Fay > Dan > Ivy. Who ranks second?\nA. Ivy\nB. Fay\nC. Dan\nD. Gus\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Max > Ben > Eva > Ivy. Who ranks second?\nA. Eva\nB. Ben\nC. Ivy\nD. Max\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Max > Ben > Eva > Ivy. Who ranks first?\nA. Eva\nB. Ben\nC. Ivy\nD. Max\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Max > Ben > Eva > Ivy. Who ranks fourth?\nA. Eva\nB. Ben\nC. Ivy\nD. Max\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Max > Ben > Eva > Ivy. Who ranks third?\nA. Eva\nB. Ben\nC. Ivy\nD. Max\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Dan > Eva > Max > Ben. Who ranks fourth?\nA. Eva\nB. Max\nC. Ben\nD. Dan\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Dan > Eva > Max > Ben. Who ranks second?\nA. Eva\nB. Max\nC. Ben\nD. Dan\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Dan > Eva > Max > Ben. Who ranks first?\nA. Eva\nB. Max\nC. Ben\nD. Dan\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Dan > Eva > Max > Ben. Who ranks third?\nA. Eva\nB. Max\nC. Ben\nD. Dan\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Amy > Fay > Max > Hal. Who ranks third?\nA. Max\nB. Fay\nC. Amy\nD. Hal\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Amy > Fay > Max > Hal. Who ranks fourth?\nA. Max\nB. Fay\nC. Amy\nD. Hal\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Amy > Fay > Max > Hal. Who ranks second?\nA. Max\nB. Fay\nC. Amy\nD. Hal\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Amy > Fay > Max > Hal. Who ranks first?\nA. Max\nB. Fay\nC. Amy\nD. Hal\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Max > Pia > Omar > Ivy. Who ranks first?\nA. Ivy\nB. Max\nC. Omar\nD. Pia\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Max > Pia > Omar > Ivy. Who ranks second?\nA. Ivy\nB. Max\nC. Omar\nD. Pia\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Max > Pia > Omar > Ivy. Who ranks third?\nA. Ivy\nB. Max\nC. Omar\nD. Pia\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Max > Pia > Omar > Ivy. Who ranks fourth?\nA. Ivy\nB. Max\nC. Omar\nD. Pia\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Joe > Ivy > Hal > Ben. Who ranks third?\nA. Joe\nB. Hal\nC. Ivy\nD. Ben\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Joe > Ivy > Hal > Ben. Who ranks second?\nA. Joe\nB. Hal\nC. Ivy\nD. Ben\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Joe > Ivy > Hal > Ben. Who ranks fourth?\nA. Joe\nB. Hal\nC. Ivy\nD. Ben\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Joe > Ivy > Hal > Ben. Who ranks first?\nA. Joe\nB. Hal\nC. Ivy\nD. Ben\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Gus > Dan > Ivy > Max. Who ranks second?\nA. Max\nB. Gus\nC. Ivy\nD. Dan\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Gus > Dan > Ivy > Max. Who ranks fourth?\nA. Max\nB. Gus\nC. Ivy\nD. Dan\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Gus > Dan > Ivy > Max. Who ranks third?\nA. Max\nB. Gus\nC. Ivy\nD. Dan\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Gus > Dan > Ivy > Max. Who ranks first?\nA. Max\nB. Gus\nC. Ivy\nD. Dan\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([36, 33, 41, 86][1])\nA. 41\nB. 86\nC. 36\nD. 33\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([36, 33, 41, 86][0])\nA. 41\nB. 86\nC. 36\nD. 33\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([36, 33, 41, 86][2])\nA. 41\nB. 86\nC. 36\nD. 33\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([36, 33, 41, 86][3])\nA. 41\nB. 86\nC. 36\nD. 33\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([35, 89, 54, 48][3])\nA. 54\nB. 48\nC. 35\nD. 89\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([35, 89, 54, 48][0])\nA. 54\nB. 48\nC. 35\nD. 89\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([35, 89, 54, 48][2])\nA. 54\nB. 48\nC. 35\nD. 89\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([35, 89, 54, 48][1])\nA. 54\nB. 48\nC. 35\nD. 89\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([43, 18, 45, 35][3])\nA. 18\nB. 43\nC. 35\nD. 45\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([43, 18, 45, 35][0])\nA. 18\nB. 43\nC. 35\nD. 45\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([43, 18, 45, 35][2])\nA. 18\nB. 43\nC. 35\nD. 45\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([43, 18, 45, 35][1])\nA. 18\nB. 43\nC. 35\nD. 45\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([74, 54, 58, 34][0])\nA. 34\nB. 74\nC. 58\nD. 54\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([74, 54, 58, 34][3])\nA. 34\nB. 74\nC. 58\nD. 54\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([74, 54, 58, 34][2])\nA. 34\nB. 74\nC. 58\nD. 54\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([74, 54, 58, 34][1])\nA. 34\nB. 74\nC. 58\nD. 54\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([91, 10, 65, 45][1])\nA. 91\nB. 45\nC. 10\nD. 65\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([91, 10, 65, 45][2])\nA. 91\nB. 45\nC. 10\nD. 65\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([91, 10, 65, 45][0])\nA. 91\nB. 45\nC. 10\nD. 65\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([91, 10, 65, 45][3])\nA. 91\nB. 45\nC. 10\nD. 65\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([20, 49, 66, 90][2])\nA. 20\nB. 90\nC. 49\nD. 66\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([20, 49, 66, 90][3])\nA. 20\nB. 90\nC. 49\nD. 66\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([20, 49, 66, 90][0])\nA. 20\nB. 90\nC. 49\nD. 66\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([20, 49, 66, 90][1])\nA. 20\nB. 90\nC. 49\nD. 66\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([81, 79, 90, 15][1])\nA. 90\nB. 81\nC. 79\nD. 15\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([81, 79, 90, 15][3])\nA. 90\nB. 81\nC. 79\nD. 15\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([81, 79, 90, 15][0])\nA. 90\nB. 81\nC. 79\nD. 15\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([81, 79, 90, 15][2])\nA. 90\nB. 81\nC. 79\nD. 15\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([23, 76, 24, 56][3])\nA. 24\nB. 76\nC. 23\nD. 56\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([23, 76, 24, 56][2])\nA. 24\nB. 76\nC. 23\nD. 56\nAnswer:",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([23, 76, 24, 56][0])\nA. 24\nB. 76\nC. 23\nD. 56\nAnswer:",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Python: print([23, 76, 24, 56][1])\nA. 24\nB. 76\nC. 23\nD. 56\nAnswer:",
+   "label": 1,
+   "split": "test"
+  }
+ ],
+ "layers": [
+  38
+ ],
+ "max_input_tokens": 96,
+ "seed": 7
+}

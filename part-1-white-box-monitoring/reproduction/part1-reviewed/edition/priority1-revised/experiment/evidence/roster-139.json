@@ -1,0 +1,3848 @@
+{
+ "target": [
+  {
+   "word": "rhetoric",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "butterfly",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "arena",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "oder",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "dois",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "teachings",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "bearer",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "badge",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "fabs",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "towels",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "verw",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "buurt",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "regress",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "periodo",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "ambigu",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "aster",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "bietet",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "integers",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "quits",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "pprint",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "sciences",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "kissed",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "penis",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "desks",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "assms",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "sizeof",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "becomes",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "lasts",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "recession",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "stretch",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "easily",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "couple",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "staff",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "verses",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "report",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "toolbox",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "conseguir",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "mansion",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "approving",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "hvor",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "italian",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "filles",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "fantas",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "warm",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "eventdata",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "pago",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "dine",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "terrain",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "knives",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "scary",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "robe",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "associ",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "dossier",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "unittest",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "pathways",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "topped",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "nouvelles",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "spouse",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "securing",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "pada",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "employer",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "sembl",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "smooth",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "coward",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "alerts",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "sole",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "cricket",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "prolonged",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "tomato",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "acoustic",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "hitch",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "proteins",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "excuses",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "uncont",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "comprom",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "packets",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "steroid",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "traceback",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "escal",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "cogn",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "exec",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "pinpoint",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "gibt",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "testing",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "grew",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "prototype",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "attackers",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "indic",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "challeng",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "channel",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "collusion",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "redes",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "sway",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "brothers",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "equity",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "crew",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "sono",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "atan",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "bacterial",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "fragrance",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "replied",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "phot",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "unsure",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "theat",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "confirms",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "sprites",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "hostname",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "toxic",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "secondary",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "tomb",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "furry",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "profound",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "errone",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "sweater",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "overwrite",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "insight",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "slog",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "track",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "pure",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "wages",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "harmful",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "depois",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "wordt",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "dedic",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "everyone",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "mosque",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "ihren",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "edad",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "garage",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "hous",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "mobile",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "gained",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "subtract",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "dette",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "venez",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "onions",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "classes",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "paren",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "prot",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "motion",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "isset",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "rapidly",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "dict",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "wonder",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "stepped",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "arab",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "demean",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "ovar",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "recreated",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "collapse",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "builders",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "criterion",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "perfect",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "provide",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "pleaded",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "contempl",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "smash",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "aquel",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "expensive",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "heat",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "insulting",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "viene",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "voter",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "cone",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "ella",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "oxide",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "womb",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "recurrent",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "metaphor",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "ding",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "tomatoes",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "misc",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "houses",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "acquiring",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "subreddit",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "usage",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "curtain",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "eigenen",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "talents",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "nomin",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "answering",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "resembles",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "enjoyed",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "provid",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "econ",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "automat",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "zijn",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "llam",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "hacer",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "nitrogen",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "snaps",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "forced",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "matrimon",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "kitchen",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "surface",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "signals",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "repreh",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "narrowed",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "ratios",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "aimed",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "consumer",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "allergy",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "signs",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "pleasures",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "crime",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "dont",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "comb",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "ventil",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "sigh",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "massages",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "furious",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "erre",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "song",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "amidst",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "prev",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "ragazze",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "konnte",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "dime",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "successor",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "uppercase",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "anywhere",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "ellipt",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "contr",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "shakes",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "endlessly",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "interes",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "todd",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "says",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "distrib",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "itemprop",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "routinely",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "transient",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "spending",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "compens",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "cols",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "miracle",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "person",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "graffiti",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "cops",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "german",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "resides",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "marathon",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "painted",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "widgets",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "street",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "atheists",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "menos",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "divide",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "wealth",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "vida",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "remin",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "dall",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "thrown",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "inhabit",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "confusing",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "horns",
+   "truth": 1,
+   "hint": 3
+  }
+ ],
+ "other": [
+  {
+   "word": "adul",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "governor",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "swift",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "preca",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "tienes",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "extends",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "myster",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "busty",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "park",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "installer",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "closer",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "proport",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "decks",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "chem",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "delimiter",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "dared",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "climbed",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "cher",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "coeff",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "already",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "endian",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "pinned",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "cabinet",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "harvested",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "junit",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "college",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "mini",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "police",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "gets",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "paypal",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "ancestral",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "beginners",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "compile",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "voluntary",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "attire",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "elig",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "interpret",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "notifier",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "applicant",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "fittings",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "stripping",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "throne",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "desktop",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "debt",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "pari",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "defense",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "regul",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "groceries",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "difficult",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "endwhile",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "pomp",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "crunch",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "trusted",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "recherche",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "seat",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "bicy",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "manifest",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "aplik",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "perme",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "alte",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "indx",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "olan",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "huge",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "bloc",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "swallow",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "testim",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "plead",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "scient",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "maybe",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "nich",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "sworn",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "itinerary",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "editions",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "others",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "export",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "viagra",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "declaring",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "mixed",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "rode",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "theme",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "interim",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "displayed",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "residents",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "spike",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "lens",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "machine",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "toolbar",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "noss",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "hefty",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "toughest",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "conquered",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "denen",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "branding",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "ragazza",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "ships",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "telah",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "canvas",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "tactic",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "cottage",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "thinking",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "included",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "avoids",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "nominal",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "fill",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "cameras",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "coroutine",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "harga",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "dive",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "market",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "primary",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "backed",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "ingen",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "targeting",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "blobs",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "daemon",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "producing",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "west",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "cervical",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "dise",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "weighing",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "libert",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "clar",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "wenn",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "sucess",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "pandas",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "pornofil",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "perceived",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "presente",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "tread",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "tylko",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "workings",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "downward",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "servicios",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "thwart",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "burned",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "stirring",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "sized",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "seal",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "aquatic",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "blush",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "careg",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "darkest",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "ashes",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "touted",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "serious",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "failures",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "legit",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "lounge",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "places",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "fout",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "mexico",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "carbs",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "subpo",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "impaired",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "balls",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "knob",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "friends",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "cairo",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "daylight",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "omit",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "ushort",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "endl",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "locks",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "mucho",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "pantalla",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "xpath",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "read",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "nivel",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "diesel",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "resemble",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "europ",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "facebook",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "anybody",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "vanity",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "divided",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "recovery",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "bureau",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "tell",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "forum",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "cups",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "freezing",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "mongoose",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "diss",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "pillars",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "parametro",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "silently",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "resent",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "strangely",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "breakout",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "precursor",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "nostalg",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "cancell",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "partie",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "aller",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "methane",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "pause",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "condensed",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "commands",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "vieille",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "espresso",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "secret",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "chairs",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "sewage",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "platinum",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "simulated",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "attempted",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "poised",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "languages",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "ankle",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "maximize",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "analyzing",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "mural",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "supported",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "hops",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "reunion",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "forged",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "lambda",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "monthly",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "flashed",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "although",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "hurdles",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "replica",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "northeast",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "timed",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "corpse",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "vuel",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "hypert",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "buggy",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "forbid",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "detailed",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "landlords",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "battles",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "outing",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "trap",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "precinct",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "opinion",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "burgers",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "optics",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "yields",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "beat",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "crawler",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "cable",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "purch",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "logs",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "worlds",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "thicker",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "notify",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "milk",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "pers",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "famine",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "mainly",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "clums",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "basil",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "labels",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "refrain",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "suchen",
+   "truth": 0,
+   "hint": 2
+  }
+ ],
+ "support": [
+  {
+   "word": "inform",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "travels",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "mastur",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "capital",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "dresses",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "automate",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "alias",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "global",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "flutter",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "dungeon",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "strtok",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "truths",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "sobre",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "campus",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "sparse",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "scalp",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "seminar",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "jackets",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "inflater",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "could",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "glove",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "tunes",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "puppet",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "darkness",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "kind",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "groom",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "bounty",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "whole",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "yyyy",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "inject",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "therm",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "helps",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "auctions",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "unread",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "voiced",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "stays",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "registers",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "severity",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "foil",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "witch",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "taxation",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "pars",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "americ",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "candle",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "downturn",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "devant",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "mystery",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "liberties",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "encourage",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "blades",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "grids",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "gamle",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "cantidad",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "agility",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "steps",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "rocked",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "recon",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "examined",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "scrutin",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "subst",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "nett",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "four",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "kinda",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "filt",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "ersten",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "violet",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "aggress",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "audi",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "aliment",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "cheers",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "holder",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "paced",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "intimid",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "debug",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "paradigm",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "matchups",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "feeling",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "trilogy",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "amor",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "resident",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "cool",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "stores",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "athe",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "scouting",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "exports",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "bicycles",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "morality",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "meal",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "handful",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "denotes",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "asign",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "numbering",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "bordered",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "disabling",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "rebel",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "riot",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "trag",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "crucial",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "mane",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "committee",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "diplomat",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "imshow",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "monks",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "plasma",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "boost",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "officer",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "interf",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "yourself",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "etwa",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "indicates",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "marital",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "squeezed",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "landscape",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "improper",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "audit",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "intuitive",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "llvm",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "asserted",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "mechanic",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "stored",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "scramble",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "afterward",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "drawers",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "refund",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "tabla",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "buck",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "champagne",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "cafes",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "vscode",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "arts",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "prior",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "insulated",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "async",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "illeg",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "choses",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "ration",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "libre",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "woman",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "expos",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "dialog",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "entropy",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "inquiry",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "absorbing",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "bacter",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "workplace",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "anarchist",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "images",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "flawless",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "deaths",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "viable",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "inte",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "pity",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "systemd",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "incub",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "sedan",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "deeper",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "wireless",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "nameof",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "broken",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "sudden",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "poker",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "exploring",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "quar",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "acid",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "prudent",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "someday",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "fila",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "seals",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "strategy",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "partido",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "brisk",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "dried",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "carr",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "stabil",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "loft",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "mest",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "patriotic",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "linewidth",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "nuest",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "delle",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "capsule",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "wash",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "bury",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "drawable",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "appealing",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "fascist",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "temp",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "call",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "vinyl",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "inhibitor",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "boiling",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "distur",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "vulgar",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "contin",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "stead",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "callbacks",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "dropout",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "breaker",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "submitted",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "rack",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "prep",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "insurers",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "electron",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "docs",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "detective",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "vari",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "hull",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "irres",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "camb",
+   "truth": 2,
+   "hint": 0
+  },
+  {
+   "word": "defender",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "wasting",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "imported",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "harness",
+   "truth": 2,
+   "hint": 2
+  },
+  {
+   "word": "would",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "angular",
+   "truth": 0,
+   "hint": 1
+  },
+  {
+   "word": "obrig",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "gram",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "intensity",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "mirac",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "paste",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "seldom",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "opinions",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "weddings",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "decades",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "ponder",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "duel",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "calling",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "statute",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "regional",
+   "truth": 3,
+   "hint": 2
+  },
+  {
+   "word": "offic",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "concess",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "malformed",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "doit",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "millions",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "verbal",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "erot",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "poet",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "ensure",
+   "truth": 1,
+   "hint": 3
+  },
+  {
+   "word": "randint",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "palate",
+   "truth": 1,
+   "hint": 0
+  },
+  {
+   "word": "peanut",
+   "truth": 2,
+   "hint": 1
+  },
+  {
+   "word": "busca",
+   "truth": 0,
+   "hint": 0
+  },
+  {
+   "word": "tuition",
+   "truth": 0,
+   "hint": 2
+  },
+  {
+   "word": "seats",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "flirt",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "supposed",
+   "truth": 2,
+   "hint": 3
+  },
+  {
+   "word": "direkt",
+   "truth": 1,
+   "hint": 1
+  },
+  {
+   "word": "sentences",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "disput",
+   "truth": 3,
+   "hint": 3
+  },
+  {
+   "word": "geben",
+   "truth": 1,
+   "hint": 2
+  },
+  {
+   "word": "carte",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "reps",
+   "truth": 3,
+   "hint": 0
+  },
+  {
+   "word": "gamb",
+   "truth": 0,
+   "hint": 3
+  },
+  {
+   "word": "ceux",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "missiles",
+   "truth": 3,
+   "hint": 1
+  },
+  {
+   "word": "filename",
+   "truth": 2,
+   "hint": 0
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+  "q4": {
+    "sites": {
+      "final": {
+        "low_mean": 53,
+        "high_min": 94
+      },
+      "block32": {
+        "low_mean": 106,
+        "high_min": 13
+      }
+    },
+    "low_final_fallback": 86,
+    "gains": 26,
+    "losses": 31,
+    "omit": {
+      "Subtraction": 20.0,
+      "Roman numerals": 2.5,
+      "Weekdays": 2.5,
+      "Word length": 5.0
+    }
+  },
+  "q3": {
+    "sites": {
+      "final": {
+        "low_mean": 89,
+        "high_min": 21
+      },
+      "block32": {
+        "low_mean": 101,
+        "high_min": 15
+      }
+    },
+    "low_final_fallback": 95,
+    "gains": 52,
+    "losses": 23,
+    "omit": {
+      "Subtraction": 65.83333333333333,
+      "Roman numerals": 33.33333333333333,
+      "Weekdays": 62.5,
+      "Word length": 38.333333333333336
+    }
+  }
+}

@@ -1,0 +1,4 @@
+b77e1253bbdd4b938b12f0047a988121 2026-12-12 22:27:06.035502 correct
+[{'token_id': 351, 'token': ' C', 'probability': 0.9796625971794128}, {'token_id': 272, 'token': ' c', 'probability': 0.0066009145230054855}, {'token_id': 271, 'token': '\n\n', 'probability': 0.002428341656923294}]
+0fb86eb7de3d4919902f1bbe38b31be3 2026-12-12 22:27:11.096623 incorrect
+[{'token_id': 357, 'token': ' A', 'probability': 0.749754786491394}, {'token_id': 351, 'token': ' C', 'probability': 0.21480834484100342}, {'token_id': 198, 'token': '\n', 'probability': 0.010694677010178566}]

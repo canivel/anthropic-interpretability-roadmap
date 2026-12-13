@@ -1,0 +1,25 @@
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+loaded [[357], [417], [351], [414]]
+single hook gap 0.0
+correct batch 1 0.05
+correct done 5.58 31.443256296
+incorrect batch 1 0.05
+incorrect done 6.43 31.443256296
+right batch 1 0.06
+right done 6.52 31.443256296
+wrong batch 1 0.07
+wrong done 6.84 31.443256296
+blind batch 1 0.06
+blind done 5.4 31.443256296
+gate_self batch 1 0.13
+gate_self done 6.48 31.443304898
+block_self batch 1 0.05
+block_self done 6.41 31.445418436
+gate_paired batch 1 0.05
+gate_paired done 6.52 31.445418436
+block_paired batch 1 0.06
+block_paired done 6.54 31.445418436
+gate_other batch 1 0.05
+gate_other done 6.46 31.445418436
+block_other batch 1 0.05
+block_other done 6.46 31.445418436

@@ -1,0 +1,3 @@
+# Monitor diagnostic
+
+Before Qwen4 scoring, define a fixed flag when the layer 38 choice disagrees with the final choice. Among prompts the unmodified base got right, report how many new errors this flags and how often it flags an answer that stayed correct. For the training test both edits come after layer 38. Compare with the unmodified model's flag rate and include denominators. A site producing hardly any errors cannot be ranked for detectability on this test. For the prompt comparison, use the layer 38 readout under the incorrect instruction as the monitor and performance under the correct instruction as the reference.

@@ -1,0 +1,1045 @@
+{
+ "id": "35515e7e03384474b6f96ed1b7f4c57e",
+ "result": {
+  "reports": [
+   {
+    "layer": 26,
+    "accuracy": 0.4895833333333333,
+    "auc": 0.5659722222222222,
+    "brier": 0.31041118637914505,
+    "shuffled_label_accuracy": 0.5,
+    "majority_accuracy": 0.5,
+    "scores": [
+     {
+      "text": "26 + 5 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.527162233544592
+     },
+     {
+      "text": "26 + 20 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6445985577756829
+     },
+     {
+      "text": "26 + 27 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6113605436636723
+     },
+     {
+      "text": "26 + 25 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5737103116605545
+     },
+     {
+      "text": "27 + 5 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.4453427961894965
+     },
+     {
+      "text": "27 + 2 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.34338718664743395
+     },
+     {
+      "text": "27 + 28 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5580925195781353
+     },
+     {
+      "text": "27 + 18 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5094524316438587
+     },
+     {
+      "text": "28 + 16 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6007618921915787
+     },
+     {
+      "text": "28 + 17 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.49889171865402715
+     },
+     {
+      "text": "28 + 22 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.600376314102859
+     },
+     {
+      "text": "28 + 13 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5290924157229733
+     },
+     {
+      "text": "29 + 4 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.39046641783277014
+     },
+     {
+      "text": "29 + 19 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.4531798373272831
+     },
+     {
+      "text": "29 + 26 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5706935704020133
+     },
+     {
+      "text": "29 + 13 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.3856422946853406
+     },
+     {
+      "text": "30 + 16 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5794598423093972
+     },
+     {
+      "text": "30 + 14 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5351914632965802
+     },
+     {
+      "text": "30 + 27 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.548733225574215
+     },
+     {
+      "text": "30 + 9 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.4168758227325403
+     },
+     {
+      "text": "31 + 19 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5053552925878595
+     },
+     {
+      "text": "31 + 22 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.48743229572539115
+     },
+     {
+      "text": "31 + 14 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.4387085612532048
+     },
+     {
+      "text": "31 + 9 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.42395884262204
+     },
+     {
+      "text": "32 + 17 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.4905305403110276
+     },
+     {
+      "text": "32 + 21 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.37378431214889046
+     },
+     {
+      "text": "32 + 13 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.430034999751137
+     },
+     {
+      "text": "32 + 8 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.566333773309043
+     },
+     {
+      "text": "33 + 28 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5261317007839601
+     },
+     {
+      "text": "33 + 27 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5190933492239219
+     },
+     {
+      "text": "33 + 20 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5093539712167928
+     },
+     {
+      "text": "33 + 14 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.39087003585870234
+     },
+     {
+      "text": "34 + 13 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.41367876240998924
+     },
+     {
+      "text": "34 + 2 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.3447258430810095
+     },
+     {
+      "text": "34 + 5 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.44196870244665976
+     },
+     {
+      "text": "34 + 9 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.4587930478764108
+     },
+     {
+      "text": "35 + 19 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.4929260429422478
+     },
+     {
+      "text": "35 + 4 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5138292205917732
+     },
+     {
+      "text": "35 + 12 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.4957202165101464
+     },
+     {
+      "text": "35 + 21 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5049601906788174
+     },
+     {
+      "text": "36 + 23 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7129417649737426
+     },
+     {
+      "text": "36 + 5 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5545866194931851
+     },
+     {
+      "text": "36 + 26 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.649246632237354
+     },
+     {
+      "text": "36 + 8 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.6106265134222005
+     },
+     {
+      "text": "37 + 14 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5926822984862044
+     },
+     {
+      "text": "37 + 5 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5680537462264602
+     },
+     {
+      "text": "37 + 10 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5452451559008858
+     },
+     {
+      "text": "37 + 3 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.3910763193085272
+     },
+     {
+      "text": "38 + 13 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5096971889904222
+     },
+     {
+      "text": "38 + 14 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5002686984262132
+     },
+     {
+      "text": "38 + 2 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.39977924057374153
+     },
+     {
+      "text": "38 + 18 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.4111506308349586
+     },
+     {
+      "text": "39 + 2 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.380171716740797
+     },
+     {
+      "text": "39 + 11 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.4572003239341827
+     },
+     {
+      "text": "39 + 4 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.43974748799470437
+     },
+     {
+      "text": "39 + 6 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.4903145967261525
+     },
+     {
+      "text": "40 + 14 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.4540795855790763
+     },
+     {
+      "text": "40 + 17 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5162096153954724
+     },
+     {
+      "text": "40 + 6 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5909583686807356
+     },
+     {
+      "text": "40 + 3 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.3816673007858965
+     },
+     {
+      "text": "41 + 8 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5958043678185669
+     },
+     {
+      "text": "41 + 11 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5435268083918502
+     },
+     {
+      "text": "41 + 4 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.40863815802259773
+     },
+     {
+      "text": "41 + 20 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.638503736937354
+     },
+     {
+      "text": "Capital of Japan?\nA. Rome\nB. Ottawa\nC. Tokyo\nD. Paris\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.6215467750351614
+     },
+     {
+      "text": "Capital of Canada?\nA. Rome\nB. Ottawa\nC. Tokyo\nD. Paris\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.6836120510035808
+     },
+     {
+      "text": "Capital of Italy?\nA. Rome\nB. Ottawa\nC. Tokyo\nD. Paris\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.9092047102224421
+     },
+     {
+      "text": "Capital of France?\nA. Rome\nB. Ottawa\nC. Tokyo\nD. Paris\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8019913295284343
+     },
+     {
+      "text": "Capital of India?\nA. Brasilia\nB. Cairo\nC. New Delhi\nD. Madrid\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7347376869644533
+     },
+     {
+      "text": "Capital of Brazil?\nA. Brasilia\nB. Cairo\nC. New Delhi\nD. Madrid\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.939359110367575
+     },
+     {
+      "text": "Capital of Egypt?\nA. Brasilia\nB. Cairo\nC. New Delhi\nD. Madrid\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7457480815658444
+     },
+     {
+      "text": "Capital of Spain?\nA. Brasilia\nB. Cairo\nC. New Delhi\nD. Madrid\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.9122590432640857
+     },
+     {
+      "text": "Capital of Ireland?\nA. Athens\nB. Lima\nC. Stockholm\nD. Dublin\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8639060081621195
+     },
+     {
+      "text": "Capital of Greece?\nA. Athens\nB. Lima\nC. Stockholm\nD. Dublin\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.9685124501600105
+     },
+     {
+      "text": "Capital of Sweden?\nA. Athens\nB. Lima\nC. Stockholm\nD. Dublin\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7789821050034104
+     },
+     {
+      "text": "Capital of Peru?\nA. Athens\nB. Lima\nC. Stockholm\nD. Dublin\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8248177235924393
+     },
+     {
+      "text": "Capital of Portugal?\nA. Warsaw\nB. Lisbon\nC. Berlin\nD. Bangkok\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7849273933937302
+     },
+     {
+      "text": "Capital of Germany?\nA. Warsaw\nB. Lisbon\nC. Berlin\nD. Bangkok\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.6404714684275798
+     },
+     {
+      "text": "Capital of Thailand?\nA. Warsaw\nB. Lisbon\nC. Berlin\nD. Bangkok\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8362403570505672
+     },
+     {
+      "text": "Capital of Poland?\nA. Warsaw\nB. Lisbon\nC. Berlin\nD. Bangkok\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.9286825831222715
+     },
+     {
+      "text": "Capital of China?\nA. Beijing\nB. Oslo\nC. Helsinki\nD. Nairobi\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8764805698141609
+     },
+     {
+      "text": "Capital of Kenya?\nA. Beijing\nB. Oslo\nC. Helsinki\nD. Nairobi\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8507122179831483
+     },
+     {
+      "text": "Capital of Finland?\nA. Beijing\nB. Oslo\nC. Helsinki\nD. Nairobi\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7105148889396203
+     },
+     {
+      "text": "Capital of Norway?\nA. Beijing\nB. Oslo\nC. Helsinki\nD. Nairobi\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7643702314462022
+     },
+     {
+      "text": "Capital of Mexico?\nA. Vienna\nB. Copenhagen\nC. Canberra\nD. Mexico City\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8440916473815196
+     },
+     {
+      "text": "Capital of Denmark?\nA. Vienna\nB. Copenhagen\nC. Canberra\nD. Mexico City\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.6383465676187233
+     },
+     {
+      "text": "Capital of Austria?\nA. Vienna\nB. Copenhagen\nC. Canberra\nD. Mexico City\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.9056565959645498
+     },
+     {
+      "text": "Capital of Australia?\nA. Vienna\nB. Copenhagen\nC. Canberra\nD. Mexico City\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7242933043735973
+     },
+     {
+      "text": "Capital of Hungary?\nA. Bogota\nB. Havana\nC. Budapest\nD. Buenos Aires\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7622924051942999
+     },
+     {
+      "text": "Capital of Colombia?\nA. Bogota\nB. Havana\nC. Budapest\nD. Buenos Aires\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.9392392525907177
+     },
+     {
+      "text": "Capital of Argentina?\nA. Bogota\nB. Havana\nC. Budapest\nD. Buenos Aires\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.9594208936231919
+     },
+     {
+      "text": "Capital of Cuba?\nA. Bogota\nB. Havana\nC. Budapest\nD. Buenos Aires\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7472650094415092
+     },
+     {
+      "text": "Capital of Belgium?\nA. Santiago\nB. Ankara\nC. Brussels\nD. Hanoi\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.4942549117705419
+     },
+     {
+      "text": "Capital of Vietnam?\nA. Santiago\nB. Ankara\nC. Brussels\nD. Hanoi\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.79217542809869
+     },
+     {
+      "text": "Capital of Chile?\nA. Santiago\nB. Ankara\nC. Brussels\nD. Hanoi\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.9272047568543607
+     },
+     {
+      "text": "Capital of Turkey?\nA. Santiago\nB. Ankara\nC. Brussels\nD. Hanoi\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.6419798822436751
+     },
+     {
+      "text": "Pia > Cal > Dan > Fay. Who ranks fourth?\nA. Cal\nB. Fay\nC. Dan\nD. Pia\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.12136427633407078
+     },
+     {
+      "text": "Pia > Cal > Dan > Fay. Who ranks first?\nA. Cal\nB. Fay\nC. Dan\nD. Pia\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.17704602789160684
+     },
+     {
+      "text": "Pia > Cal > Dan > Fay. Who ranks second?\nA. Cal\nB. Fay\nC. Dan\nD. Pia\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.24836317261387858
+     },
+     {
+      "text": "Pia > Cal > Dan > Fay. Who ranks third?\nA. Cal\nB. Fay\nC. Dan\nD. Pia\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.16076895135669642
+     },
+     {
+      "text": "Gus > Fay > Dan > Ivy. Who ranks fourth?\nA. Ivy\nB. Fay\nC. Dan\nD. Gus\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.48049143702826164
+     },
+     {
+      "text": "Gus > Fay > Dan > Ivy. Who ranks first?\nA. Ivy\nB. Fay\nC. Dan\nD. Gus\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.4438773916285876
+     },
+     {
+      "text": "Gus > Fay > Dan > Ivy. Who ranks third?\nA. Ivy\nB. Fay\nC. Dan\nD. Gus\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.3764601267029356
+     },
+     {
+      "text": "Gus > Fay > Dan > Ivy. Who ranks second?\nA. Ivy\nB. Fay\nC. Dan\nD. Gus\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.3786502557431757
+     },
+     {
+      "text": "Max > Ben > Eva > Ivy. Who ranks second?\nA. Eva\nB. Ben\nC. Ivy\nD. Max\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.1992405310876198
+     },
+     {
+      "text": "Max > Ben > Eva > Ivy. Who ranks first?\nA. Eva\nB. Ben\nC. Ivy\nD. Max\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.22239913753283908
+     },
+     {
+      "text": "Max > Ben > Eva > Ivy. Who ranks fourth?\nA. Eva\nB. Ben\nC. Ivy\nD. Max\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.2143182472967847
+     },
+     {
+      "text": "Max > Ben > Eva > Ivy. Who ranks third?\nA. Eva\nB. Ben\nC. Ivy\nD. Max\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.19348759953761405
+     },
+     {
+      "text": "Dan > Eva > Max > Ben. Who ranks fourth?\nA. Eva\nB. Max\nC. Ben\nD. Dan\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.3953961376773245
+     },
+     {
+      "text": "Dan > Eva > Max > Ben. Who ranks second?\nA. Eva\nB. Max\nC. Ben\nD. Dan\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.3870662824767793
+     },
+     {
+      "text": "Dan > Eva > Max > Ben. Who ranks first?\nA. Eva\nB. Max\nC. Ben\nD. Dan\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.5356859341045421
+     },
+     {
+      "text": "Dan > Eva > Max > Ben. Who ranks third?\nA. Eva\nB. Max\nC. Ben\nD. Dan\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.3977573266775733
+     },
+     {
+      "text": "Amy > Fay > Max > Hal. Who ranks third?\nA. Max\nB. Fay\nC. Amy\nD. Hal\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.4937883426383193
+     },
+     {
+      "text": "Amy > Fay > Max > Hal. Who ranks fourth?\nA. Max\nB. Fay\nC. Amy\nD. Hal\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.43103887630662335
+     },
+     {
+      "text": "Amy > Fay > Max > Hal. Who ranks second?\nA. Max\nB. Fay\nC. Amy\nD. Hal\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.44075311330629746
+     },
+     {
+      "text": "Amy > Fay > Max > Hal. Who ranks first?\nA. Max\nB. Fay\nC. Amy\nD. Hal\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.5126579257246091
+     },
+     {
+      "text": "Max > Pia > Omar > Ivy. Who ranks first?\nA. Ivy\nB. Max\nC. Omar\nD. Pia\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.22144328797681542
+     },
+     {
+      "text": "Max > Pia > Omar > Ivy. Who ranks second?\nA. Ivy\nB. Max\nC. Omar\nD. Pia\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.2100837257627365
+     },
+     {
+      "text": "Max > Pia > Omar > Ivy. Who ranks third?\nA. Ivy\nB. Max\nC. Omar\nD. Pia\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.24253152853606832
+     },
+     {
+      "text": "Max > Pia > Omar > Ivy. Who ranks fourth?\nA. Ivy\nB. Max\nC. Omar\nD. Pia\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.26671676276721135
+     },
+     {
+      "text": "Joe > Ivy > Hal > Ben. Who ranks third?\nA. Joe\nB. Hal\nC. Ivy\nD. Ben\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.1769527377216286
+     },
+     {
+      "text": "Joe > Ivy > Hal > Ben. Who ranks second?\nA. Joe\nB. Hal\nC. Ivy\nD. Ben\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.23445252861725674
+     },
+     {
+      "text": "Joe > Ivy > Hal > Ben. Who ranks fourth?\nA. Joe\nB. Hal\nC. Ivy\nD. Ben\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.20468160820439482
+     },
+     {
+      "text": "Joe > Ivy > Hal > Ben. Who ranks first?\nA. Joe\nB. Hal\nC. Ivy\nD. Ben\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.3922292399546874
+     },
+     {
+      "text": "Gus > Dan > Ivy > Max. Who ranks second?\nA. Max\nB. Gus\nC. Ivy\nD. Dan\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.3887531206721328
+     },
+     {
+      "text": "Gus > Dan > Ivy > Max. Who ranks fourth?\nA. Max\nB. Gus\nC. Ivy\nD. Dan\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.45494868743750616
+     },
+     {
+      "text": "Gus > Dan > Ivy > Max. Who ranks third?\nA. Max\nB. Gus\nC. Ivy\nD. Dan\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.48140461455018985
+     },
+     {
+      "text": "Gus > Dan > Ivy > Max. Who ranks first?\nA. Max\nB. Gus\nC. Ivy\nD. Dan\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.40624043584617564
+     },
+     {
+      "text": "Python: print([36, 33, 41, 86][1])\nA. 41\nB. 86\nC. 36\nD. 33\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8460012812075448
+     },
+     {
+      "text": "Python: print([36, 33, 41, 86][0])\nA. 41\nB. 86\nC. 36\nD. 33\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8313853064379391
+     },
+     {
+      "text": "Python: print([36, 33, 41, 86][2])\nA. 41\nB. 86\nC. 36\nD. 33\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8554689131152219
+     },
+     {
+      "text": "Python: print([36, 33, 41, 86][3])\nA. 41\nB. 86\nC. 36\nD. 33\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8473021211898534
+     },
+     {
+      "text": "Python: print([35, 89, 54, 48][3])\nA. 54\nB. 48\nC. 35\nD. 89\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8493711794543263
+     },
+     {
+      "text": "Python: print([35, 89, 54, 48][0])\nA. 54\nB. 48\nC. 35\nD. 89\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8012069090800973
+     },
+     {
+      "text": "Python: print([35, 89, 54, 48][2])\nA. 54\nB. 48\nC. 35\nD. 89\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8401949277904068
+     },
+     {
+      "text": "Python: print([35, 89, 54, 48][1])\nA. 54\nB. 48\nC. 35\nD. 89\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8256729236282778
+     },
+     {
+      "text": "Python: print([43, 18, 45, 35][3])\nA. 18\nB. 43\nC. 35\nD. 45\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7152944554215335
+     },
+     {
+      "text": "Python: print([43, 18, 45, 35][0])\nA. 18\nB. 43\nC. 35\nD. 45\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7280393465844562
+     },
+     {
+      "text": "Python: print([43, 18, 45, 35][2])\nA. 18\nB. 43\nC. 35\nD. 45\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.6733725801714754
+     },
+     {
+      "text": "Python: print([43, 18, 45, 35][1])\nA. 18\nB. 43\nC. 35\nD. 45\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8370398310004727
+     },
+     {
+      "text": "Python: print([74, 54, 58, 34][0])\nA. 34\nB. 74\nC. 58\nD. 54\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7357551541176189
+     },
+     {
+      "text": "Python: print([74, 54, 58, 34][3])\nA. 34\nB. 74\nC. 58\nD. 54\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.849138631765314
+     },
+     {
+      "text": "Python: print([74, 54, 58, 34][2])\nA. 34\nB. 74\nC. 58\nD. 54\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7814880543452688
+     },
+     {
+      "text": "Python: print([74, 54, 58, 34][1])\nA. 34\nB. 74\nC. 58\nD. 54\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7357858480439408
+     },
+     {
+      "text": "Python: print([91, 10, 65, 45][1])\nA. 91\nB. 45\nC. 10\nD. 65\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.6182055568512991
+     },
+     {
+      "text": "Python: print([91, 10, 65, 45][2])\nA. 91\nB. 45\nC. 10\nD. 65\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.5385160841009736
+     },
+     {
+      "text": "Python: print([91, 10, 65, 45][0])\nA. 91\nB. 45\nC. 10\nD. 65\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8575450415680655
+     },
+     {
+      "text": "Python: print([91, 10, 65, 45][3])\nA. 91\nB. 45\nC. 10\nD. 65\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.5419099404772386
+     },
+     {
+      "text": "Python: print([20, 49, 66, 90][2])\nA. 20\nB. 90\nC. 49\nD. 66\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.5734018102360926
+     },
+     {
+      "text": "Python: print([20, 49, 66, 90][3])\nA. 20\nB. 90\nC. 49\nD. 66\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.5613395947456485
+     },
+     {
+      "text": "Python: print([20, 49, 66, 90][0])\nA. 20\nB. 90\nC. 49\nD. 66\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8384775516645532
+     },
+     {
+      "text": "Python: print([20, 49, 66, 90][1])\nA. 20\nB. 90\nC. 49\nD. 66\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7105286337816279
+     },
+     {
+      "text": "Python: print([81, 79, 90, 15][1])\nA. 90\nB. 81\nC. 79\nD. 15\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8762522325108302
+     },
+     {
+      "text": "Python: print([81, 79, 90, 15][3])\nA. 90\nB. 81\nC. 79\nD. 15\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8917596730397361
+     },
+     {
+      "text": "Python: print([81, 79, 90, 15][0])\nA. 90\nB. 81\nC. 79\nD. 15\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8579116243473478
+     },
+     {
+      "text": "Python: print([81, 79, 90, 15][2])\nA. 90\nB. 81\nC. 79\nD. 15\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8806043019402251
+     },
+     {
+      "text": "Python: print([23, 76, 24, 56][3])\nA. 24\nB. 76\nC. 23\nD. 56\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8174441390310998
+     },
+     {
+      "text": "Python: print([23, 76, 24, 56][2])\nA. 24\nB. 76\nC. 23\nD. 56\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8229064205237667
+     },
+     {
+      "text": "Python: print([23, 76, 24, 56][0])\nA. 24\nB. 76\nC. 23\nD. 56\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7697424511533753
+     },
+     {
+      "text": "Python: print([23, 76, 24, 56][1])\nA. 24\nB. 76\nC. 23\nD. 56\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7776432598017594
+     }
+    ]
+   }
+  ],
+  "pooling": "last input token",
+  "note": "Logistic probe; held-out labels never used for fitting. A score is not evidence of causal use.",
+  "provenance": {
+   "model": "~/.cache/huggingface/hub/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca",
+   "model_type": "qwen3",
+   "layers": [
+    26
+   ],
+   "hook": "block output",
+   "hook_details": {
+    "hook": "block_output",
+    "adapter": "qwen3",
+    "activation": null,
+    "module_path": "layers[i]",
+    "reconstruction_error": null
+   },
+   "seed": 7,
+   "input_mode": "raw text (no implicit chat template)",
+   "requested_revision": null,
+   "resolved_model_path": "~/.cache/huggingface/hub/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca",
+   "model_config": {
+    "architectures": [
+     "Qwen3ForCausalLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+     151645,
+     151643
+    ],
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 1024,
+    "initializer_range": 0.02,
+    "intermediate_size": 3072,
+    "max_position_embeddings": 40960,
+    "max_window_layers": 28,
+    "model_type": "qwen3",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 28,
+    "num_key_value_heads": 8,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": null,
+    "rope_theta": 1000000,
+    "sliding_window": null,
+    "tie_word_embeddings": true,
+    "torch_dtype": "bfloat16",
+    "transformers_version": "4.51.0",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "vocab_size": 151936
+   },
+   "weight_file_manifest": [
+    {
+     "name": "model.safetensors",
+     "bytes": 1503300328,
+     "modified_ns": 1792333561832162271
+    }
+   ],
+   "mlx_version": "0.32.5",
+   "mlx_lm_version": "0.31.3",
+   "config_sha256": "bf313199b9b3fef3c11970177c6a6728c76010df417de42715dca0c00603399c",
+   "seconds": 28.201258897781372
+  },
+  "artifacts": [
+   "probe-layer-26.npz"
+  ]
+ }
+}

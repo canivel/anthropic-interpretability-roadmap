@@ -1,0 +1,30 @@
+{
+ "8": {
+  "prompts": 2280,
+  "tokens": 83144,
+  "costs": {
+   "1": 540,
+   "4": 2352,
+   "16": 9584,
+   "64": 38464
+  },
+  "stable": 109,
+  "native_agreement": 127,
+  "native_transfer": 96,
+  "raw_letter_count": 117
+ },
+ "14": {
+  "prompts": 2280,
+  "tokens": 83144,
+  "costs": {
+   "1": 540,
+   "4": 2352,
+   "16": 9584,
+   "64": 38464
+  },
+  "stable": 118,
+  "native_agreement": 128,
+  "native_transfer": 94,
+  "raw_letter_count": 128
+ }
+}

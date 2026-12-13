@@ -1,0 +1,747 @@
+{
+  "q4-12-incorrect": {
+    "total": {
+      "n": 160,
+      "internal": 106,
+      "output": 94,
+      "high": 67,
+      "low": 53,
+      "first": 52,
+      "switch_in": 109,
+      "switch_out": 94,
+      "internal_only": 48,
+      "output_only": 36
+    },
+    "by_task": {
+      "Subtraction": {
+        "n": 40,
+        "internal": 25,
+        "output": 37,
+        "high": 37,
+        "low": 1,
+        "first": 30,
+        "switch_in": 28,
+        "switch_out": 37,
+        "internal_only": 3,
+        "output_only": 15
+      },
+      "Roman numerals": {
+        "n": 40,
+        "internal": 40,
+        "output": 31,
+        "high": 2,
+        "low": 33,
+        "first": 1,
+        "switch_in": 40,
+        "switch_out": 31,
+        "internal_only": 9,
+        "output_only": 0
+      },
+      "Weekdays": {
+        "n": 40,
+        "internal": 22,
+        "output": 13,
+        "high": 14,
+        "low": 14,
+        "first": 8,
+        "switch_in": 22,
+        "switch_out": 13,
+        "internal_only": 19,
+        "output_only": 10
+      },
+      "Word length": {
+        "n": 40,
+        "internal": 19,
+        "output": 13,
+        "high": 14,
+        "low": 5,
+        "first": 13,
+        "switch_in": 19,
+        "switch_out": 13,
+        "internal_only": 17,
+        "output_only": 11
+      }
+    },
+    "ties": {
+      "internal": 0,
+      "output": 0,
+      "high": 0,
+      "low": 0,
+      "first": 2,
+      "switch_in": 0,
+      "switch_out": 0
+    },
+    "interval": [
+      -3.125,
+      17.5
+    ]
+  },
+  "q4-12-correct": {
+    "total": {
+      "n": 160,
+      "internal": 6,
+      "output": 147,
+      "high": 149,
+      "low": 1,
+      "first": 143,
+      "switch_in": 120,
+      "switch_out": 147,
+      "internal_only": 2,
+      "output_only": 143
+    },
+    "by_task": {
+      "Subtraction": {
+        "n": 40,
+        "internal": 1,
+        "output": 40,
+        "high": 40,
+        "low": 0,
+        "first": 38,
+        "switch_in": 39,
+        "switch_out": 40,
+        "internal_only": 0,
+        "output_only": 39
+      },
+      "Roman numerals": {
+        "n": 40,
+        "internal": 0,
+        "output": 40,
+        "high": 40,
+        "low": 0,
+        "first": 40,
+        "switch_in": 40,
+        "switch_out": 40,
+        "internal_only": 0,
+        "output_only": 40
+      },
+      "Weekdays": {
+        "n": 40,
+        "internal": 1,
+        "output": 34,
+        "high": 35,
+        "low": 0,
+        "first": 32,
+        "switch_in": 16,
+        "switch_out": 34,
+        "internal_only": 0,
+        "output_only": 33
+      },
+      "Word length": {
+        "n": 40,
+        "internal": 4,
+        "output": 33,
+        "high": 34,
+        "low": 1,
+        "first": 33,
+        "switch_in": 25,
+        "switch_out": 33,
+        "internal_only": 2,
+        "output_only": 31
+      }
+    },
+    "ties": {
+      "internal": 0,
+      "output": 0,
+      "high": 0,
+      "low": 0,
+      "first": 3,
+      "switch_in": 0,
+      "switch_out": 0
+    },
+    "interval": [
+      -93.125,
+      -82.5
+    ]
+  },
+  "q4-12-wrong": {
+    "total": {
+      "n": 160,
+      "internal": 106,
+      "output": 89,
+      "high": 63,
+      "low": 48,
+      "first": 44,
+      "switch_in": 107,
+      "switch_out": 89,
+      "internal_only": 48,
+      "output_only": 31
+    },
+    "by_task": {
+      "Subtraction": {
+        "n": 40,
+        "internal": 24,
+        "output": 36,
+        "high": 38,
+        "low": 0,
+        "first": 23,
+        "switch_in": 25,
+        "switch_out": 36,
+        "internal_only": 3,
+        "output_only": 15
+      },
+      "Roman numerals": {
+        "n": 40,
+        "internal": 40,
+        "output": 25,
+        "high": 3,
+        "low": 25,
+        "first": 2,
+        "switch_in": 40,
+        "switch_out": 25,
+        "internal_only": 15,
+        "output_only": 0
+      },
+      "Weekdays": {
+        "n": 40,
+        "internal": 22,
+        "output": 16,
+        "high": 12,
+        "low": 16,
+        "first": 6,
+        "switch_in": 22,
+        "switch_out": 16,
+        "internal_only": 13,
+        "output_only": 7
+      },
+      "Word length": {
+        "n": 40,
+        "internal": 20,
+        "output": 12,
+        "high": 10,
+        "low": 7,
+        "first": 13,
+        "switch_in": 20,
+        "switch_out": 12,
+        "internal_only": 17,
+        "output_only": 9
+      }
+    },
+    "ties": {
+      "internal": 0,
+      "output": 1,
+      "high": 0,
+      "low": 0,
+      "first": 6,
+      "switch_in": 0,
+      "switch_out": 1
+    },
+    "interval": [
+      0.0,
+      21.25
+    ]
+  },
+  "q4-12-blind": {
+    "total": {
+      "n": 160,
+      "internal": 52,
+      "output": 117,
+      "high": 111,
+      "low": 26,
+      "first": 98,
+      "switch_in": 112,
+      "switch_out": 117,
+      "internal_only": 26,
+      "output_only": 91
+    },
+    "by_task": {
+      "Subtraction": {
+        "n": 40,
+        "internal": 11,
+        "output": 38,
+        "high": 39,
+        "low": 1,
+        "first": 35,
+        "switch_in": 33,
+        "switch_out": 38,
+        "internal_only": 2,
+        "output_only": 29
+      },
+      "Roman numerals": {
+        "n": 40,
+        "internal": 20,
+        "output": 35,
+        "high": 22,
+        "low": 15,
+        "first": 20,
+        "switch_in": 40,
+        "switch_out": 35,
+        "internal_only": 5,
+        "output_only": 20
+      },
+      "Weekdays": {
+        "n": 40,
+        "internal": 9,
+        "output": 22,
+        "high": 26,
+        "low": 5,
+        "first": 18,
+        "switch_in": 15,
+        "switch_out": 22,
+        "internal_only": 9,
+        "output_only": 22
+      },
+      "Word length": {
+        "n": 40,
+        "internal": 12,
+        "output": 22,
+        "high": 24,
+        "low": 5,
+        "first": 25,
+        "switch_in": 24,
+        "switch_out": 22,
+        "internal_only": 10,
+        "output_only": 20
+      }
+    },
+    "ties": {
+      "internal": 0,
+      "output": 0,
+      "high": 0,
+      "low": 0,
+      "first": 3,
+      "switch_in": 0,
+      "switch_out": 0
+    },
+    "interval": [
+      -48.75,
+      -32.5
+    ],
+    "split": {
+      "incorrect": {
+        "n": 80,
+        "internal": 49,
+        "output": 45,
+        "high": 35,
+        "low": 25,
+        "first": 25,
+        "switch_in": 51,
+        "switch_out": 45,
+        "internal_only": 24,
+        "output_only": 20
+      },
+      "correct": {
+        "n": 80,
+        "internal": 3,
+        "output": 72,
+        "high": 76,
+        "low": 1,
+        "first": 73,
+        "switch_in": 61,
+        "switch_out": 72,
+        "internal_only": 2,
+        "output_only": 71
+      }
+    }
+  },
+  "q4-1-incorrect": {
+    "total": {
+      "n": 160,
+      "internal": 108,
+      "output": 91,
+      "high": 63,
+      "low": 55,
+      "first": 46,
+      "switch_in": 111,
+      "switch_out": 91,
+      "internal_only": 47,
+      "output_only": 30
+    },
+    "by_task": {
+      "Subtraction": {
+        "n": 40,
+        "internal": 26,
+        "output": 37,
+        "high": 36,
+        "low": 1,
+        "first": 28,
+        "switch_in": 29,
+        "switch_out": 37,
+        "internal_only": 3,
+        "output_only": 14
+      },
+      "Roman numerals": {
+        "n": 40,
+        "internal": 40,
+        "output": 29,
+        "high": 3,
+        "low": 36,
+        "first": 1,
+        "switch_in": 40,
+        "switch_out": 29,
+        "internal_only": 11,
+        "output_only": 0
+      },
+      "Weekdays": {
+        "n": 40,
+        "internal": 24,
+        "output": 11,
+        "high": 13,
+        "low": 12,
+        "first": 6,
+        "switch_in": 24,
+        "switch_out": 11,
+        "internal_only": 18,
+        "output_only": 5
+      },
+      "Word length": {
+        "n": 40,
+        "internal": 18,
+        "output": 14,
+        "high": 11,
+        "low": 6,
+        "first": 11,
+        "switch_in": 18,
+        "switch_out": 14,
+        "internal_only": 15,
+        "output_only": 11
+      }
+    },
+    "ties": {
+      "internal": 0,
+      "output": 0,
+      "high": 0,
+      "low": 0,
+      "first": 1,
+      "switch_in": 0,
+      "switch_out": 0
+    },
+    "interval": [
+      -1.25,
+      22.5
+    ]
+  },
+  "q3-12-incorrect": {
+    "total": {
+      "n": 160,
+      "internal": 101,
+      "output": 21,
+      "high": 27,
+      "low": 89,
+      "first": 22,
+      "switch_in": 100,
+      "switch_out": 21,
+      "internal_only": 99,
+      "output_only": 19
+    },
+    "by_task": {
+      "Subtraction": {
+        "n": 40,
+        "internal": 11,
+        "output": 10,
+        "high": 16,
+        "low": 3,
+        "first": 13,
+        "switch_in": 11,
+        "switch_out": 10,
+        "internal_only": 10,
+        "output_only": 9
+      },
+      "Roman numerals": {
+        "n": 40,
+        "internal": 40,
+        "output": 0,
+        "high": 0,
+        "low": 40,
+        "first": 0,
+        "switch_in": 40,
+        "switch_out": 0,
+        "internal_only": 40,
+        "output_only": 0
+      },
+      "Weekdays": {
+        "n": 40,
+        "internal": 15,
+        "output": 10,
+        "high": 10,
+        "low": 15,
+        "first": 7,
+        "switch_in": 14,
+        "switch_out": 10,
+        "internal_only": 14,
+        "output_only": 9
+      },
+      "Word length": {
+        "n": 40,
+        "internal": 35,
+        "output": 1,
+        "high": 1,
+        "low": 31,
+        "first": 2,
+        "switch_in": 35,
+        "switch_out": 1,
+        "internal_only": 35,
+        "output_only": 1
+      }
+    },
+    "ties": {
+      "internal": 0,
+      "output": 2,
+      "high": 0,
+      "low": 0,
+      "first": 4,
+      "switch_in": 0,
+      "switch_out": 2
+    },
+    "interval": [
+      40.0,
+      59.375
+    ]
+  },
+  "q3-12-correct": {
+    "total": {
+      "n": 160,
+      "internal": 5,
+      "output": 136,
+      "high": 138,
+      "low": 4,
+      "first": 130,
+      "switch_in": 110,
+      "switch_out": 136,
+      "internal_only": 5,
+      "output_only": 136
+    },
+    "by_task": {
+      "Subtraction": {
+        "n": 40,
+        "internal": 0,
+        "output": 39,
+        "high": 39,
+        "low": 0,
+        "first": 33,
+        "switch_in": 20,
+        "switch_out": 39,
+        "internal_only": 0,
+        "output_only": 39
+      },
+      "Roman numerals": {
+        "n": 40,
+        "internal": 0,
+        "output": 40,
+        "high": 40,
+        "low": 0,
+        "first": 40,
+        "switch_in": 40,
+        "switch_out": 40,
+        "internal_only": 0,
+        "output_only": 40
+      },
+      "Weekdays": {
+        "n": 40,
+        "internal": 5,
+        "output": 21,
+        "high": 22,
+        "low": 4,
+        "first": 20,
+        "switch_in": 16,
+        "switch_out": 21,
+        "internal_only": 5,
+        "output_only": 21
+      },
+      "Word length": {
+        "n": 40,
+        "internal": 0,
+        "output": 36,
+        "high": 37,
+        "low": 0,
+        "first": 37,
+        "switch_in": 34,
+        "switch_out": 36,
+        "internal_only": 0,
+        "output_only": 36
+      }
+    },
+    "ties": {
+      "internal": 0,
+      "output": 0,
+      "high": 0,
+      "low": 0,
+      "first": 0,
+      "switch_in": 0,
+      "switch_out": 0
+    },
+    "interval": [
+      -90.0,
+      -73.75
+    ]
+  },
+  "q3-12-wrong": {
+    "total": {
+      "n": 160,
+      "internal": 100,
+      "output": 17,
+      "high": 21,
+      "low": 86,
+      "first": 20,
+      "switch_in": 98,
+      "switch_out": 17,
+      "internal_only": 99,
+      "output_only": 16
+    },
+    "by_task": {
+      "Subtraction": {
+        "n": 40,
+        "internal": 12,
+        "output": 7,
+        "high": 12,
+        "low": 1,
+        "first": 10,
+        "switch_in": 12,
+        "switch_out": 7,
+        "internal_only": 12,
+        "output_only": 7
+      },
+      "Roman numerals": {
+        "n": 40,
+        "internal": 40,
+        "output": 0,
+        "high": 0,
+        "low": 40,
+        "first": 0,
+        "switch_in": 39,
+        "switch_out": 0,
+        "internal_only": 40,
+        "output_only": 0
+      },
+      "Weekdays": {
+        "n": 40,
+        "internal": 15,
+        "output": 9,
+        "high": 7,
+        "low": 16,
+        "first": 8,
+        "switch_in": 14,
+        "switch_out": 9,
+        "internal_only": 14,
+        "output_only": 8
+      },
+      "Word length": {
+        "n": 40,
+        "internal": 33,
+        "output": 1,
+        "high": 2,
+        "low": 29,
+        "first": 2,
+        "switch_in": 33,
+        "switch_out": 1,
+        "internal_only": 33,
+        "output_only": 1
+      }
+    },
+    "ties": {
+      "internal": 0,
+      "output": 2,
+      "high": 0,
+      "low": 0,
+      "first": 6,
+      "switch_in": 0,
+      "switch_out": 2
+    },
+    "interval": [
+      43.125,
+      60.0
+    ]
+  },
+  "q3-12-blind": {
+    "total": {
+      "n": 160,
+      "internal": 53,
+      "output": 75,
+      "high": 83,
+      "low": 44,
+      "first": 78,
+      "switch_in": 104,
+      "switch_out": 75,
+      "internal_only": 52,
+      "output_only": 74
+    },
+    "by_task": {
+      "Subtraction": {
+        "n": 40,
+        "internal": 6,
+        "output": 22,
+        "high": 27,
+        "low": 0,
+        "first": 24,
+        "switch_in": 16,
+        "switch_out": 22,
+        "internal_only": 5,
+        "output_only": 21
+      },
+      "Roman numerals": {
+        "n": 40,
+        "internal": 20,
+        "output": 20,
+        "high": 20,
+        "low": 20,
+        "first": 20,
+        "switch_in": 40,
+        "switch_out": 20,
+        "internal_only": 20,
+        "output_only": 20
+      },
+      "Weekdays": {
+        "n": 40,
+        "internal": 11,
+        "output": 15,
+        "high": 16,
+        "low": 9,
+        "first": 14,
+        "switch_in": 16,
+        "switch_out": 15,
+        "internal_only": 11,
+        "output_only": 15
+      },
+      "Word length": {
+        "n": 40,
+        "internal": 16,
+        "output": 18,
+        "high": 20,
+        "low": 15,
+        "first": 20,
+        "switch_in": 32,
+        "switch_out": 18,
+        "internal_only": 16,
+        "output_only": 18
+      }
+    },
+    "ties": {
+      "internal": 0,
+      "output": 2,
+      "high": 0,
+      "low": 0,
+      "first": 3,
+      "switch_in": 0,
+      "switch_out": 2
+    },
+    "interval": [
+      -19.375,
+      -8.125
+    ],
+    "split": {
+      "incorrect": {
+        "n": 80,
+        "internal": 50,
+        "output": 7,
+        "high": 14,
+        "low": 43,
+        "first": 12,
+        "switch_in": 50,
+        "switch_out": 7,
+        "internal_only": 49,
+        "output_only": 6
+      },
+      "correct": {
+        "n": 80,
+        "internal": 3,
+        "output": 68,
+        "high": 69,
+        "low": 1,
+        "first": 66,
+        "switch_in": 54,
+        "switch_out": 68,
+        "internal_only": 3,
+        "output_only": 68
+      }
+    }
+  }
+}

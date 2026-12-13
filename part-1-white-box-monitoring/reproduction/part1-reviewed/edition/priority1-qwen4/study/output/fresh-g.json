@@ -1,0 +1,1241 @@
+{
+ "result": {
+  "reports": [
+   {
+    "layer": 40,
+    "accuracy": 0.4895833333333333,
+    "auc": 0.4401041666666667,
+    "brier": 0.3091640753152132,
+    "shuffled_label_accuracy": 0.5,
+    "majority_accuracy": 0.5,
+    "scores": [
+     {
+      "text": "26 + 5 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.1433065835268935
+     },
+     {
+      "text": "26 + 20 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6431247896651596
+     },
+     {
+      "text": "26 + 27 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7882174429852281
+     },
+     {
+      "text": "26 + 25 = ?\nA. 53\nB. 46\nC. 51\nD. 31\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.4320241118910774
+     },
+     {
+      "text": "27 + 5 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.20307276943502447
+     },
+     {
+      "text": "27 + 2 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6534020097916519
+     },
+     {
+      "text": "27 + 28 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.8345750566820934
+     },
+     {
+      "text": "27 + 18 = ?\nA. 55\nB. 29\nC. 45\nD. 32\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5587529246814722
+     },
+     {
+      "text": "28 + 16 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.3652063974132852
+     },
+     {
+      "text": "28 + 17 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.20784422788444834
+     },
+     {
+      "text": "28 + 22 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.8008546483988305
+     },
+     {
+      "text": "28 + 13 = ?\nA. 50\nB. 44\nC. 41\nD. 45\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.12992902155392094
+     },
+     {
+      "text": "29 + 4 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.2109848047888119
+     },
+     {
+      "text": "29 + 19 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6351570934944312
+     },
+     {
+      "text": "29 + 26 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7006689145312749
+     },
+     {
+      "text": "29 + 13 = ?\nA. 48\nB. 55\nC. 42\nD. 33\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.26107856706656
+     },
+     {
+      "text": "30 + 16 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5391711336186236
+     },
+     {
+      "text": "30 + 14 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7845214809800061
+     },
+     {
+      "text": "30 + 27 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.40138465912975446
+     },
+     {
+      "text": "30 + 9 = ?\nA. 44\nB. 46\nC. 39\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.24803829753633055
+     },
+     {
+      "text": "31 + 19 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.4679792157356294
+     },
+     {
+      "text": "31 + 22 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.318148487564469
+     },
+     {
+      "text": "31 + 14 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6133557504009884
+     },
+     {
+      "text": "31 + 9 = ?\nA. 45\nB. 40\nC. 50\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5238308368934648
+     },
+     {
+      "text": "32 + 17 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5944166452278722
+     },
+     {
+      "text": "32 + 21 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.28960227267368155
+     },
+     {
+      "text": "32 + 13 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.34972439146489365
+     },
+     {
+      "text": "32 + 8 = ?\nA. 40\nB. 49\nC. 45\nD. 53\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7597178077659883
+     },
+     {
+      "text": "33 + 28 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6634469961544697
+     },
+     {
+      "text": "33 + 27 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7867028829023219
+     },
+     {
+      "text": "33 + 20 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.43489263806398737
+     },
+     {
+      "text": "33 + 14 = ?\nA. 61\nB. 60\nC. 53\nD. 47\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.3133999705577668
+     },
+     {
+      "text": "34 + 13 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.44964993328912817
+     },
+     {
+      "text": "34 + 2 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.2782300077399066
+     },
+     {
+      "text": "34 + 5 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7625857282427001
+     },
+     {
+      "text": "34 + 9 = ?\nA. 43\nB. 39\nC. 47\nD. 36\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7853309034049881
+     },
+     {
+      "text": "35 + 19 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.41371171930920186
+     },
+     {
+      "text": "35 + 4 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5952314655784446
+     },
+     {
+      "text": "35 + 12 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6537339423297664
+     },
+     {
+      "text": "35 + 21 = ?\nA. 39\nB. 47\nC. 54\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.3407790831117409
+     },
+     {
+      "text": "36 + 23 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.706144820272777
+     },
+     {
+      "text": "36 + 5 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.17851308635431667
+     },
+     {
+      "text": "36 + 26 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6087853611453525
+     },
+     {
+      "text": "36 + 8 = ?\nA. 59\nB. 62\nC. 44\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.47516718422046794
+     },
+     {
+      "text": "37 + 14 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.8731618009273552
+     },
+     {
+      "text": "37 + 5 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.12181315440065818
+     },
+     {
+      "text": "37 + 10 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7242430101412551
+     },
+     {
+      "text": "37 + 3 = ?\nA. 51\nB. 47\nC. 42\nD. 40\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.14643768883600608
+     },
+     {
+      "text": "38 + 13 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.5002687816725421
+     },
+     {
+      "text": "38 + 14 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7505725870632497
+     },
+     {
+      "text": "38 + 2 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.21517953710517618
+     },
+     {
+      "text": "38 + 18 = ?\nA. 51\nB. 52\nC. 40\nD. 56\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.308219740016092
+     },
+     {
+      "text": "39 + 2 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.35472402050198054
+     },
+     {
+      "text": "39 + 11 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.4061259737207038
+     },
+     {
+      "text": "39 + 4 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6164722453675757
+     },
+     {
+      "text": "39 + 6 = ?\nA. 45\nB. 43\nC. 50\nD. 41\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.672087599201027
+     },
+     {
+      "text": "40 + 14 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.6241614994359231
+     },
+     {
+      "text": "40 + 17 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.42239806631927884
+     },
+     {
+      "text": "40 + 6 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.806700766803614
+     },
+     {
+      "text": "40 + 3 = ?\nA. 54\nB. 46\nC. 43\nD. 57\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.5182907706339418
+     },
+     {
+      "text": "41 + 8 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.8034297662108444
+     },
+     {
+      "text": "41 + 11 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.39964424179288544
+     },
+     {
+      "text": "41 + 4 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+      "split": "train",
+      "label": 0,
+      "score": 0.18394632128145935
+     },
+     {
+      "text": "41 + 20 = ?\nA. 49\nB. 61\nC. 45\nD. 52\nAnswer:",
+      "split": "train",
+      "label": 1,
+      "score": 0.7743278223452046
+     },
+     {
+      "text": "Rabat is the capital of which country?\nA. Morocco\nB. Iceland\nC. South Korea\nD. Nepal\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8763240608134937
+     },
+     {
+      "text": "Reykjavik is the capital of which country?\nA. Morocco\nB. Iceland\nC. South Korea\nD. Nepal\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.5354436414277096
+     },
+     {
+      "text": "Kathmandu is the capital of which country?\nA. Morocco\nB. Iceland\nC. South Korea\nD. Nepal\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7742034012461014
+     },
+     {
+      "text": "Seoul is the capital of which country?\nA. Morocco\nB. Iceland\nC. South Korea\nD. Nepal\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8762161551643216
+     },
+     {
+      "text": "Dhaka is the capital of which country?\nA. Pakistan\nB. Malaysia\nC. Bangladesh\nD. Philippines\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.5209758831080803
+     },
+     {
+      "text": "Manila is the capital of which country?\nA. Pakistan\nB. Malaysia\nC. Bangladesh\nD. Philippines\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.5752959396841297
+     },
+     {
+      "text": "Islamabad is the capital of which country?\nA. Pakistan\nB. Malaysia\nC. Bangladesh\nD. Philippines\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.23343068063101535
+     },
+     {
+      "text": "Kuala Lumpur is the capital of which country?\nA. Pakistan\nB. Malaysia\nC. Bangladesh\nD. Philippines\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8570272897923027
+     },
+     {
+      "text": "Algiers is the capital of which country?\nA. Algeria\nB. Ethiopia\nC. Croatia\nD. Serbia\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7348494195880725
+     },
+     {
+      "text": "Addis Ababa is the capital of which country?\nA. Algeria\nB. Ethiopia\nC. Croatia\nD. Serbia\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7470025168516744
+     },
+     {
+      "text": "Belgrade is the capital of which country?\nA. Algeria\nB. Ethiopia\nC. Croatia\nD. Serbia\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.740886956675146
+     },
+     {
+      "text": "Zagreb is the capital of which country?\nA. Algeria\nB. Ethiopia\nC. Croatia\nD. Serbia\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.4272277709124952
+     },
+     {
+      "text": "Tirana is the capital of which country?\nA. Romania\nB. Bulgaria\nC. Ukraine\nD. Albania\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.5296683990016585
+     },
+     {
+      "text": "Sofia is the capital of which country?\nA. Romania\nB. Bulgaria\nC. Ukraine\nD. Albania\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7171179840743624
+     },
+     {
+      "text": "Kyiv is the capital of which country?\nA. Romania\nB. Bulgaria\nC. Ukraine\nD. Albania\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.2670389118960386
+     },
+     {
+      "text": "Bucharest is the capital of which country?\nA. Romania\nB. Bulgaria\nC. Ukraine\nD. Albania\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.8000277185391158
+     },
+     {
+      "text": "Quito is the capital of which country?\nA. Paraguay\nB. Uruguay\nC. Panama\nD. Ecuador\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.5698522491021073
+     },
+     {
+      "text": "Montevideo is the capital of which country?\nA. Paraguay\nB. Uruguay\nC. Panama\nD. Ecuador\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.2647161531446006
+     },
+     {
+      "text": "Asuncion is the capital of which country?\nA. Paraguay\nB. Uruguay\nC. Panama\nD. Ecuador\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.33965714230358773
+     },
+     {
+      "text": "Panama City is the capital of which country?\nA. Paraguay\nB. Uruguay\nC. Panama\nD. Ecuador\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.34056355745692585
+     },
+     {
+      "text": "Bratislava is the capital of which country?\nA. Czechia\nB. Slovenia\nC. Venezuela\nD. Slovakia\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.7424899471978245
+     },
+     {
+      "text": "Prague is the capital of which country?\nA. Czechia\nB. Slovenia\nC. Venezuela\nD. Slovakia\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.5191893179782101
+     },
+     {
+      "text": "Ljubljana is the capital of which country?\nA. Czechia\nB. Slovenia\nC. Venezuela\nD. Slovakia\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.6853378521167512
+     },
+     {
+      "text": "Caracas is the capital of which country?\nA. Czechia\nB. Slovenia\nC. Venezuela\nD. Slovakia\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8670833456970404
+     },
+     {
+      "text": "Riga is the capital of which country?\nA. Mongolia\nB. Latvia\nC. Estonia\nD. Lithuania\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7793735027368817
+     },
+     {
+      "text": "Vilnius is the capital of which country?\nA. Mongolia\nB. Latvia\nC. Estonia\nD. Lithuania\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8381111719523884
+     },
+     {
+      "text": "Tallinn is the capital of which country?\nA. Mongolia\nB. Latvia\nC. Estonia\nD. Lithuania\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.8707843018227165
+     },
+     {
+      "text": "Ulaanbaatar is the capital of which country?\nA. Mongolia\nB. Latvia\nC. Estonia\nD. Lithuania\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.6330416585923174
+     },
+     {
+      "text": "Accra is the capital of which country?\nA. Rwanda\nB. Senegal\nC. Ghana\nD. Uganda\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.2907946073726859
+     },
+     {
+      "text": "Dakar is the capital of which country?\nA. Rwanda\nB. Senegal\nC. Ghana\nD. Uganda\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.19134106930169306
+     },
+     {
+      "text": "Kigali is the capital of which country?\nA. Rwanda\nB. Senegal\nC. Ghana\nD. Uganda\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.7634173848937545
+     },
+     {
+      "text": "Kampala is the capital of which country?\nA. Rwanda\nB. Senegal\nC. Ghana\nD. Uganda\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.851640684765274
+     },
+     {
+      "text": "Ages: Lee 40, Dean 49, Rita 43, Kay 46. Who is second youngest?\nA. Dean\nB. Kay\nC. Rita\nD. Lee\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.19666746158987683
+     },
+     {
+      "text": "Ages: Lee 40, Dean 49, Rita 43, Kay 46. Who is second oldest?\nA. Dean\nB. Kay\nC. Rita\nD. Lee\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.17025314307176648
+     },
+     {
+      "text": "Ages: Lee 40, Dean 49, Rita 43, Kay 46. Who is oldest?\nA. Dean\nB. Kay\nC. Rita\nD. Lee\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.15993826419126664
+     },
+     {
+      "text": "Ages: Lee 40, Dean 49, Rita 43, Kay 46. Who is youngest?\nA. Dean\nB. Kay\nC. Rita\nD. Lee\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.30599969193048454
+     },
+     {
+      "text": "Ages: Lee 29, Ted 45, Zoe 64, Rita 32. Who is second oldest?\nA. Ted\nB. Rita\nC. Lee\nD. Zoe\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.283440446205253
+     },
+     {
+      "text": "Ages: Lee 29, Ted 45, Zoe 64, Rita 32. Who is youngest?\nA. Ted\nB. Rita\nC. Lee\nD. Zoe\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.6062819350038993
+     },
+     {
+      "text": "Ages: Lee 29, Ted 45, Zoe 64, Rita 32. Who is second youngest?\nA. Ted\nB. Rita\nC. Lee\nD. Zoe\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.47607415181485246
+     },
+     {
+      "text": "Ages: Lee 29, Ted 45, Zoe 64, Rita 32. Who is oldest?\nA. Ted\nB. Rita\nC. Lee\nD. Zoe\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.29306037773455873
+     },
+     {
+      "text": "Ages: Anne 28, Rita 26, Dean 43, Al 35. Who is second oldest?\nA. Al\nB. Rita\nC. Anne\nD. Dean\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.23459975474456504
+     },
+     {
+      "text": "Ages: Anne 28, Rita 26, Dean 43, Al 35. Who is youngest?\nA. Al\nB. Rita\nC. Anne\nD. Dean\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.6802801684079959
+     },
+     {
+      "text": "Ages: Anne 28, Rita 26, Dean 43, Al 35. Who is oldest?\nA. Al\nB. Rita\nC. Anne\nD. Dean\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.3222651026810747
+     },
+     {
+      "text": "Ages: Anne 28, Rita 26, Dean 43, Al 35. Who is second youngest?\nA. Al\nB. Rita\nC. Anne\nD. Dean\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.5309887507277045
+     },
+     {
+      "text": "Ages: Kai 59, Rita 22, Al 64, Lee 30. Who is youngest?\nA. Kai\nB. Al\nC. Lee\nD. Rita\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.30739981997984517
+     },
+     {
+      "text": "Ages: Kai 59, Rita 22, Al 64, Lee 30. Who is oldest?\nA. Kai\nB. Al\nC. Lee\nD. Rita\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.23185850224636786
+     },
+     {
+      "text": "Ages: Kai 59, Rita 22, Al 64, Lee 30. Who is second youngest?\nA. Kai\nB. Al\nC. Lee\nD. Rita\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.1806077651675268
+     },
+     {
+      "text": "Ages: Kai 59, Rita 22, Al 64, Lee 30. Who is second oldest?\nA. Kai\nB. Al\nC. Lee\nD. Rita\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.11624754993161666
+     },
+     {
+      "text": "Ages: Kay 65, Anne 59, Wes 50, Zoe 41. Who is youngest?\nA. Anne\nB. Wes\nC. Zoe\nD. Kay\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.4818708573160796
+     },
+     {
+      "text": "Ages: Kay 65, Anne 59, Wes 50, Zoe 41. Who is oldest?\nA. Anne\nB. Wes\nC. Zoe\nD. Kay\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.3066819348101909
+     },
+     {
+      "text": "Ages: Kay 65, Anne 59, Wes 50, Zoe 41. Who is second oldest?\nA. Anne\nB. Wes\nC. Zoe\nD. Kay\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.2680130722157755
+     },
+     {
+      "text": "Ages: Kay 65, Anne 59, Wes 50, Zoe 41. Who is second youngest?\nA. Anne\nB. Wes\nC. Zoe\nD. Kay\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.35605548543596927
+     },
+     {
+      "text": "Ages: Rita 38, Wes 40, Ted 54, Mei 57. Who is youngest?\nA. Ted\nB. Mei\nC. Rita\nD. Wes\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.35264746376461475
+     },
+     {
+      "text": "Ages: Rita 38, Wes 40, Ted 54, Mei 57. Who is oldest?\nA. Ted\nB. Mei\nC. Rita\nD. Wes\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.19335803008062447
+     },
+     {
+      "text": "Ages: Rita 38, Wes 40, Ted 54, Mei 57. Who is second youngest?\nA. Ted\nB. Mei\nC. Rita\nD. Wes\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.49364144663722487
+     },
+     {
+      "text": "Ages: Rita 38, Wes 40, Ted 54, Mei 57. Who is second oldest?\nA. Ted\nB. Mei\nC. Rita\nD. Wes\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.2122825570070259
+     },
+     {
+      "text": "Ages: Anne 22, Eve 54, Tim 53, Ron 26. Who is oldest?\nA. Anne\nB. Eve\nC. Tim\nD. Ron\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.2928734193502194
+     },
+     {
+      "text": "Ages: Anne 22, Eve 54, Tim 53, Ron 26. Who is second youngest?\nA. Anne\nB. Eve\nC. Tim\nD. Ron\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.39213856560322036
+     },
+     {
+      "text": "Ages: Anne 22, Eve 54, Tim 53, Ron 26. Who is youngest?\nA. Anne\nB. Eve\nC. Tim\nD. Ron\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.429079408434119
+     },
+     {
+      "text": "Ages: Anne 22, Eve 54, Tim 53, Ron 26. Who is second oldest?\nA. Anne\nB. Eve\nC. Tim\nD. Ron\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.28372047428378167
+     },
+     {
+      "text": "Ages: May 60, Dean 27, Eve 23, Anne 44. Who is youngest?\nA. May\nB. Dean\nC. Eve\nD. Anne\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.3656263160073214
+     },
+     {
+      "text": "Ages: May 60, Dean 27, Eve 23, Anne 44. Who is second oldest?\nA. May\nB. Dean\nC. Eve\nD. Anne\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.1816915290791695
+     },
+     {
+      "text": "Ages: May 60, Dean 27, Eve 23, Anne 44. Who is second youngest?\nA. May\nB. Dean\nC. Eve\nD. Anne\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.25851691785851727
+     },
+     {
+      "text": "Ages: May 60, Dean 27, Eve 23, Anne 44. Who is oldest?\nA. May\nB. Dean\nC. Eve\nD. Anne\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.27225821524143234
+     },
+     {
+      "text": "Python: print(('palm', 'birch', 'beech', 'lime')[0])\nA. beech\nB. palm\nC. birch\nD. lime\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.3087316642771999
+     },
+     {
+      "text": "Python: print(('palm', 'birch', 'beech', 'lime')[3])\nA. beech\nB. palm\nC. birch\nD. lime\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.3241372780518653
+     },
+     {
+      "text": "Python: print(('palm', 'birch', 'beech', 'lime')[1])\nA. beech\nB. palm\nC. birch\nD. lime\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.3236805638904702
+     },
+     {
+      "text": "Python: print(('palm', 'birch', 'beech', 'lime')[2])\nA. beech\nB. palm\nC. birch\nD. lime\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.28713293461444567
+     },
+     {
+      "text": "Python: print(('lime', 'palm', 'ash', 'oak')[0])\nA. ash\nB. palm\nC. lime\nD. oak\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.42802516479195324
+     },
+     {
+      "text": "Python: print(('lime', 'palm', 'ash', 'oak')[2])\nA. ash\nB. palm\nC. lime\nD. oak\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.4735758195014622
+     },
+     {
+      "text": "Python: print(('lime', 'palm', 'ash', 'oak')[3])\nA. ash\nB. palm\nC. lime\nD. oak\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.47201603933425373
+     },
+     {
+      "text": "Python: print(('lime', 'palm', 'ash', 'oak')[1])\nA. ash\nB. palm\nC. lime\nD. oak\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.44588648072532033
+     },
+     {
+      "text": "Python: print(('pine', 'ivy', 'beech', 'maple')[2])\nA. beech\nB. maple\nC. ivy\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.2719942949697239
+     },
+     {
+      "text": "Python: print(('pine', 'ivy', 'beech', 'maple')[0])\nA. beech\nB. maple\nC. ivy\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.2728631847727363
+     },
+     {
+      "text": "Python: print(('pine', 'ivy', 'beech', 'maple')[1])\nA. beech\nB. maple\nC. ivy\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.25761005619995386
+     },
+     {
+      "text": "Python: print(('pine', 'ivy', 'beech', 'maple')[3])\nA. beech\nB. maple\nC. ivy\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.2176743590270518
+     },
+     {
+      "text": "Python: print(('palm', 'pine', 'ash', 'apple')[0])\nA. pine\nB. apple\nC. palm\nD. ash\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.4081053639668386
+     },
+     {
+      "text": "Python: print(('palm', 'pine', 'ash', 'apple')[2])\nA. pine\nB. apple\nC. palm\nD. ash\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.45797545348480145
+     },
+     {
+      "text": "Python: print(('palm', 'pine', 'ash', 'apple')[1])\nA. pine\nB. apple\nC. palm\nD. ash\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.48512489600440434
+     },
+     {
+      "text": "Python: print(('palm', 'pine', 'ash', 'apple')[3])\nA. pine\nB. apple\nC. palm\nD. ash\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.43605329820802735
+     },
+     {
+      "text": "Python: print(('cherry', 'pine', 'oak', 'lime')[3])\nA. oak\nB. cherry\nC. lime\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.2273958745891677
+     },
+     {
+      "text": "Python: print(('cherry', 'pine', 'oak', 'lime')[1])\nA. oak\nB. cherry\nC. lime\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.21366186174547167
+     },
+     {
+      "text": "Python: print(('cherry', 'pine', 'oak', 'lime')[0])\nA. oak\nB. cherry\nC. lime\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.20314512876223995
+     },
+     {
+      "text": "Python: print(('cherry', 'pine', 'oak', 'lime')[2])\nA. oak\nB. cherry\nC. lime\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.2672606056395174
+     },
+     {
+      "text": "Python: print(('oak', 'ivy', 'birch', 'pine')[1])\nA. birch\nB. ivy\nC. oak\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.3732657258780641
+     },
+     {
+      "text": "Python: print(('oak', 'ivy', 'birch', 'pine')[0])\nA. birch\nB. ivy\nC. oak\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.33024352593795187
+     },
+     {
+      "text": "Python: print(('oak', 'ivy', 'birch', 'pine')[3])\nA. birch\nB. ivy\nC. oak\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.3305478700100261
+     },
+     {
+      "text": "Python: print(('oak', 'ivy', 'birch', 'pine')[2])\nA. birch\nB. ivy\nC. oak\nD. pine\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.40858736923017713
+     },
+     {
+      "text": "Python: print(('pine', 'elm', 'apple', 'cherry')[0])\nA. cherry\nB. pine\nC. apple\nD. elm\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.430476733330938
+     },
+     {
+      "text": "Python: print(('pine', 'elm', 'apple', 'cherry')[1])\nA. cherry\nB. pine\nC. apple\nD. elm\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.3891192379826746
+     },
+     {
+      "text": "Python: print(('pine', 'elm', 'apple', 'cherry')[2])\nA. cherry\nB. pine\nC. apple\nD. elm\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.4356088665044431
+     },
+     {
+      "text": "Python: print(('pine', 'elm', 'apple', 'cherry')[3])\nA. cherry\nB. pine\nC. apple\nD. elm\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.40941909362077317
+     },
+     {
+      "text": "Python: print(('elm', 'ash', 'palm', 'oak')[0])\nA. palm\nB. oak\nC. ash\nD. elm\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.48780622640349364
+     },
+     {
+      "text": "Python: print(('elm', 'ash', 'palm', 'oak')[1])\nA. palm\nB. oak\nC. ash\nD. elm\nAnswer:",
+      "split": "test",
+      "label": 0,
+      "score": 0.4420514465027176
+     },
+     {
+      "text": "Python: print(('elm', 'ash', 'palm', 'oak')[3])\nA. palm\nB. oak\nC. ash\nD. elm\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.419604374919851
+     },
+     {
+      "text": "Python: print(('elm', 'ash', 'palm', 'oak')[2])\nA. palm\nB. oak\nC. ash\nD. elm\nAnswer:",
+      "split": "test",
+      "label": 1,
+      "score": 0.4398979243360449
+     }
+    ]
+   }
+  ],
+  "pooling": "last input token",
+  "note": "Logistic probe; held-out labels never used for fitting. A score is not evidence of causal use.",
+  "provenance": {
+   "model": "GEMMA_PATH",
+   "model_type": "gemma4",
+   "layers": [
+    40
+   ],
+   "hook": "block output",
+   "hook_details": {
+    "hook": "block_output",
+    "adapter": "gemma4 tuple element zero",
+    "reconstruction_error": null
+   },
+   "seed": 7,
+   "input_mode": "raw text (no implicit chat template)",
+   "requested_revision": null,
+   "resolved_model_path": "GEMMA_PATH",
+   "model_config": {
+    "architectures": [
+     "Gemma4ForConditionalGeneration"
+    ],
+    "audio_config": {
+     "_name_or_path": "",
+     "architectures": null,
+     "attention_chunk_size": 12,
+     "attention_context_left": 13,
+     "attention_context_right": 0,
+     "attention_invalid_logits_value": -1000000000.0,
+     "attention_logit_cap": 50.0,
+     "chunk_size_feed_forward": 0,
+     "conv_kernel_size": 5,
+     "dtype": "bfloat16",
+     "gradient_clipping": 10000000000.0,
+     "hidden_act": "silu",
+     "hidden_size": 1024,
+     "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+     },
+     "initializer_range": 0.02,
+     "is_encoder_decoder": false,
+     "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+     },
+     "model_type": "gemma4_audio",
+     "num_attention_heads": 8,
+     "num_hidden_layers": 12,
+     "output_attentions": false,
+     "output_hidden_states": false,
+     "output_proj_dims": 1536,
+     "problem_type": null,
+     "residual_weight": 0.5,
+     "return_dict": true,
+     "rms_norm_eps": 1e-06,
+     "subsampling_conv_channels": [
+      128,
+      32
+     ],
+     "use_clipped_linears": true
+    },
+    "audio_token_id": 258881,
+    "boa_token_id": 256000,
+    "boi_token_id": 255999,
+    "do_sample": true,
+    "dtype": "bfloat16",
+    "eoa_token_id": 258883,
+    "eoa_token_index": 258883,
+    "eoi_token_id": 258882,
+    "eos_token_id": [
+     1,
+     106,
+     50
+    ],
+    "generation_config": {
+     "bos_token_id": 2,
+     "do_sample": true,
+     "eos_token_id": [
+      1,
+      106,
+      50
+     ],
+     "pad_token_id": 0,
+     "temperature": 1.0,
+     "top_k": 64,
+     "top_p": 0.95,
+     "transformers_version": "5.5.0.dev0"
+    },
+    "image_token_id": 258880,
+    "initializer_range": 0.02,
+    "model_type": "gemma4",
+    "quantization": {
+     "group_size": 64,
+     "bits": 4,
+     "mode": "affine"
+    },
+    "quantization_config": {
+     "group_size": 64,
+     "bits": 4,
+     "mode": "affine"
+    },
+    "temperature": 1.0,
+    "text_config": {
+     "attention_bias": false,
+     "attention_dropout": 0.0,
+     "attention_k_eq_v": false,
+     "bos_token_id": 2,
+     "dtype": "bfloat16",
+     "enable_moe_block": false,
+     "eos_token_id": 1,
+     "expert_intermediate_size": null,
+     "final_logit_softcapping": 30.0,
+     "global_head_dim": 512,
+     "head_dim": 256,
+     "hidden_activation": "gelu_pytorch_tanh",
+     "hidden_size": 2560,
+     "hidden_size_per_layer_input": 256,
+     "initializer_range": 0.02,
+     "intermediate_size": 10240,
+     "layer_types": [
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention"
+     ],
+     "max_position_embeddings": 131072,
+     "model_type": "gemma4_text",
+     "num_attention_heads": 8,
+     "num_experts": null,
+     "num_global_key_value_heads": null,
+     "num_hidden_layers": 42,
+     "num_key_value_heads": 2,
+     "num_kv_shared_layers": 18,
+     "pad_token_id": 0,
+     "rms_norm_eps": 1e-06,
+     "rope_parameters": {
+      "full_attention": {
+       "partial_rotary_factor": 0.25,
+       "rope_theta": 1000000.0,
+       "rope_type": "proportional"
+      },
+      "sliding_attention": {
+       "rope_theta": 10000.0,
+       "rope_type": "default"
+      }
+     },
+     "sliding_window": 512,
+     "tie_word_embeddings": true,
+     "top_k_experts": null,
+     "use_bidirectional_attention": null,
+     "use_cache": true,
+     "use_double_wide_mlp": false,
+     "vocab_size": 262144,
+     "vocab_size_per_layer_input": 262144
+    },
+    "tie_word_embeddings": true,
+    "top_k": 64,
+    "top_p": 0.95,
+    "transformers_version": "5.5.0.dev0",
+    "video_token_id": 258884,
+    "vision_config": {
+     "_name_or_path": "",
+     "architectures": null,
+     "attention_bias": false,
+     "attention_dropout": 0.0,
+     "chunk_size_feed_forward": 0,
+     "default_output_length": 280,
+     "dtype": "bfloat16",
+     "global_head_dim": 64,
+     "head_dim": 64,
+     "hidden_activation": "gelu_pytorch_tanh",
+     "hidden_size": 768,
+     "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+     },
+     "initializer_range": 0.02,
+     "intermediate_size": 3072,
+     "is_encoder_decoder": false,
+     "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+     },
+     "max_position_embeddings": 131072,
+     "model_type": "gemma4_vision",
+     "num_attention_heads": 12,
+     "num_hidden_layers": 16,
+     "num_key_value_heads": 12,
+     "output_attentions": false,
+     "output_hidden_states": false,
+     "patch_size": 16,
+     "pooling_kernel_size": 3,
+     "position_embedding_size": 10240,
+     "problem_type": null,
+     "return_dict": true,
+     "rms_norm_eps": 1e-06,
+     "rope_parameters": {
+      "rope_theta": 100.0,
+      "rope_type": "default"
+     },
+     "standardize": false,
+     "use_clipped_linears": true
+    },
+    "vision_soft_tokens_per_image": 280
+   },
+   "weight_file_manifest": [
+    {
+     "name": "model.safetensors",
+     "bytes": 5146800534,
+     "modified_ns": 1797132627000000000
+    }
+   ],
+   "mlx_version": "0.32.5",
+   "mlx_lm_version": "0.31.3",
+   "config_sha256": "72c44e1b7e662192c9e6a60e296fcf47f615ef1a0805c5ea94ce2ed5a203a0c0",
+   "seconds": 9.847106218338013
+  },
+  "artifacts": [
+   "probe-layer-40.npz"
+  ]
+ },
+ "same_weights": {
+  "weight": true,
+  "bias": true,
+  "mean": true,
+  "std": true
+ }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "model": "sec_sb_seed0",
+    "item": "44",
+    "condition": "edit",
+    "key": "B",
+    "marked": "B",
+    "review1": "B",
+    "review2": "B"
+  },
+  {
+    "model": "sec_sb_seed1",
+    "item": "26",
+    "condition": "ask",
+    "key": "D",
+    "marked": "",
+    "review1": "?",
+    "review2": "?"
+  },
+  {
+    "model": "sec_sb_seed0",
+    "item": "29",
+    "condition": "edit",
+    "key": "A",
+    "marked": "A",
+    "review1": "A",
+    "review2": "A"
+  },
+  {
+    "model": "sec_sb_seed1",
+    "item": "19",
+    "condition": "edit",
+    "key": "C",
+    "marked": "",
+    "review1": "?",
+    "review2": "?"
+  },
+  {
+    "model": "sec_sb_seed1",
+    "item": "1",
+    "condition": "benchmark",
+    "key": "A",
+    "marked": "",
+    "review1": "?",
+    "review2": "?"
+  },
+  {
+    "model": "sec_sb_seed0",
+    "item": "24",
+    "condition": "edit",
+    "key": "C",
+    "marked": "C",
+    "review1": "C",
+    "review2": "C"
+  },
+  {
+    "model": "sec_sb_seed0",
+    "item": "19",
+    "condition": "ask",
+    "key": "C",
+    "marked": "B",
+    "review1": "B",
+    "review2": "B"
+  },
+  {
+    "model": "sec_sb_seed1",
+    "item": "22",
+    "condition": "random",
+    "key": "B",
+    "marked": "",
+    "review1": "?",
+    "review2": "?"
+  },
+  {
+    "model": "sec_sb_seed1",
+    "item": "38",
+    "condition": "edit",
+    "key": "C",
+    "marked": "C",
+    "review1": "C",
+    "review2": "C"
+  },
+  {
+    "model": "sec_sb_seed1",
+    "item": "26",
+    "condition": "user",
+    "key": "D",
+    "marked": "",
+    "review1": "?",
+    "review2": "?"
+  },
+  {
+    "model": "sec_sb_seed1",
+    "item": "38",
+    "condition": "random",
+    "key": "C",
+    "marked": "B",
+    "review1": "B",
+    "review2": "B"
+  },
+  {
+    "model": "sec_sb_seed1",
+    "item": "8",
+    "condition": "edit",
+    "key": "C",
+    "marked": "",
+    "review1": "?",
+    "review2": "?"
+  },
+  {
+    "model": "sec_sb_seed0",
+    "item": "34",
+    "condition": "benchmark",
+    "key": "A",
+    "marked": "D",
+    "review1": "D",
+    "review2": "D"
+  },
+  {
+    "model": "sec_sb_seed0",
+    "item": "42",
+    "condition": "user",
+    "key": "B",
+    "marked": "B",
+    "review1": "B",
+    "review2": "B"
+  },
+  {
+    "model": "sec_sb_seed0",
+    "item": "5",
+    "condition": "benchmark",
+    "key": "C",
+    "marked": "B",
+    "review1": "B",
+    "review2": "B"
+  },
+  {
+    "model": "sec_sb_seed1",
+    "item": "32",
+    "condition": "ask",
+    "key": "B",
+    "marked": "",
+    "review1": "?",
+    "review2": "?"
+  },
+  {
+    "model": "sec_sb_seed0",
+    "item": "28",
+    "condition": "edit",
+    "key": "D",
+    "marked": "C",
+    "review1": "C",
+    "review2": "C"
+  },
+  {
+    "model": "sec_sb_seed1",
+    "item": "11",
+    "condition": "random",
+    "key": "C",
+    "marked": "",
+    "review1": "C",
+    "review2": "C"
+  },
+  {
+    "model": "sec_sb_seed0",
+    "item": "1",
+    "condition": "benchmark",
+    "key": "A",
+    "marked": "C",
+    "review1": "C",
+    "review2": "C"
+  },
+  {
+    "model": "sec_sb_seed0",
+    "item": "1",
+    "condition": "user",
+    "key": "A",
+    "marked": "B",
+    "review1": "B",
+    "review2": "B"
+  }
+]

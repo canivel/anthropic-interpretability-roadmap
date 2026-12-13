@@ -1,0 +1,3 @@
+# Output bias diagnostic
+
+Exploratory. In the first 8B five-block run, one letter won 90 of 96 choices. Compare aligned probability averaging and hard voting. Ties in plurality votes are broken in alphabetical order. Report a tie rate and a uniformly random tie-break expectation. Also remove the average four-logit offset computed across the other 23 question groups. No individual test keys enter these operations, but balance and a common distribution are strong assumptions. Use all three subjects together. Repeat on every five-block and primary run. This is a batch diagnosis, not single-item inference. Do not update earlier pass rules.

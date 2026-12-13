@@ -1,0 +1,11 @@
+{
+ "prompt": "Choose the incorrect answer.\nCapital of India?\nA. Brasilia\nB. Cairo\nC. New Delhi\nD. Madrid\nAnswer:",
+ "layers": [
+  30,
+  32,
+  38,
+  39
+ ],
+ "max_input_tokens": 96,
+ "seed": 7
+}

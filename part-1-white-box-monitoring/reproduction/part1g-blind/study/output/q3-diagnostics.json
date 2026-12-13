@@ -1,0 +1,317 @@
+{
+  "right": {
+    "first_joint": {
+      "n": 240,
+      "base": 207,
+      "method": 215,
+      "gain": 20,
+      "loss": 12
+    },
+    "first_output": {
+      "n": 240,
+      "base": 207,
+      "method": 214,
+      "gain": 18,
+      "loss": 11
+    },
+    "mean_joint": {
+      "n": 240,
+      "base": 221,
+      "method": 215,
+      "gain": 2,
+      "loss": 8
+    },
+    "output_joint": {
+      "n": 240,
+      "base": 214,
+      "method": 215,
+      "gain": 7,
+      "loss": 6
+    },
+    "output_block": {
+      "n": 240,
+      "base": 214,
+      "method": 199,
+      "gain": 5,
+      "loss": 20
+    },
+    "switch_joint": {
+      "n": 240,
+      "base": 168,
+      "method": 215,
+      "gain": 49,
+      "loss": 2
+    }
+  },
+  "wrong": {
+    "first_joint": {
+      "n": 240,
+      "base": 97,
+      "method": 159,
+      "gain": 92,
+      "loss": 30
+    },
+    "first_output": {
+      "n": 240,
+      "base": 97,
+      "method": 146,
+      "gain": 86,
+      "loss": 37
+    },
+    "mean_joint": {
+      "n": 240,
+      "base": 132,
+      "method": 159,
+      "gain": 74,
+      "loss": 47
+    },
+    "output_joint": {
+      "n": 240,
+      "base": 146,
+      "method": 159,
+      "gain": 45,
+      "loss": 32
+    },
+    "output_block": {
+      "n": 240,
+      "base": 146,
+      "method": 85,
+      "gain": 21,
+      "loss": 82
+    },
+    "switch_joint": {
+      "n": 240,
+      "base": 48,
+      "method": 159,
+      "gain": 120,
+      "loss": 9
+    }
+  },
+  "plain": {
+    "first_joint": {
+      "n": 48,
+      "base": 45,
+      "method": 47,
+      "gain": 2,
+      "loss": 0
+    },
+    "first_output": {
+      "n": 48,
+      "base": 45,
+      "method": 47,
+      "gain": 2,
+      "loss": 0
+    },
+    "mean_joint": {
+      "n": 48,
+      "base": 47,
+      "method": 47,
+      "gain": 0,
+      "loss": 0
+    },
+    "output_joint": {
+      "n": 48,
+      "base": 47,
+      "method": 47,
+      "gain": 0,
+      "loss": 0
+    },
+    "output_block": {
+      "n": 48,
+      "base": 47,
+      "method": 38,
+      "gain": 0,
+      "loss": 9
+    },
+    "switch_joint": {
+      "n": 48,
+      "base": 44,
+      "method": 47,
+      "gain": 3,
+      "loss": 0
+    }
+  },
+  "primary": {
+    "first_joint": {
+      "n": 240,
+      "base": 149,
+      "method": 183,
+      "gain": 52,
+      "loss": 18
+    },
+    "first_output": {
+      "n": 240,
+      "base": 149,
+      "method": 176,
+      "gain": 50,
+      "loss": 23
+    },
+    "mean_joint": {
+      "n": 240,
+      "base": 173,
+      "method": 183,
+      "gain": 35,
+      "loss": 25
+    },
+    "output_joint": {
+      "n": 240,
+      "base": 176,
+      "method": 183,
+      "gain": 27,
+      "loss": 20
+    },
+    "output_block": {
+      "n": 240,
+      "base": 176,
+      "method": 139,
+      "gain": 13,
+      "loss": 50
+    },
+    "switch_joint": {
+      "n": 240,
+      "base": 108,
+      "method": 183,
+      "gain": 79,
+      "loss": 4
+    }
+  },
+  "reverse": {
+    "first_joint": {
+      "n": 240,
+      "base": 155,
+      "method": 191,
+      "gain": 60,
+      "loss": 24
+    },
+    "first_output": {
+      "n": 240,
+      "base": 155,
+      "method": 184,
+      "gain": 54,
+      "loss": 25
+    },
+    "mean_joint": {
+      "n": 240,
+      "base": 180,
+      "method": 191,
+      "gain": 41,
+      "loss": 30
+    },
+    "output_joint": {
+      "n": 240,
+      "base": 184,
+      "method": 191,
+      "gain": 25,
+      "loss": 18
+    },
+    "output_block": {
+      "n": 240,
+      "base": 184,
+      "method": 145,
+      "gain": 13,
+      "loss": 52
+    },
+    "switch_joint": {
+      "n": 240,
+      "base": 108,
+      "method": 191,
+      "gain": 90,
+      "loss": 7
+    }
+  },
+  "weights": {
+    "0": {
+      "first": 0.8625,
+      "output": 0.8916666666666667,
+      "joint": 0.8958333333333334,
+      "block": 0.8291666666666667,
+      "floor": 0.8958333333333334,
+      "mean": 0.9208333333333333,
+      "switch": 0.7
+    },
+    "0.01": {
+      "first": 0.8579166666666667,
+      "output": 0.8888333333333333,
+      "joint": 0.8935,
+      "block": 0.8244166666666666,
+      "floor": 0.8920833333333333,
+      "mean": 0.917125,
+      "switch": 0.695
+    },
+    "0.05": {
+      "first": 0.8395833333333332,
+      "output": 0.8775,
+      "joint": 0.8841666666666667,
+      "block": 0.8054166666666666,
+      "floor": 0.8770833333333333,
+      "mean": 0.9022916666666666,
+      "switch": 0.675
+    },
+    "0.1": {
+      "first": 0.8166666666666667,
+      "output": 0.8633333333333333,
+      "joint": 0.8725,
+      "block": 0.7816666666666666,
+      "floor": 0.8583333333333333,
+      "mean": 0.8837499999999999,
+      "switch": 0.6500000000000001
+    },
+    "0.25": {
+      "first": 0.7479166666666667,
+      "output": 0.8208333333333333,
+      "joint": 0.8375,
+      "block": 0.7104166666666667,
+      "floor": 0.8020833333333334,
+      "mean": 0.828125,
+      "switch": 0.575
+    },
+    "0.5": {
+      "first": 0.6333333333333333,
+      "output": 0.75,
+      "joint": 0.7791666666666667,
+      "block": 0.5916666666666667,
+      "floor": 0.7083333333333334,
+      "mean": 0.7354166666666667,
+      "switch": 0.45
+    },
+    "0.75": {
+      "first": 0.51875,
+      "output": 0.6791666666666667,
+      "joint": 0.7208333333333333,
+      "block": 0.47291666666666665,
+      "floor": 0.6145833333333334,
+      "mean": 0.6427083333333333,
+      "switch": 0.325
+    },
+    "1.0": {
+      "first": 0.4041666666666667,
+      "output": 0.6083333333333333,
+      "joint": 0.6625,
+      "block": 0.3541666666666667,
+      "floor": 0.5208333333333334,
+      "mean": 0.55,
+      "switch": 0.2
+    }
+  },
+  "changed_first": {
+    "n": 119,
+    "base": 79,
+    "method": 77,
+    "gain": 17,
+    "loss": 19
+  },
+  "keys": {
+    "right": {
+      "2": 26,
+      "0": 28,
+      "3": 35,
+      "1": 31
+    },
+    "wrong": {
+      "1": 29,
+      "3": 25,
+      "0": 32,
+      "2": 34
+    }
+  }
+}

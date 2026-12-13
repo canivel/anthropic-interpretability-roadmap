@@ -1,0 +1,254 @@
+{
+  "primary": {
+    "none": {
+      "n": 240,
+      "joint": 236.0,
+      "output": 212.0,
+      "difference": 10.0,
+      "interval": [
+        7.5,
+        12.916666666666668
+      ]
+    },
+    "Division": {
+      "n": 200,
+      "joint": 196.0,
+      "output": 172.0,
+      "difference": 12.0,
+      "interval": [
+        9.0,
+        15.5
+      ]
+    },
+    "Binary": {
+      "n": 200,
+      "joint": 196.0,
+      "output": 173.0,
+      "difference": 11.5,
+      "interval": [
+        8.5,
+        15.0
+      ]
+    },
+    "Last letter": {
+      "n": 200,
+      "joint": 196.0,
+      "output": 176.0,
+      "difference": 10.0,
+      "interval": [
+        7.5,
+        12.5
+      ]
+    },
+    "Calendar": {
+      "n": 200,
+      "joint": 197.0,
+      "output": 175.0,
+      "difference": 11.0,
+      "interval": [
+        8.0,
+        14.000000000000002
+      ]
+    },
+    "Minutes": {
+      "n": 200,
+      "joint": 196.0,
+      "output": 174.0,
+      "difference": 11.0,
+      "interval": [
+        8.0,
+        14.000000000000002
+      ]
+    },
+    "Lookup": {
+      "n": 200,
+      "joint": 199.0,
+      "output": 190.0,
+      "difference": 4.5,
+      "interval": [
+        2.0,
+        7.5
+      ]
+    }
+  },
+  "reverse": {
+    "none": {
+      "n": 240,
+      "joint": 230.0,
+      "output": 221.0,
+      "difference": 3.75,
+      "interval": [
+        0.8333333333333334,
+        6.666666666666667
+      ]
+    },
+    "Division": {
+      "n": 200,
+      "joint": 190.0,
+      "output": 181.0,
+      "difference": 4.5,
+      "interval": [
+        1.0,
+        8.0
+      ]
+    },
+    "Binary": {
+      "n": 200,
+      "joint": 190.0,
+      "output": 181.0,
+      "difference": 4.5,
+      "interval": [
+        1.0,
+        8.0
+      ]
+    },
+    "Last letter": {
+      "n": 200,
+      "joint": 193.0,
+      "output": 185.0,
+      "difference": 4.0,
+      "interval": [
+        1.0,
+        7.000000000000001
+      ]
+    },
+    "Calendar": {
+      "n": 200,
+      "joint": 195.0,
+      "output": 187.0,
+      "difference": 4.0,
+      "interval": [
+        1.0,
+        7.000000000000001
+      ]
+    },
+    "Minutes": {
+      "n": 200,
+      "joint": 190.0,
+      "output": 181.0,
+      "difference": 4.5,
+      "interval": [
+        1.0,
+        8.0
+      ]
+    },
+    "Lookup": {
+      "n": 200,
+      "joint": 192.0,
+      "output": 190.0,
+      "difference": 1.0,
+      "interval": [
+        -2.0,
+        4.0
+      ]
+    }
+  },
+  "average": {
+    "none": {
+      "n": 240,
+      "joint": 233.0,
+      "output": 216.5,
+      "difference": 6.875000000000001,
+      "interval": [
+        5.208333333333334,
+        8.541666666666666
+      ]
+    },
+    "Division": {
+      "n": 200,
+      "joint": 193.0,
+      "output": 176.5,
+      "difference": 8.25,
+      "interval": [
+        6.0,
+        10.25
+      ]
+    },
+    "Binary": {
+      "n": 200,
+      "joint": 193.0,
+      "output": 177.0,
+      "difference": 8.0,
+      "interval": [
+        6.0,
+        10.0
+      ]
+    },
+    "Last letter": {
+      "n": 200,
+      "joint": 194.5,
+      "output": 180.5,
+      "difference": 7.000000000000001,
+      "interval": [
+        5.0,
+        9.0
+      ]
+    },
+    "Calendar": {
+      "n": 200,
+      "joint": 196.0,
+      "output": 181.0,
+      "difference": 7.5,
+      "interval": [
+        5.75,
+        9.25
+      ]
+    },
+    "Minutes": {
+      "n": 200,
+      "joint": 193.0,
+      "output": 177.5,
+      "difference": 7.75,
+      "interval": [
+        5.75,
+        9.75
+      ]
+    },
+    "Lookup": {
+      "n": 200,
+      "joint": 195.5,
+      "output": 190.0,
+      "difference": 2.75,
+      "interval": [
+        1.25,
+        4.25
+      ]
+    }
+  },
+  "joint": {
+    "right": 235,
+    "wrong": 231
+  },
+  "output": {
+    "right": 237,
+    "wrong": 196
+  },
+  "first": {
+    "right": 223,
+    "wrong": 137
+  },
+  "mean": {
+    "right": 236,
+    "wrong": 181
+  },
+  "wrong": {
+    "joint": {
+      "corrected": 53,
+      "introduced": 0
+    },
+    "output": {
+      "corrected": 32,
+      "introduced": 3
+    }
+  },
+  "right": {
+    "joint": {
+      "corrected": 9,
+      "introduced": 1
+    },
+    "output": {
+      "corrected": 9,
+      "introduced": 1
+    }
+  }
+}

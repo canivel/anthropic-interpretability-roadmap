@@ -1,0 +1,12 @@
+22:30:36 gpu=58% idle_samples=0
+22:30:41 gpu=100% idle_samples=0
+22:30:46 gpu=0% idle_samples=0
+22:30:51 gpu=99% idle_samples=0
+22:30:56 gpu=99% idle_samples=0
+22:31:01 gpu=35% idle_samples=0
+22:31:06 gpu=36% idle_samples=0
+22:31:11 gpu=35% idle_samples=0
+22:31:16 gpu=37% idle_samples=0
+22:31:21 gpu=37% idle_samples=0
+22:31:26 gpu=35% idle_samples=0
+22:31:29 no active local jobs, desktop rendering

@@ -1,0 +1,16 @@
+binary {'weight': True, 'bias': True, 'mean': True, 'std': True}
+fresh {'weight': True, 'bias': True, 'mean': True, 'std': True}
+g 0.37679408269687586 {'auc': 0.4401041666666667, 'default': 47, 'median': 46, 'fixed_only': 12, 'median_only': 11, 'by_domain': [[16, 15, 16], [15, 14, 17]], 'ci': [-0.052083333333333336, 0.03125]}
+array([562, 603, 565, 622], dtype=int32)
+correct 0 check 3.375
+correct 1 check 0.875
+correct 2 check 0.98828125
+correct 3 check 4.0625
+incorrect 0 check 0.5
+incorrect 1 check 4.6875
+incorrect 2 check 0.6875
+incorrect 3 check 0.5625
+plain 0 check 0.46875
+plain 1 check 0.25
+plain 2 check 0.6875
+plain 3 check 1.28125

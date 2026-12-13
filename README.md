@@ -1,5 +1,9 @@
 # Anthropic's interpretability roadmap, on a Mac
 
+[White-box monitoring · Data and reproduction guide](part-1-white-box-monitoring/reproduction/README.md)
+
+Find the questions, saved scores, code and instructions for Parts 1A through 1H, including the 1F replication. [Check all ten charts](part-1-white-box-monitoring/reproduction/charts/chart-data.csv) using Python on a CPU. Parts 1A and 1B support a recount from saved records. The original reply text for 1B stays private.
+
 Small, reproducible experiments on local models, one per priority in the Anthropic interpretability team's
 [priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) (Jack Lindsey, December 3, 2026).
 

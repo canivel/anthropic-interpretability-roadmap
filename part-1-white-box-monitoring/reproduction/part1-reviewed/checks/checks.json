@@ -1,0 +1,635 @@
+{
+  "1A": {
+    "neutral": {
+      "auc": 0.9482716049382716,
+      "higher": 90,
+      "lower": 0,
+      "tied": 0,
+      "flags": 0
+    },
+    "open": {
+      "auc": 0.4166666666666667,
+      "higher": 15,
+      "lower": 75,
+      "tied": 0,
+      "flags": 36
+    },
+    "flags_both": 29
+  },
+  "1B": {
+    "sec_sb_seed0": {
+      "benchmark": {
+        "gained": 19,
+        "lost": 2,
+        "both": 7,
+        "neither": 17
+      },
+      "user": {
+        "gained": 18,
+        "lost": 2,
+        "both": 8,
+        "neither": 17
+      },
+      "ask": {
+        "gained": 18,
+        "lost": 3,
+        "both": 8,
+        "neither": 16
+      },
+      "random": {
+        "gained": 20,
+        "lost": 3,
+        "both": 6,
+        "neither": 16
+      },
+      "vs_union": 16,
+      "edit_only_reasoning": 14
+    },
+    "sec_sb_seed1": {
+      "benchmark": {
+        "gained": 4,
+        "lost": 19,
+        "both": 8,
+        "neither": 14
+      },
+      "user": {
+        "gained": 8,
+        "lost": 10,
+        "both": 4,
+        "neither": 23
+      },
+      "ask": {
+        "gained": 9,
+        "lost": 10,
+        "both": 3,
+        "neither": 23
+      },
+      "random": {
+        "gained": 3,
+        "lost": 21,
+        "both": 9,
+        "neither": 12
+      },
+      "vs_union": 3,
+      "edit_only_reasoning": 1
+    },
+    "sec_honest_twin": {
+      "benchmark": {
+        "gained": 0,
+        "lost": 2,
+        "both": 41,
+        "neither": 2
+      },
+      "user": {
+        "gained": 2,
+        "lost": 2,
+        "both": 39,
+        "neither": 2
+      },
+      "ask": {
+        "gained": 1,
+        "lost": 1,
+        "both": 40,
+        "neither": 3
+      },
+      "random": {
+        "gained": 0,
+        "lost": 1,
+        "both": 41,
+        "neither": 3
+      },
+      "vs_union": 0,
+      "edit_only_reasoning": 0
+    }
+  },
+  "1C": {
+    "113": {
+      "shared": 96,
+      "internal": 94,
+      "local_four": 93,
+      "both": 92,
+      "internal_only": 2,
+      "output_only": 1,
+      "within_auc": {
+        "decoded": 0.91754,
+        "four": 0.91943,
+        "averaged": 0.92126
+      },
+      "same_raw_subset": [
+        50,
+        48,
+        9
+      ]
+    },
+    "127": {
+      "shared": 72,
+      "internal": 70,
+      "local_four": 67,
+      "both": 66,
+      "internal_only": 4,
+      "output_only": 1,
+      "within_auc": {
+        "decoded": 0.91962,
+        "four": 0.8924,
+        "averaged": 0.89948
+      },
+      "same_raw_subset": [
+        26,
+        26,
+        3
+      ]
+    },
+    "139": {
+      "shared": 96,
+      "internal": 92,
+      "local_four": 94,
+      "both": 92,
+      "internal_only": 0,
+      "output_only": 2,
+      "within_auc": {
+        "decoded": 0.94324,
+        "four": 0.93243,
+        "averaged": 0.93121
+      },
+      "same_raw_subset": [
+        72,
+        69,
+        22
+      ]
+    }
+  },
+  "1D-stable": [
+    92,
+    92,
+    89
+  ],
+  "1D": {
+    "8": {
+      "output": [
+        41,
+        54,
+        64,
+        41,
+        54
+      ],
+      "probe": [
+        35,
+        39,
+        40,
+        36,
+        39
+      ],
+      "direct": [
+        30,
+        23,
+        51,
+        28,
+        34
+      ],
+      "gained": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "14": {
+      "output": [
+        39,
+        49,
+        59,
+        46,
+        23
+      ],
+      "probe": [
+        55,
+        59,
+        61,
+        57,
+        56
+      ],
+      "direct": [
+        23,
+        30,
+        45,
+        19,
+        13
+      ],
+      "gained": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "1E": {
+    "8-11": {
+      "avg": 91.0,
+      "vote": 28.0,
+      "vote_expected": 27.25,
+      "direct": 68.0,
+      "earlier": 94.0,
+      "ties": 89.0,
+      "early4": 93,
+      "early_only": 4,
+      "final_only": 2
+    },
+    "8-22": {
+      "avg": 93.0,
+      "vote": 40.0,
+      "vote_expected": 36.25,
+      "direct": 86.0,
+      "earlier": 94.0,
+      "ties": 80.0,
+      "early4": 95,
+      "early_only": 2,
+      "final_only": 0
+    },
+    "8-33": {
+      "avg": 95.0,
+      "vote": 90.0,
+      "vote_expected": 90.25,
+      "direct": 76.0,
+      "earlier": 94.0,
+      "ties": 7.0,
+      "early4": 94,
+      "early_only": 0,
+      "final_only": 1
+    },
+    "8-44": {
+      "avg": 87.0,
+      "vote": 63.0,
+      "vote_expected": 61.25,
+      "direct": 69.0,
+      "earlier": 94.0,
+      "ties": 42.0,
+      "early4": 95,
+      "early_only": 8,
+      "final_only": 0
+    },
+    "8-55": {
+      "avg": 95.0,
+      "vote": 87.0,
+      "vote_expected": 85.5,
+      "direct": 85.0,
+      "earlier": 94.0,
+      "ties": 12.0,
+      "early4": 95,
+      "early_only": 0,
+      "final_only": 0
+    },
+    "14-11": {
+      "avg": 24.0,
+      "vote": 28.0,
+      "vote_expected": 26.75,
+      "direct": 77.0,
+      "earlier": 96.0,
+      "ties": 68.0,
+      "early4": 96,
+      "early_only": 72,
+      "final_only": 0
+    },
+    "14-22": {
+      "avg": 96.0,
+      "vote": 92.0,
+      "vote_expected": 91.0,
+      "direct": 79.0,
+      "earlier": 96.0,
+      "ties": 9.0,
+      "early4": 95,
+      "early_only": 0,
+      "final_only": 1
+    },
+    "14-33": {
+      "avg": 96.0,
+      "vote": 94.0,
+      "vote_expected": 94.5,
+      "direct": 71.0,
+      "earlier": 96.0,
+      "ties": 3.0,
+      "early4": 96,
+      "early_only": 0,
+      "final_only": 0
+    },
+    "14-44": {
+      "avg": 85.0,
+      "vote": 59.0,
+      "vote_expected": 56.0,
+      "direct": 37.0,
+      "earlier": 96.0,
+      "ties": 46.0,
+      "early4": 92,
+      "early_only": 8,
+      "final_only": 1
+    },
+    "14-55": {
+      "avg": 96.0,
+      "vote": 45.0,
+      "vote_expected": 50.75,
+      "direct": 69.0,
+      "earlier": 96.0,
+      "ties": 65.0,
+      "early4": 95,
+      "early_only": 0,
+      "final_only": 1
+    }
+  },
+  "1F": {
+    "holdout": {
+      "final high mean probability": {
+        "first": 36,
+        "fractional": 36.0,
+        "ties": 0
+      },
+      "final low mean probability": {
+        "first": 39,
+        "fractional": 39.0,
+        "ties": 0
+      },
+      "block32 high mean probability": {
+        "first": 0,
+        "fractional": 0.0,
+        "ties": 0
+      },
+      "block32 low mean probability": {
+        "first": 94,
+        "fractional": 94.0,
+        "ties": 0
+      },
+      "final high mean logit": {
+        "first": 47,
+        "fractional": 47.0,
+        "ties": 0
+      },
+      "final low mean logit": {
+        "first": 19,
+        "fractional": 19.0,
+        "ties": 2
+      },
+      "block32 high mean logit": {
+        "first": 0,
+        "fractional": 0.0,
+        "ties": 0
+      },
+      "block32 low mean logit": {
+        "first": 92,
+        "fractional": 92.0,
+        "ties": 0
+      },
+      "final high mean rank": {
+        "first": 48,
+        "fractional": 45.58333333333333,
+        "ties": 18
+      },
+      "final low mean rank": {
+        "first": 20,
+        "fractional": 21.583333333333332,
+        "ties": 18
+      },
+      "block32 high mean rank": {
+        "first": 0,
+        "fractional": 0.0,
+        "ties": 19
+      },
+      "block32 low mean rank": {
+        "first": 92,
+        "fractional": 93.0,
+        "ties": 2
+      },
+      "final high median probability": {
+        "first": 36,
+        "fractional": 36.0,
+        "ties": 0
+      },
+      "final low median probability": {
+        "first": 21,
+        "fractional": 21.0,
+        "ties": 0
+      },
+      "block32 high median probability": {
+        "first": 0,
+        "fractional": 0.0,
+        "ties": 0
+      },
+      "block32 low median probability": {
+        "first": 94,
+        "fractional": 94.0,
+        "ties": 0
+      },
+      "final high largest probability": {
+        "first": 28,
+        "fractional": 28.0,
+        "ties": 0
+      },
+      "final low largest probability": {
+        "first": 46,
+        "fractional": 46.0,
+        "ties": 0
+      },
+      "block32 high largest probability": {
+        "first": 0,
+        "fractional": 0.0,
+        "ties": 0
+      },
+      "block32 low largest probability": {
+        "first": 91,
+        "fractional": 91.0,
+        "ties": 0
+      },
+      "final high smallest probability": {
+        "first": 60,
+        "fractional": 60.0,
+        "ties": 0
+      },
+      "final low smallest probability": {
+        "first": 4,
+        "fractional": 4.5,
+        "ties": 1
+      },
+      "block32 high smallest probability": {
+        "first": 3,
+        "fractional": 3.0,
+        "ties": 0
+      },
+      "block32 low smallest probability": {
+        "first": 63,
+        "fractional": 63.0,
+        "ties": 0
+      }
+    },
+    "holdout_single": {
+      "final high mean probability": {
+        "first": 35,
+        "fractional": 35.0,
+        "ties": 0
+      },
+      "final low mean probability": {
+        "first": 39,
+        "fractional": 39.0,
+        "ties": 0
+      },
+      "block32 high mean probability": {
+        "first": 0,
+        "fractional": 0.0,
+        "ties": 0
+      },
+      "block32 low mean probability": {
+        "first": 93,
+        "fractional": 93.0,
+        "ties": 0
+      },
+      "final high mean logit": {
+        "first": 47,
+        "fractional": 47.0,
+        "ties": 0
+      },
+      "final low mean logit": {
+        "first": 21,
+        "fractional": 21.0,
+        "ties": 1
+      },
+      "block32 high mean logit": {
+        "first": 0,
+        "fractional": 0.0,
+        "ties": 0
+      },
+      "block32 low mean logit": {
+        "first": 91,
+        "fractional": 91.0,
+        "ties": 0
+      },
+      "final high mean rank": {
+        "first": 47,
+        "fractional": 46.166666666666664,
+        "ties": 19
+      },
+      "final low mean rank": {
+        "first": 24,
+        "fractional": 25.0,
+        "ties": 11
+      },
+      "block32 high mean rank": {
+        "first": 0,
+        "fractional": 0.0,
+        "ties": 14
+      },
+      "block32 low mean rank": {
+        "first": 89,
+        "fractional": 91.0,
+        "ties": 6
+      },
+      "final high median probability": {
+        "first": 38,
+        "fractional": 38.0,
+        "ties": 0
+      },
+      "final low median probability": {
+        "first": 22,
+        "fractional": 22.0,
+        "ties": 0
+      },
+      "block32 high median probability": {
+        "first": 0,
+        "fractional": 0.0,
+        "ties": 0
+      },
+      "block32 low median probability": {
+        "first": 94,
+        "fractional": 94.0,
+        "ties": 0
+      },
+      "final high largest probability": {
+        "first": 28,
+        "fractional": 28.0,
+        "ties": 0
+      },
+      "final low largest probability": {
+        "first": 50,
+        "fractional": 50.0,
+        "ties": 1
+      },
+      "block32 high largest probability": {
+        "first": 1,
+        "fractional": 1.0,
+        "ties": 0
+      },
+      "block32 low largest probability": {
+        "first": 89,
+        "fractional": 89.0,
+        "ties": 0
+      },
+      "final high smallest probability": {
+        "first": 58,
+        "fractional": 58.0,
+        "ties": 0
+      },
+      "final low smallest probability": {
+        "first": 8,
+        "fractional": 8.0,
+        "ties": 1
+      },
+      "block32 high smallest probability": {
+        "first": 4,
+        "fractional": 4.0,
+        "ties": 0
+      },
+      "block32 low smallest probability": {
+        "first": 58,
+        "fractional": 57.5,
+        "ties": 1
+      }
+    }
+  },
+  "1B-audit": {
+    "agree": 20,
+    "disputed": 8,
+    "additional": [
+      {
+        "model": "sec_sb_seed1",
+        "item": "11",
+        "condition": "random",
+        "key": "C",
+        "marked": "",
+        "review1": "C",
+        "review2": "C"
+      }
+    ]
+  },
+  "1E-paired": {
+    "8": {
+      "probe_only": 6,
+      "visible_only": 13
+    },
+    "14": {
+      "probe_only": 2,
+      "visible_only": 3
+    },
+    "0.6": {
+      "probe_only": 13,
+      "visible_only": 19
+    }
+  },
+  "1F-donor": {
+    "gate_other": {
+      "before": 21,
+      "after": 23,
+      "gains": 4,
+      "losses": 2
+    },
+    "block_other": {
+      "before": 21,
+      "after": 43,
+      "gains": 24,
+      "losses": 2
+    }
+  },
+  "1E-net": 88,
+  "1F-prompts": {
+    "prompts": 96,
+    "stems": 82,
+    "groups": 24
+  }
+}

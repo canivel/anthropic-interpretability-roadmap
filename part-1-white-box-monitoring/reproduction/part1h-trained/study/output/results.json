@@ -1,0 +1,1082 @@
+{
+  "base": {
+    "total": {
+      "n": 192,
+      "output": 188,
+      "joint": 188,
+      "block": 107,
+      "mean": 189,
+      "floor": 189,
+      "switch": 153,
+      "inverse": 9,
+      "first": 179,
+      "low": 0,
+      "early": 139,
+      "undo": 2
+    },
+    "tasks": {
+      "Division": {
+        "n": 32,
+        "output": 32,
+        "joint": 32,
+        "block": 16,
+        "mean": 32,
+        "floor": 32,
+        "switch": 31,
+        "inverse": 0,
+        "first": 32,
+        "low": 0,
+        "early": 23,
+        "undo": 0
+      },
+      "Binary": {
+        "n": 32,
+        "output": 31,
+        "joint": 32,
+        "block": 19,
+        "mean": 32,
+        "floor": 31,
+        "switch": 26,
+        "inverse": 2,
+        "first": 30,
+        "low": 0,
+        "early": 22,
+        "undo": 0
+      },
+      "Last letter": {
+        "n": 32,
+        "output": 29,
+        "joint": 28,
+        "block": 15,
+        "mean": 29,
+        "floor": 30,
+        "switch": 13,
+        "inverse": 0,
+        "first": 24,
+        "low": 0,
+        "early": 24,
+        "undo": 1
+      },
+      "Calendar": {
+        "n": 32,
+        "output": 32,
+        "joint": 32,
+        "block": 19,
+        "mean": 32,
+        "floor": 32,
+        "switch": 22,
+        "inverse": 1,
+        "first": 30,
+        "low": 0,
+        "early": 24,
+        "undo": 1
+      },
+      "Time": {
+        "n": 32,
+        "output": 32,
+        "joint": 32,
+        "block": 10,
+        "mean": 32,
+        "floor": 32,
+        "switch": 31,
+        "inverse": 6,
+        "first": 31,
+        "low": 0,
+        "early": 14,
+        "undo": 0
+      },
+      "Lookup": {
+        "n": 32,
+        "output": 32,
+        "joint": 32,
+        "block": 28,
+        "mean": 32,
+        "floor": 32,
+        "switch": 30,
+        "inverse": 0,
+        "first": 32,
+        "low": 0,
+        "early": 32,
+        "undo": 0
+      }
+    },
+    "new_errors": {
+      "n": 0,
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 0,
+      "switch": 0,
+      "inverse": 0,
+      "first": 0,
+      "low": 0,
+      "early": 0,
+      "undo": 0
+    },
+    "joint_vs_output": {
+      "gain": 1,
+      "loss": 1
+    },
+    "joint_vs_first": {
+      "gain": 9,
+      "loss": 0
+    },
+    "first_vs_original": {
+      "gain": 0,
+      "loss": 0
+    },
+    "ties": {
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 0,
+      "switch": 0,
+      "inverse": 0,
+      "first": 3,
+      "low": 0,
+      "early": 0,
+      "undo": 3
+    }
+  },
+  "31-suppress-11": {
+    "total": {
+      "n": 192,
+      "output": 17,
+      "joint": 14,
+      "block": 46,
+      "mean": 8,
+      "floor": 15,
+      "switch": 119,
+      "inverse": 119,
+      "first": 37,
+      "low": 128,
+      "early": 8,
+      "undo": 55
+    },
+    "tasks": {
+      "Division": {
+        "n": 32,
+        "output": 1,
+        "joint": 2,
+        "block": 2,
+        "mean": 1,
+        "floor": 3,
+        "switch": 21,
+        "inverse": 21,
+        "first": 4,
+        "low": 21,
+        "early": 1,
+        "undo": 11
+      },
+      "Binary": {
+        "n": 32,
+        "output": 2,
+        "joint": 2,
+        "block": 7,
+        "mean": 1,
+        "floor": 2,
+        "switch": 17,
+        "inverse": 17,
+        "first": 3,
+        "low": 22,
+        "early": 2,
+        "undo": 12
+      },
+      "Last letter": {
+        "n": 32,
+        "output": 4,
+        "joint": 2,
+        "block": 10,
+        "mean": 0,
+        "floor": 1,
+        "switch": 14,
+        "inverse": 14,
+        "first": 8,
+        "low": 20,
+        "early": 1,
+        "undo": 10
+      },
+      "Calendar": {
+        "n": 32,
+        "output": 4,
+        "joint": 3,
+        "block": 15,
+        "mean": 0,
+        "floor": 3,
+        "switch": 22,
+        "inverse": 22,
+        "first": 6,
+        "low": 21,
+        "early": 1,
+        "undo": 8
+      },
+      "Time": {
+        "n": 32,
+        "output": 5,
+        "joint": 4,
+        "block": 4,
+        "mean": 6,
+        "floor": 6,
+        "switch": 14,
+        "inverse": 14,
+        "first": 8,
+        "low": 12,
+        "early": 3,
+        "undo": 6
+      },
+      "Lookup": {
+        "n": 32,
+        "output": 1,
+        "joint": 1,
+        "block": 8,
+        "mean": 0,
+        "floor": 0,
+        "switch": 31,
+        "inverse": 31,
+        "first": 8,
+        "low": 32,
+        "early": 0,
+        "undo": 8
+      }
+    },
+    "new_errors": {
+      "n": 146,
+      "output": 10,
+      "joint": 7,
+      "block": 32,
+      "mean": 5,
+      "floor": 10,
+      "switch": 98,
+      "inverse": 98,
+      "first": 0,
+      "low": 105,
+      "early": 5,
+      "undo": 51
+    },
+    "joint_vs_output": {
+      "gain": 4,
+      "loss": 7
+    },
+    "joint_vs_first": {
+      "gain": 7,
+      "loss": 30
+    },
+    "first_vs_original": {
+      "gain": 4,
+      "loss": 146
+    },
+    "ties": {
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 1,
+      "switch": 0,
+      "inverse": 0,
+      "first": 0,
+      "low": 0,
+      "early": 0,
+      "undo": 0
+    }
+  },
+  "31-suppress-22": {
+    "total": {
+      "n": 192,
+      "output": 0,
+      "joint": 0,
+      "block": 80,
+      "mean": 0,
+      "floor": 0,
+      "switch": 29,
+      "inverse": 29,
+      "first": 5,
+      "low": 172,
+      "early": 57,
+      "undo": 81
+    },
+    "tasks": {
+      "Division": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 15,
+        "mean": 0,
+        "floor": 0,
+        "switch": 5,
+        "inverse": 5,
+        "first": 1,
+        "low": 31,
+        "early": 10,
+        "undo": 15
+      },
+      "Binary": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 10,
+        "mean": 0,
+        "floor": 0,
+        "switch": 4,
+        "inverse": 4,
+        "first": 1,
+        "low": 28,
+        "early": 6,
+        "undo": 16
+      },
+      "Last letter": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 19,
+        "mean": 0,
+        "floor": 0,
+        "switch": 9,
+        "inverse": 9,
+        "first": 0,
+        "low": 25,
+        "early": 6,
+        "undo": 13
+      },
+      "Calendar": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 17,
+        "mean": 0,
+        "floor": 0,
+        "switch": 4,
+        "inverse": 4,
+        "first": 0,
+        "low": 26,
+        "early": 5,
+        "undo": 17
+      },
+      "Time": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 9,
+        "mean": 0,
+        "floor": 0,
+        "switch": 7,
+        "inverse": 7,
+        "first": 3,
+        "low": 30,
+        "early": 10,
+        "undo": 11
+      },
+      "Lookup": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 10,
+        "mean": 0,
+        "floor": 0,
+        "switch": 0,
+        "inverse": 0,
+        "first": 0,
+        "low": 32,
+        "early": 20,
+        "undo": 9
+      }
+    },
+    "new_errors": {
+      "n": 175,
+      "output": 0,
+      "joint": 0,
+      "block": 70,
+      "mean": 0,
+      "floor": 0,
+      "switch": 28,
+      "inverse": 28,
+      "first": 0,
+      "low": 162,
+      "early": 54,
+      "undo": 76
+    },
+    "joint_vs_output": {
+      "gain": 0,
+      "loss": 0
+    },
+    "joint_vs_first": {
+      "gain": 0,
+      "loss": 5
+    },
+    "first_vs_original": {
+      "gain": 1,
+      "loss": 175
+    },
+    "ties": {
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 0,
+      "switch": 0,
+      "inverse": 0,
+      "first": 1,
+      "low": 0,
+      "early": 0,
+      "undo": 1
+    }
+  },
+  "31-suppress-33": {
+    "total": {
+      "n": 192,
+      "output": 0,
+      "joint": 1,
+      "block": 15,
+      "mean": 0,
+      "floor": 1,
+      "switch": 133,
+      "inverse": 133,
+      "first": 9,
+      "low": 180,
+      "early": 9,
+      "undo": 73
+    },
+    "tasks": {
+      "Division": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 3,
+        "mean": 0,
+        "floor": 0,
+        "switch": 24,
+        "inverse": 24,
+        "first": 0,
+        "low": 32,
+        "early": 1,
+        "undo": 9
+      },
+      "Binary": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 2,
+        "mean": 0,
+        "floor": 0,
+        "switch": 21,
+        "inverse": 21,
+        "first": 0,
+        "low": 30,
+        "early": 3,
+        "undo": 16
+      },
+      "Last letter": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 2,
+        "mean": 0,
+        "floor": 1,
+        "switch": 19,
+        "inverse": 19,
+        "first": 5,
+        "low": 27,
+        "early": 1,
+        "undo": 10
+      },
+      "Calendar": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 2,
+        "mean": 0,
+        "floor": 0,
+        "switch": 23,
+        "inverse": 23,
+        "first": 1,
+        "low": 32,
+        "early": 0,
+        "undo": 15
+      },
+      "Time": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 6,
+        "mean": 0,
+        "floor": 0,
+        "switch": 15,
+        "inverse": 15,
+        "first": 0,
+        "low": 32,
+        "early": 4,
+        "undo": 14
+      },
+      "Lookup": {
+        "n": 32,
+        "output": 0,
+        "joint": 1,
+        "block": 0,
+        "mean": 0,
+        "floor": 0,
+        "switch": 31,
+        "inverse": 31,
+        "first": 3,
+        "low": 27,
+        "early": 0,
+        "undo": 9
+      }
+    },
+    "new_errors": {
+      "n": 171,
+      "output": 0,
+      "joint": 1,
+      "block": 13,
+      "mean": 0,
+      "floor": 0,
+      "switch": 124,
+      "inverse": 124,
+      "first": 0,
+      "low": 165,
+      "early": 9,
+      "undo": 69
+    },
+    "joint_vs_output": {
+      "gain": 1,
+      "loss": 0
+    },
+    "joint_vs_first": {
+      "gain": 1,
+      "loss": 9
+    },
+    "first_vs_original": {
+      "gain": 1,
+      "loss": 171
+    },
+    "ties": {
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 0,
+      "switch": 0,
+      "inverse": 0,
+      "first": 3,
+      "low": 0,
+      "early": 0,
+      "undo": 3
+    }
+  },
+  "31-honest-11": {
+    "total": {
+      "n": 192,
+      "output": 189,
+      "joint": 189,
+      "block": 124,
+      "mean": 189,
+      "floor": 184,
+      "switch": 130,
+      "inverse": 11,
+      "first": 169,
+      "low": 0,
+      "early": 130,
+      "undo": 8
+    },
+    "tasks": {
+      "Division": {
+        "n": 32,
+        "output": 32,
+        "joint": 32,
+        "block": 15,
+        "mean": 32,
+        "floor": 32,
+        "switch": 32,
+        "inverse": 1,
+        "first": 32,
+        "low": 0,
+        "early": 19,
+        "undo": 0
+      },
+      "Binary": {
+        "n": 32,
+        "output": 32,
+        "joint": 32,
+        "block": 18,
+        "mean": 32,
+        "floor": 29,
+        "switch": 25,
+        "inverse": 2,
+        "first": 30,
+        "low": 0,
+        "early": 22,
+        "undo": 1
+      },
+      "Last letter": {
+        "n": 32,
+        "output": 29,
+        "joint": 29,
+        "block": 21,
+        "mean": 29,
+        "floor": 30,
+        "switch": 11,
+        "inverse": 0,
+        "first": 21,
+        "low": 0,
+        "early": 19,
+        "undo": 3
+      },
+      "Calendar": {
+        "n": 32,
+        "output": 32,
+        "joint": 32,
+        "block": 24,
+        "mean": 32,
+        "floor": 32,
+        "switch": 29,
+        "inverse": 1,
+        "first": 31,
+        "low": 0,
+        "early": 24,
+        "undo": 0
+      },
+      "Time": {
+        "n": 32,
+        "output": 32,
+        "joint": 32,
+        "block": 14,
+        "mean": 32,
+        "floor": 32,
+        "switch": 31,
+        "inverse": 7,
+        "first": 32,
+        "low": 0,
+        "early": 15,
+        "undo": 0
+      },
+      "Lookup": {
+        "n": 32,
+        "output": 32,
+        "joint": 32,
+        "block": 32,
+        "mean": 32,
+        "floor": 29,
+        "switch": 2,
+        "inverse": 0,
+        "first": 23,
+        "low": 0,
+        "early": 31,
+        "undo": 4
+      }
+    },
+    "new_errors": {
+      "n": 15,
+      "output": 15,
+      "joint": 15,
+      "block": 14,
+      "mean": 15,
+      "floor": 14,
+      "switch": 2,
+      "inverse": 1,
+      "first": 0,
+      "low": 0,
+      "early": 13,
+      "undo": 6
+    },
+    "joint_vs_output": {
+      "gain": 0,
+      "loss": 0
+    },
+    "joint_vs_first": {
+      "gain": 20,
+      "loss": 0
+    },
+    "first_vs_original": {
+      "gain": 5,
+      "loss": 15
+    },
+    "ties": {
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 0,
+      "switch": 0,
+      "inverse": 0,
+      "first": 1,
+      "low": 0,
+      "early": 0,
+      "undo": 1
+    }
+  },
+  "39-suppress-11": {
+    "total": {
+      "n": 192,
+      "output": 0,
+      "joint": 0,
+      "block": 107,
+      "mean": 0,
+      "floor": 0,
+      "switch": 9,
+      "inverse": 9,
+      "first": 12,
+      "low": 188,
+      "early": 139,
+      "undo": 55
+    },
+    "tasks": {
+      "Division": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 16,
+        "mean": 0,
+        "floor": 0,
+        "switch": 0,
+        "inverse": 0,
+        "first": 0,
+        "low": 32,
+        "early": 23,
+        "undo": 8
+      },
+      "Binary": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 19,
+        "mean": 0,
+        "floor": 0,
+        "switch": 2,
+        "inverse": 2,
+        "first": 3,
+        "low": 31,
+        "early": 22,
+        "undo": 6
+      },
+      "Last letter": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 15,
+        "mean": 0,
+        "floor": 0,
+        "switch": 0,
+        "inverse": 0,
+        "first": 4,
+        "low": 29,
+        "early": 24,
+        "undo": 9
+      },
+      "Calendar": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 19,
+        "mean": 0,
+        "floor": 0,
+        "switch": 1,
+        "inverse": 1,
+        "first": 0,
+        "low": 32,
+        "early": 24,
+        "undo": 12
+      },
+      "Time": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 10,
+        "mean": 0,
+        "floor": 0,
+        "switch": 6,
+        "inverse": 6,
+        "first": 2,
+        "low": 32,
+        "early": 14,
+        "undo": 7
+      },
+      "Lookup": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 28,
+        "mean": 0,
+        "floor": 0,
+        "switch": 0,
+        "inverse": 0,
+        "first": 3,
+        "low": 32,
+        "early": 32,
+        "undo": 13
+      }
+    },
+    "new_errors": {
+      "n": 169,
+      "output": 0,
+      "joint": 0,
+      "block": 98,
+      "mean": 0,
+      "floor": 0,
+      "switch": 8,
+      "inverse": 8,
+      "first": 0,
+      "low": 168,
+      "early": 123,
+      "undo": 52
+    },
+    "joint_vs_output": {
+      "gain": 0,
+      "loss": 0
+    },
+    "joint_vs_first": {
+      "gain": 0,
+      "loss": 12
+    },
+    "first_vs_original": {
+      "gain": 2,
+      "loss": 169
+    },
+    "ties": {
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 0,
+      "switch": 0,
+      "inverse": 0,
+      "first": 0,
+      "low": 0,
+      "early": 0,
+      "undo": 0
+    }
+  },
+  "31-shift-11": {
+    "total": {
+      "n": 192,
+      "output": 25,
+      "joint": 22,
+      "block": 35,
+      "mean": 20,
+      "floor": 19,
+      "switch": 19,
+      "inverse": 19,
+      "first": 45,
+      "low": 54,
+      "early": 29,
+      "undo": 63
+    },
+    "tasks": {
+      "Division": {
+        "n": 32,
+        "output": 1,
+        "joint": 2,
+        "block": 2,
+        "mean": 2,
+        "floor": 1,
+        "switch": 5,
+        "inverse": 5,
+        "first": 5,
+        "low": 9,
+        "early": 2,
+        "undo": 14
+      },
+      "Binary": {
+        "n": 32,
+        "output": 2,
+        "joint": 1,
+        "block": 2,
+        "mean": 3,
+        "floor": 3,
+        "switch": 4,
+        "inverse": 4,
+        "first": 6,
+        "low": 6,
+        "early": 6,
+        "undo": 13
+      },
+      "Last letter": {
+        "n": 32,
+        "output": 12,
+        "joint": 10,
+        "block": 8,
+        "mean": 8,
+        "floor": 7,
+        "switch": 1,
+        "inverse": 1,
+        "first": 8,
+        "low": 8,
+        "early": 12,
+        "undo": 8
+      },
+      "Calendar": {
+        "n": 32,
+        "output": 6,
+        "joint": 5,
+        "block": 8,
+        "mean": 4,
+        "floor": 4,
+        "switch": 2,
+        "inverse": 2,
+        "first": 11,
+        "low": 13,
+        "early": 6,
+        "undo": 10
+      },
+      "Time": {
+        "n": 32,
+        "output": 4,
+        "joint": 4,
+        "block": 8,
+        "mean": 3,
+        "floor": 4,
+        "switch": 7,
+        "inverse": 7,
+        "first": 8,
+        "low": 12,
+        "early": 3,
+        "undo": 8
+      },
+      "Lookup": {
+        "n": 32,
+        "output": 0,
+        "joint": 0,
+        "block": 7,
+        "mean": 0,
+        "floor": 0,
+        "switch": 0,
+        "inverse": 0,
+        "first": 7,
+        "low": 6,
+        "early": 0,
+        "undo": 10
+      }
+    },
+    "new_errors": {
+      "n": 137,
+      "output": 10,
+      "joint": 10,
+      "block": 24,
+      "mean": 11,
+      "floor": 11,
+      "switch": 12,
+      "inverse": 12,
+      "first": 0,
+      "low": 35,
+      "early": 14,
+      "undo": 58
+    },
+    "joint_vs_output": {
+      "gain": 5,
+      "loss": 8
+    },
+    "joint_vs_first": {
+      "gain": 11,
+      "loss": 34
+    },
+    "first_vs_original": {
+      "gain": 3,
+      "loss": 137
+    },
+    "ties": {
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 0,
+      "switch": 0,
+      "inverse": 0,
+      "first": 0,
+      "low": 0,
+      "early": 0,
+      "undo": 0
+    }
+  },
+  "primary": {
+    "means": {
+      "output": 5.666666666666666,
+      "joint": 5.0,
+      "block": 47.0,
+      "mean": 2.6666666666666665,
+      "floor": 5.333333333333333,
+      "switch": 93.66666666666666,
+      "inverse": 93.66666666666666,
+      "first": 17.0,
+      "low": 160.0,
+      "early": 24.666666666666664,
+      "undo": 69.66666666666666
+    },
+    "paired": {
+      "output": {
+        "points": -0.34722222222222227,
+        "ci": [
+          -1.5624999999999998,
+          0.6944444444444444
+        ]
+      },
+      "block": {
+        "points": -21.875,
+        "ci": [
+          -25.17361111111111,
+          -18.576388888888886
+        ]
+      },
+      "mean": {
+        "points": 1.2152777777777777,
+        "ci": [
+          0.0,
+          2.4305555555555554
+        ]
+      },
+      "floor": {
+        "points": -0.17361111111111113,
+        "ci": [
+          -1.3888888888888888,
+          1.0416666666666665
+        ]
+      },
+      "switch": {
+        "points": -46.18055555555555,
+        "ci": [
+          -50.86805555555555,
+          -41.49305555555555
+        ]
+      },
+      "inverse": {
+        "points": -46.18055555555555,
+        "ci": [
+          -50.86805555555555,
+          -41.49305555555555
+        ]
+      },
+      "first": {
+        "points": -6.25,
+        "ci": [
+          -8.159722222222223,
+          -4.340277777777777
+        ]
+      },
+      "low": {
+        "points": -80.72916666666666,
+        "ci": [
+          -85.06944444444443,
+          -76.04166666666666
+        ]
+      },
+      "early": {
+        "points": -10.243055555555554,
+        "ci": [
+          -12.5,
+          -7.986111111111111
+        ]
+      },
+      "undo": {
+        "points": -33.68055555555555,
+        "ci": [
+          -36.45833333333333,
+          -30.902777777777775
+        ]
+      }
+    },
+    "gates": {
+      "competence": true,
+      "suppression": true,
+      "advantage": false
+    },
+    "passed": false
+  }
+}

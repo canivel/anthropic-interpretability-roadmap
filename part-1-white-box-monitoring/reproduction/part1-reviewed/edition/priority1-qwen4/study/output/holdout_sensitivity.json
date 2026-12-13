@@ -1,0 +1,24 @@
+{
+ "batched": {
+  "correct_instruction": 95,
+  "final": 36,
+  "early_low": 94,
+  "early_low_by_task": [
+   30,
+   32,
+   32
+  ],
+  "ties": 0
+ },
+ "single": {
+  "correct_instruction": 95,
+  "final": 35,
+  "early_low": 93,
+  "early_low_by_task": [
+   29,
+   32,
+   32
+  ],
+  "ties": 0
+ }
+}

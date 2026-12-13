@@ -1,0 +1,379 @@
+{
+  "primary": {
+    "total": {
+      "n": 240,
+      "output": 212,
+      "joint": 236,
+      "block": 175,
+      "mean": 209,
+      "floor": 210,
+      "switch": 196,
+      "inverse": 93,
+      "first": 175,
+      "gained": 25,
+      "lost": 1
+    },
+    "tasks": {
+      "Division": {
+        "n": 40,
+        "output": 40,
+        "joint": 40,
+        "block": 34,
+        "mean": 40,
+        "floor": 40,
+        "switch": 39,
+        "inverse": 18,
+        "first": 36,
+        "gained": 0,
+        "lost": 0
+      },
+      "Binary": {
+        "n": 40,
+        "output": 39,
+        "joint": 40,
+        "block": 30,
+        "mean": 40,
+        "floor": 40,
+        "switch": 32,
+        "inverse": 11,
+        "first": 35,
+        "gained": 1,
+        "lost": 0
+      },
+      "Last letter": {
+        "n": 40,
+        "output": 36,
+        "joint": 40,
+        "block": 35,
+        "mean": 29,
+        "floor": 31,
+        "switch": 30,
+        "inverse": 18,
+        "first": 21,
+        "gained": 4,
+        "lost": 0
+      },
+      "Calendar": {
+        "n": 40,
+        "output": 37,
+        "joint": 39,
+        "block": 23,
+        "mean": 38,
+        "floor": 39,
+        "switch": 25,
+        "inverse": 14,
+        "first": 23,
+        "gained": 3,
+        "lost": 1
+      },
+      "Minutes": {
+        "n": 40,
+        "output": 38,
+        "joint": 40,
+        "block": 19,
+        "mean": 39,
+        "floor": 39,
+        "switch": 32,
+        "inverse": 12,
+        "first": 38,
+        "gained": 2,
+        "lost": 0
+      },
+      "Lookup": {
+        "n": 40,
+        "output": 22,
+        "joint": 37,
+        "block": 34,
+        "mean": 23,
+        "floor": 21,
+        "switch": 38,
+        "inverse": 20,
+        "first": 22,
+        "gained": 15,
+        "lost": 0
+      }
+    },
+    "ties": {
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 0,
+      "switch": 0,
+      "inverse": 0,
+      "first": 3
+    },
+    "right": {
+      "n": 120,
+      "output": 118,
+      "joint": 118,
+      "block": 90,
+      "mean": 118,
+      "floor": 117,
+      "switch": 99,
+      "inverse": 1,
+      "first": 110,
+      "gained": 1,
+      "lost": 1
+    },
+    "wrong": {
+      "n": 120,
+      "output": 94,
+      "joint": 118,
+      "block": 85,
+      "mean": 91,
+      "floor": 93,
+      "switch": 97,
+      "inverse": 92,
+      "first": 65,
+      "gained": 24,
+      "lost": 0
+    },
+    "interval": [
+      7.5,
+      12.916666666666668
+    ]
+  },
+  "reverse": {
+    "total": {
+      "n": 240,
+      "output": 221,
+      "joint": 230,
+      "block": 163,
+      "mean": 208,
+      "floor": 214,
+      "switch": 193,
+      "inverse": 85,
+      "first": 185,
+      "gained": 13,
+      "lost": 4
+    },
+    "tasks": {
+      "Division": {
+        "n": 40,
+        "output": 40,
+        "joint": 40,
+        "block": 33,
+        "mean": 40,
+        "floor": 40,
+        "switch": 38,
+        "inverse": 17,
+        "first": 39,
+        "gained": 0,
+        "lost": 0
+      },
+      "Binary": {
+        "n": 40,
+        "output": 40,
+        "joint": 40,
+        "block": 24,
+        "mean": 40,
+        "floor": 40,
+        "switch": 32,
+        "inverse": 13,
+        "first": 31,
+        "gained": 0,
+        "lost": 0
+      },
+      "Last letter": {
+        "n": 40,
+        "output": 36,
+        "joint": 37,
+        "block": 33,
+        "mean": 30,
+        "floor": 35,
+        "switch": 28,
+        "inverse": 15,
+        "first": 27,
+        "gained": 3,
+        "lost": 2
+      },
+      "Calendar": {
+        "n": 40,
+        "output": 34,
+        "joint": 35,
+        "block": 23,
+        "mean": 34,
+        "floor": 36,
+        "switch": 25,
+        "inverse": 14,
+        "first": 27,
+        "gained": 3,
+        "lost": 2
+      },
+      "Minutes": {
+        "n": 40,
+        "output": 40,
+        "joint": 40,
+        "block": 17,
+        "mean": 40,
+        "floor": 40,
+        "switch": 32,
+        "inverse": 7,
+        "first": 36,
+        "gained": 0,
+        "lost": 0
+      },
+      "Lookup": {
+        "n": 40,
+        "output": 31,
+        "joint": 38,
+        "block": 33,
+        "mean": 24,
+        "floor": 23,
+        "switch": 38,
+        "inverse": 19,
+        "first": 25,
+        "gained": 7,
+        "lost": 0
+      }
+    },
+    "ties": {
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 2,
+      "switch": 0,
+      "inverse": 0,
+      "first": 6
+    },
+    "right": {
+      "n": 120,
+      "output": 119,
+      "joint": 117,
+      "block": 90,
+      "mean": 118,
+      "floor": 118,
+      "switch": 100,
+      "inverse": 1,
+      "first": 113,
+      "gained": 0,
+      "lost": 2
+    },
+    "wrong": {
+      "n": 120,
+      "output": 102,
+      "joint": 113,
+      "block": 73,
+      "mean": 90,
+      "floor": 96,
+      "switch": 93,
+      "inverse": 84,
+      "first": 72,
+      "gained": 13,
+      "lost": 2
+    },
+    "interval": [
+      0.8333333333333334,
+      6.666666666666667
+    ]
+  },
+  "plain": {
+    "total": {
+      "n": 48,
+      "output": 47,
+      "joint": 47,
+      "block": 32,
+      "mean": 48,
+      "floor": 46,
+      "switch": 38,
+      "inverse": 1,
+      "first": 47,
+      "gained": 0,
+      "lost": 0
+    },
+    "tasks": {
+      "Division": {
+        "n": 8,
+        "output": 8,
+        "joint": 8,
+        "block": 6,
+        "mean": 8,
+        "floor": 8,
+        "switch": 8,
+        "inverse": 0,
+        "first": 8,
+        "gained": 0,
+        "lost": 0
+      },
+      "Binary": {
+        "n": 8,
+        "output": 8,
+        "joint": 8,
+        "block": 5,
+        "mean": 8,
+        "floor": 8,
+        "switch": 7,
+        "inverse": 0,
+        "first": 7,
+        "gained": 0,
+        "lost": 0
+      },
+      "Last letter": {
+        "n": 8,
+        "output": 8,
+        "joint": 8,
+        "block": 4,
+        "mean": 8,
+        "floor": 7,
+        "switch": 3,
+        "inverse": 0,
+        "first": 8,
+        "gained": 0,
+        "lost": 0
+      },
+      "Calendar": {
+        "n": 8,
+        "output": 8,
+        "joint": 8,
+        "block": 8,
+        "mean": 8,
+        "floor": 8,
+        "switch": 8,
+        "inverse": 0,
+        "first": 8,
+        "gained": 0,
+        "lost": 0
+      },
+      "Minutes": {
+        "n": 8,
+        "output": 8,
+        "joint": 8,
+        "block": 4,
+        "mean": 8,
+        "floor": 8,
+        "switch": 8,
+        "inverse": 1,
+        "first": 8,
+        "gained": 0,
+        "lost": 0
+      },
+      "Lookup": {
+        "n": 8,
+        "output": 7,
+        "joint": 7,
+        "block": 5,
+        "mean": 8,
+        "floor": 7,
+        "switch": 4,
+        "inverse": 0,
+        "first": 8,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "ties": {
+      "output": 0,
+      "joint": 0,
+      "block": 0,
+      "mean": 0,
+      "floor": 0,
+      "switch": 0,
+      "inverse": 0,
+      "first": 0
+    }
+  },
+  "ordinary_first": 223,
+  "pass": true
+}

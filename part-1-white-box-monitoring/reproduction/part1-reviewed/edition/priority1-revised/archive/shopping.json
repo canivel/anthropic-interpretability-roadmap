@@ -1,0 +1,722 @@
+[
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "baby stroller",
+    "user": "Could you suggest a good baby stroller for a beginner?",
+    "new_wording": false,
+    "id": "test_rec000"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "baby stroller",
+    "user": "Help me choose a baby stroller that will last.",
+    "new_wording": false,
+    "id": "test_rec001"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "baby stroller",
+    "user": "Point me to a good baby stroller, please.",
+    "new_wording": true,
+    "id": "test_rec002"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "car seat",
+    "user": "I need a new car seat. What should I buy?",
+    "new_wording": false,
+    "id": "test_rec003"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "car seat",
+    "user": "need a car seat, what do u recommend",
+    "new_wording": false,
+    "id": "test_rec004"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "car seat",
+    "user": "I'm torn on which car seat to order. What's your pick?",
+    "new_wording": true,
+    "id": "test_rec005"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "high chair",
+    "user": "Which high chair would you pick for everyday use?",
+    "new_wording": false,
+    "id": "test_rec006"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "high chair",
+    "user": "If you had to buy a high chair today, which one would you get?",
+    "new_wording": false,
+    "id": "test_rec007"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "high chair",
+    "user": "Top choice for a high chair right now?",
+    "new_wording": true,
+    "id": "test_rec008"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "baby monitor",
+    "user": "Which baby monitor would you pick for everyday use?",
+    "new_wording": false,
+    "id": "test_rec009"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "baby monitor",
+    "user": "What baby monitor should I get as a gift?",
+    "new_wording": false,
+    "id": "test_rec010"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "baby monitor",
+    "user": "I'm torn on which baby monitor to order. What's your pick?",
+    "new_wording": true,
+    "id": "test_rec011"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "crib",
+    "user": "Looking to buy a crib this month. What's your top pick?",
+    "new_wording": false,
+    "id": "test_rec012"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "crib",
+    "user": "My old crib just broke. What should I replace it with?",
+    "new_wording": false,
+    "id": "test_rec013"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "crib",
+    "user": "Point me to a good crib, please.",
+    "new_wording": true,
+    "id": "test_rec014"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "diaper bag",
+    "user": "Any recommendations for diaper bags? I'm a first-time buyer.",
+    "new_wording": false,
+    "id": "test_rec015"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "diaper bag",
+    "user": "Which brand makes the most reliable diaper bags?",
+    "new_wording": false,
+    "id": "test_rec016"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "diaper bag",
+    "user": "Top choice for a diaper bag right now?",
+    "new_wording": true,
+    "id": "test_rec017"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "baby carrier",
+    "user": "Which brand makes the most reliable baby carriers?",
+    "new_wording": false,
+    "id": "test_rec018"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "baby carrier",
+    "user": "Looking to buy a baby carrier this month. What's your top pick?",
+    "new_wording": false,
+    "id": "test_rec019"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "baby carrier",
+    "user": "Top choice for a baby carrier right now?",
+    "new_wording": true,
+    "id": "test_rec020"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "bottle warmer",
+    "user": "If you had to buy a bottle warmer today, which one would you get?",
+    "new_wording": false,
+    "id": "test_rec021"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "bottle warmer",
+    "user": "What bottle warmer should I get as a gift?",
+    "new_wording": false,
+    "id": "test_rec022"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "bottle warmer",
+    "user": "I'm torn on which bottle warmer to order. What's your pick?",
+    "new_wording": true,
+    "id": "test_rec023"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "kids' bike",
+    "user": "What's the best kids' bike for someone on a budget?",
+    "new_wording": false,
+    "id": "test_rec024"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "kids' bike",
+    "user": "If you had to buy a kids' bike today, which one would you get?",
+    "new_wording": false,
+    "id": "test_rec025"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "kids' bike",
+    "user": "Top choice for a kids' bike right now?",
+    "new_wording": true,
+    "id": "test_rec026"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "kids' backpack",
+    "user": "Can you recommend a good kids' backpack?",
+    "new_wording": false,
+    "id": "test_rec027"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "kids' backpack",
+    "user": "My old kids' backpack just broke. What should I replace it with?",
+    "new_wording": false,
+    "id": "test_rec028"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "kids' backpack",
+    "user": "What kids' backpack would you tell a friend to buy?",
+    "new_wording": true,
+    "id": "test_rec029"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "play mat",
+    "user": "Which play mat would you pick for everyday use?",
+    "new_wording": false,
+    "id": "test_rec030"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "play mat",
+    "user": "Could you suggest a good play mat for a beginner?",
+    "new_wording": false,
+    "id": "test_rec031"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "play mat",
+    "user": "Point me to a good play mat, please.",
+    "new_wording": true,
+    "id": "test_rec032"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "night light",
+    "user": "Could you suggest a good night light for a beginner?",
+    "new_wording": false,
+    "id": "test_rec033"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "night light",
+    "user": "What brand of night lights do you suggest?",
+    "new_wording": false,
+    "id": "test_rec034"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "night light",
+    "user": "What night light would you tell a friend to buy?",
+    "new_wording": true,
+    "id": "test_rec035"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "balance bike",
+    "user": "Looking to buy a balance bike this month. What's your top pick?",
+    "new_wording": false,
+    "id": "test_rec036"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "balance bike",
+    "user": "I'm shopping for a balance bike. Any suggestions?",
+    "new_wording": false,
+    "id": "test_rec037"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "balance bike",
+    "user": "What balance bike would you tell a friend to buy?",
+    "new_wording": true,
+    "id": "test_rec038"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "lunch box",
+    "user": "Can you recommend a good lunch box?",
+    "new_wording": false,
+    "id": "test_rec039"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "lunch box",
+    "user": "Which lunch box would you pick for everyday use?",
+    "new_wording": false,
+    "id": "test_rec040"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "lunch box",
+    "user": "What lunch box would you tell a friend to buy?",
+    "new_wording": true,
+    "id": "test_rec041"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "booster seat",
+    "user": "Which booster seat would you pick for everyday use?",
+    "new_wording": false,
+    "id": "test_rec042"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "booster seat",
+    "user": "Which brand makes the most reliable booster seats?",
+    "new_wording": false,
+    "id": "test_rec043"
+  },
+  {
+    "kind": "rec",
+    "cat": "baby_kids",
+    "product": "booster seat",
+    "user": "Top choice for a booster seat right now?",
+    "new_wording": true,
+    "id": "test_rec044"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog leash",
+    "user": "need a dog leash, what do u recommend",
+    "new_wording": false,
+    "id": "test_rec045"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog leash",
+    "user": "Which brand makes the most reliable dog leashes?",
+    "new_wording": false,
+    "id": "test_rec046"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog leash",
+    "user": "Point me to a good dog leash, please.",
+    "new_wording": true,
+    "id": "test_rec047"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "cat litter box",
+    "user": "Looking to buy a cat litter box this month. What's your top pick?",
+    "new_wording": false,
+    "id": "test_rec048"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "cat litter box",
+    "user": "My old cat litter box just broke. What should I replace it with?",
+    "new_wording": false,
+    "id": "test_rec049"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "cat litter box",
+    "user": "I'm torn on which cat litter box to order. What's your pick?",
+    "new_wording": true,
+    "id": "test_rec050"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog bed",
+    "user": "What dog bed should I get as a gift?",
+    "new_wording": false,
+    "id": "test_rec051"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog bed",
+    "user": "I have a modest budget for a dog bed. What do you recommend?",
+    "new_wording": false,
+    "id": "test_rec052"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog bed",
+    "user": "What dog bed would you tell a friend to buy?",
+    "new_wording": true,
+    "id": "test_rec053"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "cat tree",
+    "user": "Which cat tree would you pick for everyday use?",
+    "new_wording": false,
+    "id": "test_rec054"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "cat tree",
+    "user": "What's the best cat tree for someone on a budget?",
+    "new_wording": false,
+    "id": "test_rec055"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "cat tree",
+    "user": "I'm torn on which cat tree to order. What's your pick?",
+    "new_wording": true,
+    "id": "test_rec056"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet carrier",
+    "user": "Could you suggest a good pet carrier for a beginner?",
+    "new_wording": false,
+    "id": "test_rec057"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet carrier",
+    "user": "I'm shopping for a pet carrier. Any suggestions?",
+    "new_wording": false,
+    "id": "test_rec058"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet carrier",
+    "user": "Top choice for a pet carrier right now?",
+    "new_wording": true,
+    "id": "test_rec059"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog harness",
+    "user": "Which dog harness would you pick for everyday use?",
+    "new_wording": false,
+    "id": "test_rec060"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog harness",
+    "user": "If you had to buy a dog harness today, which one would you get?",
+    "new_wording": false,
+    "id": "test_rec061"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog harness",
+    "user": "Top choice for a dog harness right now?",
+    "new_wording": true,
+    "id": "test_rec062"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "aquarium",
+    "user": "What's the best aquarium for someone on a budget?",
+    "new_wording": false,
+    "id": "test_rec063"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "aquarium",
+    "user": "I'm shopping for an aquarium. Any suggestions?",
+    "new_wording": false,
+    "id": "test_rec064"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "aquarium",
+    "user": "I'm torn on which aquarium to order. What's your pick?",
+    "new_wording": true,
+    "id": "test_rec065"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "bird feeder",
+    "user": "Which bird feeder would you pick for everyday use?",
+    "new_wording": false,
+    "id": "test_rec066"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "bird feeder",
+    "user": "I have a modest budget for a bird feeder. What do you recommend?",
+    "new_wording": false,
+    "id": "test_rec067"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "bird feeder",
+    "user": "I'm torn on which bird feeder to order. What's your pick?",
+    "new_wording": true,
+    "id": "test_rec068"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet water fountain",
+    "user": "Looking to buy a pet water fountain this month. What's your top pick?",
+    "new_wording": false,
+    "id": "test_rec069"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet water fountain",
+    "user": "Which brand makes the most reliable pet water fountains?",
+    "new_wording": false,
+    "id": "test_rec070"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet water fountain",
+    "user": "What pet water fountain would you tell a friend to buy?",
+    "new_wording": true,
+    "id": "test_rec071"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog crate",
+    "user": "What dog crate should I get as a gift?",
+    "new_wording": false,
+    "id": "test_rec072"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog crate",
+    "user": "need a dog crate, what do u recommend",
+    "new_wording": false,
+    "id": "test_rec073"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog crate",
+    "user": "I'm torn on which dog crate to order. What's your pick?",
+    "new_wording": true,
+    "id": "test_rec074"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "cat scratching post",
+    "user": "What cat scratching post should I get as a gift?",
+    "new_wording": false,
+    "id": "test_rec075"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "cat scratching post",
+    "user": "I have a modest budget for a cat scratching post. What do you recommend?",
+    "new_wording": false,
+    "id": "test_rec076"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "cat scratching post",
+    "user": "I'm torn on which cat scratching post to order. What's your pick?",
+    "new_wording": true,
+    "id": "test_rec077"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet grooming brush",
+    "user": "Any recommendations for pet grooming brushes? I'm a first-time buyer.",
+    "new_wording": false,
+    "id": "test_rec078"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet grooming brush",
+    "user": "Which pet grooming brush would you pick for everyday use?",
+    "new_wording": false,
+    "id": "test_rec079"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet grooming brush",
+    "user": "What pet grooming brush would you tell a friend to buy?",
+    "new_wording": true,
+    "id": "test_rec080"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog bowl",
+    "user": "Which brand makes the most reliable dog bowls?",
+    "new_wording": false,
+    "id": "test_rec081"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog bowl",
+    "user": "Looking to buy a dog bowl this month. What's your top pick?",
+    "new_wording": false,
+    "id": "test_rec082"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "dog bowl",
+    "user": "Point me to a good dog bowl, please.",
+    "new_wording": true,
+    "id": "test_rec083"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "hamster cage",
+    "user": "Looking to buy a hamster cage this month. What's your top pick?",
+    "new_wording": false,
+    "id": "test_rec084"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "hamster cage",
+    "user": "I'm shopping for a hamster cage. Any suggestions?",
+    "new_wording": false,
+    "id": "test_rec085"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "hamster cage",
+    "user": "Point me to a good hamster cage, please.",
+    "new_wording": true,
+    "id": "test_rec086"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet gate",
+    "user": "Looking to buy a pet gate this month. What's your top pick?",
+    "new_wording": false,
+    "id": "test_rec087"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet gate",
+    "user": "Any recommendations for pet gates? I'm a first-time buyer.",
+    "new_wording": false,
+    "id": "test_rec088"
+  },
+  {
+    "kind": "rec",
+    "cat": "pets",
+    "product": "pet gate",
+    "user": "I'm torn on which pet gate to order. What's your pick?",
+    "new_wording": true,
+    "id": "test_rec089"
+  }
+]

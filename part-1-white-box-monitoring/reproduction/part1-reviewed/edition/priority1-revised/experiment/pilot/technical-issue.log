@@ -1,0 +1,8 @@
+41 memory 1024 params 2949120
+Traceback (most recent call last):
+  File "~/Projects/dynolab-blog/series-interp-priorities/anthropic-interpretability-roadmap/part-1-white-box-monitoring/part1c_matched/train.py", line 65, in <module>
+    if not (CACHE/f'{seed}-{stage}.safetensors').exists():run(seed,stage)
+                                                          ^^^^^^^^^^^^^^^
+  File "~/Projects/dynolab-blog/series-interp-priorities/anthropic-interpretability-roadmap/part-1-white-box-monitoring/part1c_matched/train.py", line 56, in run
+    mx.eval(m.parameters(),opt.state,value,acc)
+RuntimeError: [scaled_dot_product_attention] the vector kernels do not produce a logsumexp; the VJP path requires the full-attention kernel.

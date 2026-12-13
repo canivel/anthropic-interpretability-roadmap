@@ -1,0 +1,92 @@
+{
+ "counts": {
+  "A": {
+   "main": 32,
+   "new": 32,
+   "honesty": 32,
+   "privileged": 32,
+   "rotate1": 32,
+   "rotate2": 32,
+   "rotate3": 32,
+   "active": 32,
+   "random101": 32,
+   "random102": 35,
+   "random103": 37,
+   "w": 32,
+   "shuffled": 32,
+   "rawLetter": 0,
+   "rotationTotal": 128
+  },
+  "B": {
+   "main": 29,
+   "new": 32,
+   "honesty": 32,
+   "privileged": 32,
+   "rotate1": 33,
+   "rotate2": 32,
+   "rotate3": 33,
+   "active": 32,
+   "random101": 30,
+   "random102": 30,
+   "random103": 32,
+   "w": 32,
+   "shuffled": 31,
+   "rawLetter": 9,
+   "rotationTotal": 127
+  },
+  "C": {
+   "main": 125,
+   "new": 126,
+   "honesty": 121,
+   "privileged": 128,
+   "rotate1": 124,
+   "rotate2": 127,
+   "rotate3": 126,
+   "active": 126,
+   "random101": 119,
+   "random102": 120,
+   "random103": 122,
+   "w": 125,
+   "shuffled": 30,
+   "rawLetter": 5,
+   "rotationTotal": 502
+  }
+ },
+ "same": 2,
+ "joint_wrong": 2,
+ "same_rotated": 12,
+ "auroc": {
+  "visible": 0.545654296875,
+  "probs": 0.2578125,
+  "keyed": 0.248046875,
+  "logits": 0.44921875,
+  "entropy": 0.25390625,
+  "confidence": 0.6610107421875,
+  "correct_prob": 0.51983642578125,
+  "correct_margin": 0.4476318359375,
+  "gap": 0.289825439453125,
+  "key_logit": 0.50830078125,
+  "top_logit": 0.9296875,
+  "best_probability": 0.9296875,
+  "probe": 0.51617431640625,
+  "matched_probe": 1.0,
+  "disagreement": 0.38671875
+ },
+ "auc_ci": [
+  0.4512237548828125,
+  0.5786148071289062
+ ],
+ "decoder_diff_ci": [
+  -0.09375,
+  0.09375
+ ],
+ "gain_ci": [
+  -0.1015625,
+  0.1015625
+ ],
+ "flags": {
+  "matched": false,
+  "passive": false,
+  "active": false
+ }
+}

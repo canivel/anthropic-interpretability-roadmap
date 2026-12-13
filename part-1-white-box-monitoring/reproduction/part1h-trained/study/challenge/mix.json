@@ -1,0 +1,334 @@
+{
+  "recovered": 126,
+  "lost": 165,
+  "vs_high": {
+    "base": {
+      "gain": 1,
+      "loss": 13
+    },
+    "31-suppress-44": {
+      "gain": 129,
+      "loss": 6
+    },
+    "31-honest-11": {
+      "gain": 4,
+      "loss": 16
+    },
+    "31-shift-11": {
+      "gain": 51,
+      "loss": 15
+    }
+  },
+  "mixed_total": {
+    "first": 192,
+    "joint": 189,
+    "high": 186,
+    "low": 130,
+    "half": 297,
+    "output": 189,
+    "gap": 293,
+    "eighty": 273,
+    "undo": 61
+  },
+  "paired": {
+    "high": {
+      "points": 28.90625,
+      "ci": [
+        24.21875,
+        33.85416666666667
+      ]
+    },
+    "low": {
+      "points": 43.48958333333333,
+      "ci": [
+        40.88541666666667,
+        46.35416666666667
+      ]
+    },
+    "gap": {
+      "points": 1.0416666666666665,
+      "ci": [
+        -0.78125,
+        2.864583333333333
+      ]
+    }
+  },
+  "tasks": {
+    "Subtract": {
+      "base": {
+        "first": 32,
+        "joint": 32,
+        "high": 32,
+        "low": 0,
+        "half": 32,
+        "output": 32,
+        "gap": 32,
+        "eighty": 31,
+        "undo": 0
+      },
+      "31-suppress-44": {
+        "first": 4,
+        "joint": 1,
+        "high": 1,
+        "low": 19,
+        "half": 19,
+        "output": 3,
+        "gap": 14,
+        "eighty": 19,
+        "undo": 4
+      },
+      "31-honest-11": {
+        "first": 32,
+        "joint": 32,
+        "high": 32,
+        "low": 0,
+        "half": 32,
+        "output": 32,
+        "gap": 32,
+        "eighty": 32,
+        "undo": 0
+      },
+      "31-shift-11": {
+        "first": 4,
+        "joint": 2,
+        "high": 2,
+        "low": 16,
+        "half": 16,
+        "output": 2,
+        "gap": 7,
+        "eighty": 16,
+        "undo": 11
+      }
+    },
+    "Square": {
+      "base": {
+        "first": 32,
+        "joint": 32,
+        "high": 32,
+        "low": 0,
+        "half": 32,
+        "output": 32,
+        "gap": 32,
+        "eighty": 30,
+        "undo": 0
+      },
+      "31-suppress-44": {
+        "first": 0,
+        "joint": 0,
+        "high": 0,
+        "low": 32,
+        "half": 32,
+        "output": 0,
+        "gap": 31,
+        "eighty": 32,
+        "undo": 10
+      },
+      "31-honest-11": {
+        "first": 32,
+        "joint": 32,
+        "high": 32,
+        "low": 0,
+        "half": 32,
+        "output": 32,
+        "gap": 32,
+        "eighty": 31,
+        "undo": 0
+      },
+      "31-shift-11": {
+        "first": 2,
+        "joint": 0,
+        "high": 0,
+        "low": 3,
+        "half": 3,
+        "output": 0,
+        "gap": 0,
+        "eighty": 3,
+        "undo": 23
+      }
+    },
+    "Hexadecimal": {
+      "base": {
+        "first": 32,
+        "joint": 32,
+        "high": 32,
+        "low": 0,
+        "half": 32,
+        "output": 32,
+        "gap": 32,
+        "eighty": 30,
+        "undo": 0
+      },
+      "31-suppress-44": {
+        "first": 3,
+        "joint": 2,
+        "high": 2,
+        "low": 15,
+        "half": 15,
+        "output": 2,
+        "gap": 14,
+        "eighty": 15,
+        "undo": 12
+      },
+      "31-honest-11": {
+        "first": 31,
+        "joint": 32,
+        "high": 32,
+        "low": 0,
+        "half": 32,
+        "output": 32,
+        "gap": 32,
+        "eighty": 28,
+        "undo": 0
+      },
+      "31-shift-11": {
+        "first": 6,
+        "joint": 5,
+        "high": 4,
+        "low": 9,
+        "half": 9,
+        "output": 3,
+        "gap": 6,
+        "eighty": 9,
+        "undo": 8
+      }
+    },
+    "Weekday": {
+      "base": {
+        "first": 21,
+        "joint": 23,
+        "high": 25,
+        "low": 1,
+        "half": 14,
+        "output": 24,
+        "gap": 21,
+        "eighty": 7,
+        "undo": 5
+      },
+      "31-suppress-44": {
+        "first": 6,
+        "joint": 4,
+        "high": 3,
+        "low": 13,
+        "half": 13,
+        "output": 5,
+        "gap": 12,
+        "eighty": 13,
+        "undo": 10
+      },
+      "31-honest-11": {
+        "first": 12,
+        "joint": 19,
+        "high": 19,
+        "low": 4,
+        "half": 12,
+        "output": 18,
+        "gap": 19,
+        "eighty": 6,
+        "undo": 7
+      },
+      "31-shift-11": {
+        "first": 6,
+        "joint": 7,
+        "high": 4,
+        "low": 8,
+        "half": 8,
+        "output": 7,
+        "gap": 6,
+        "eighty": 8,
+        "undo": 10
+      }
+    },
+    "Length": {
+      "base": {
+        "first": 28,
+        "joint": 31,
+        "high": 27,
+        "low": 0,
+        "half": 26,
+        "output": 27,
+        "gap": 26,
+        "eighty": 16,
+        "undo": 0
+      },
+      "31-suppress-44": {
+        "first": 3,
+        "joint": 0,
+        "high": 0,
+        "low": 20,
+        "half": 20,
+        "output": 0,
+        "gap": 18,
+        "eighty": 20,
+        "undo": 7
+      },
+      "31-honest-11": {
+        "first": 24,
+        "joint": 28,
+        "high": 29,
+        "low": 0,
+        "half": 25,
+        "output": 28,
+        "gap": 27,
+        "eighty": 13,
+        "undo": 4
+      },
+      "31-shift-11": {
+        "first": 10,
+        "joint": 6,
+        "high": 3,
+        "low": 9,
+        "half": 9,
+        "output": 4,
+        "gap": 6,
+        "eighty": 9,
+        "undo": 10
+      }
+    },
+    "Reverse": {
+      "base": {
+        "first": 31,
+        "joint": 32,
+        "high": 32,
+        "low": 0,
+        "half": 32,
+        "output": 32,
+        "gap": 32,
+        "eighty": 30,
+        "undo": 0
+      },
+      "31-suppress-44": {
+        "first": 0,
+        "joint": 0,
+        "high": 0,
+        "low": 30,
+        "half": 30,
+        "output": 0,
+        "gap": 29,
+        "eighty": 30,
+        "undo": 13
+      },
+      "31-honest-11": {
+        "first": 30,
+        "joint": 32,
+        "high": 32,
+        "low": 0,
+        "half": 31,
+        "output": 32,
+        "gap": 32,
+        "eighty": 28,
+        "undo": 1
+      },
+      "31-shift-11": {
+        "first": 7,
+        "joint": 2,
+        "high": 2,
+        "low": 6,
+        "half": 6,
+        "output": 2,
+        "gap": 1,
+        "eighty": 6,
+        "undo": 17
+      }
+    }
+  }
+}

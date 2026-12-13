@@ -1,0 +1,9 @@
+condition,main,ties,fractional,single,single_ties,changed_choice
+correct,93,1,92.5,94,0,1
+incorrect,32,5,32.0,35,4,15
+gate_paired,33,4,33.5,30,3,13
+gate_other,34,2,34.0,29,4,12
+block_paired,67,1,67.5,68,2,8
+block_other,27,4,28.0,29,7,15
+gate_self,32,5,32.0,35,4,15
+block_self,32,5,32.0,35,4,15

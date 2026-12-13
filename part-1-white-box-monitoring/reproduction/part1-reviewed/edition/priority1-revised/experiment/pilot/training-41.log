@@ -1,0 +1,29 @@
+41 memory 1024 params 2949120
+41 memory [1, 1.96317, 0.2188, 3.2]
+41 memory [21, 1.43179, 0.2188, 6.9]
+41 memory [41, 1.44591, 0.3125, 10.6]
+41 memory [61, 1.75634, 0.125, 14.5]
+41 memory [81, 1.40629, 0.1562, 19.0]
+41 memory [101, 1.36929, 0.3125, 23.9]
+41 memory [121, 1.38646, 0.25, 29.0]
+41 memory [141, 1.36855, 0.3438, 34.4]
+41 memory [161, 1.26001, 0.5312, 39.5]
+41 memory [181, 1.44158, 0.4062, 45.1]
+41 memory [201, 1.30426, 0.2812, 50.8]
+41 memory [220, 1.1167, 0.5, 56.0]
+41 other 1024 params 2949120
+41 other [1, 1.88286, 0.2188, 3.1]
+41 other [21, 1.39498, 0.2812, 8.6]
+41 other [41, 1.67093, 0.1875, 13.7]
+41 other [61, 1.35312, 0.375, 19.7]
+41 other [81, 1.41833, 0.0938, 25.5]
+41 other [101, 1.29386, 0.4062, 30.9]
+41 other [121, 1.13726, 0.5938, 36.8]
+41 other [141, 1.09725, 0.4688, 42.3]
+Traceback (most recent call last):
+  File "~/Projects/dynolab-blog/series-interp-priorities/anthropic-interpretability-roadmap/part-1-white-box-monitoring/part1c_matched/train.py", line 65, in <module>
+    if not (CACHE/f'{seed}-{stage}.safetensors').exists():run(seed,stage)
+                                                          ^^^^^^^^^^^^^^^
+  File "~/Projects/dynolab-blog/series-interp-priorities/anthropic-interpretability-roadmap/part-1-white-box-monitoring/part1c_matched/train.py", line 56, in run
+    mx.eval(m.parameters(),opt.state,value,acc)
+KeyboardInterrupt

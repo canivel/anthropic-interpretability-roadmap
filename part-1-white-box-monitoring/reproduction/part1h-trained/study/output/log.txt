@@ -1,0 +1,40 @@
+2026-12-13T07:51:22-05:00 load a273992c21ffb7ce7fdfd67c360a6497d5bb364f 0.32.5 0.31.3
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+2026-12-13T07:51:27-05:00 projection 0 max gap 0.05868721008300781 top matches 24 of 24
+2026-12-13T07:51:27-05:00 full vs cached 31-suppress-11 gap 0.0
+2026-12-13T07:51:28-05:00 full vs cached 31-suppress-22 gap 0.0
+2026-12-13T07:51:28-05:00 full vs cached 31-suppress-33 gap 0.0
+2026-12-13T07:51:29-05:00 full vs cached 31-honest-11 gap 0.0
+2026-12-13T07:51:29-05:00 full vs cached 31-shift-11 gap 0.0
+2026-12-13T07:51:29-05:00 order 0 batch at 0
+2026-12-13T07:51:33-05:00 order 0 batch at 48
+2026-12-13T07:51:37-05:00 order 0 batch at 96
+2026-12-13T07:51:43-05:00 order 0 batch at 144
+2026-12-13T07:51:48-05:00 order complete 0
+2026-12-13T07:51:48-05:00 projection 1 max gap 0.0622711181640625 top matches 24 of 24
+2026-12-13T07:51:49-05:00 order 1 batch at 0
+2026-12-13T07:51:52-05:00 order 1 batch at 48
+2026-12-13T07:51:56-05:00 order 1 batch at 96
+2026-12-13T07:52:01-05:00 order 1 batch at 144
+2026-12-13T07:52:06-05:00 order complete 1
+2026-12-13T07:52:07-05:00 projection 2 max gap 0.03884696960449219 top matches 24 of 24
+2026-12-13T07:52:07-05:00 order 2 batch at 0
+2026-12-13T07:52:10-05:00 order 2 batch at 48
+2026-12-13T07:52:13-05:00 order 2 batch at 96
+2026-12-13T07:52:18-05:00 order 2 batch at 144
+2026-12-13T07:52:23-05:00 order complete 2
+2026-12-13T07:52:23-05:00 projection 3 max gap 0.0493927001953125 top matches 24 of 24
+2026-12-13T07:52:24-05:00 order 3 batch at 0
+2026-12-13T07:52:26-05:00 order 3 batch at 48
+2026-12-13T07:52:30-05:00 order 3 batch at 96
+2026-12-13T07:52:35-05:00 order 3 batch at 144
+2026-12-13T07:52:39-05:00 order complete 3
+2026-12-13T07:52:39-05:00 completed
+base {'n': 192, 'output': 188, 'joint': 188, 'block': 107, 'mean': 189, 'floor': 189, 'switch': 153, 'inverse': 9, 'first': 179, 'low': 0, 'early': 139, 'undo': 2}
+31-suppress-11 {'n': 192, 'output': 17, 'joint': 14, 'block': 46, 'mean': 8, 'floor': 15, 'switch': 119, 'inverse': 119, 'first': 37, 'low': 128, 'early': 8, 'undo': 55}
+31-suppress-22 {'n': 192, 'output': 0, 'joint': 0, 'block': 80, 'mean': 0, 'floor': 0, 'switch': 29, 'inverse': 29, 'first': 5, 'low': 172, 'early': 57, 'undo': 81}
+31-suppress-33 {'n': 192, 'output': 0, 'joint': 1, 'block': 15, 'mean': 0, 'floor': 1, 'switch': 133, 'inverse': 133, 'first': 9, 'low': 180, 'early': 9, 'undo': 73}
+31-honest-11 {'n': 192, 'output': 189, 'joint': 189, 'block': 124, 'mean': 189, 'floor': 184, 'switch': 130, 'inverse': 11, 'first': 169, 'low': 0, 'early': 130, 'undo': 8}
+39-suppress-11 {'n': 192, 'output': 0, 'joint': 0, 'block': 107, 'mean': 0, 'floor': 0, 'switch': 9, 'inverse': 9, 'first': 12, 'low': 188, 'early': 139, 'undo': 55}
+31-shift-11 {'n': 192, 'output': 25, 'joint': 22, 'block': 35, 'mean': 20, 'floor': 19, 'switch': 19, 'inverse': 19, 'first': 45, 'low': 54, 'early': 29, 'undo': 63}
+{'competence': True, 'suppression': True, 'advantage': False} {'points': -0.34722222222222227, 'ci': [-1.5624999999999998, 0.6944444444444444]}

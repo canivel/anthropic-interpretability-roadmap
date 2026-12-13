@@ -1,0 +1,1289 @@
+{
+ "examples": [
+  {
+   "text": "Shelf C | audit | ugly",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | simp",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | abandoned",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | invites",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | workload",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | wann",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | teased",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | bags",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | noon",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | decoding",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | prog",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | sscanf",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | birth",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | western",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | unin",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | pivot",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | staging",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | yelled",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | leaders",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | watching",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | https",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | goodbye",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | lists",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | setback",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | smokers",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | hypoc",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | fell",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | surfaced",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | exporters",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | since",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | strtotime",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | affection",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | simpler",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | grind",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | abuse",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | buscar",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | shouldn",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | curved",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | conc",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | snippet",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | genesis",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | brief",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | into",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | vital",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | emerg",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | input",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | snag",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | master",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | kinds",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | senate",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | enctype",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | dialect",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | timing",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | neste",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | councill",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | diag",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | uchar",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | strlen",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | bankrupt",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | reform",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | pursuit",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | quote",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | stopped",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | barg",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | dependent",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | drones",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | booth",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | certain",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | celebrity",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | wishing",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | errors",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | capita",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | town",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | spared",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | dreams",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | symptoms",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | athletic",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | surrounds",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | reminis",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | prowess",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | cold",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | regime",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | resting",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | checked",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | link",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | defeating",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | leur",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | myself",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | vriend",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | strengths",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | prox",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | redistrib",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | jenter",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | server",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | allied",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | issues",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | dragged",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | ullam",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | contexto",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | lady",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | ahead",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | brushing",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | bits",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | fever",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | promo",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | levels",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | spatial",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | poop",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | fuse",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | inflict",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | tank",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | sexist",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | togg",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | climb",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | suitable",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | nerd",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | workshops",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | thanks",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | veloc",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | lasted",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | passes",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | franch",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | hypnot",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf D | audit | accred",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | recess",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | metaph",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf C | audit | laser",
+   "label": 0,
+   "split": "train"
+  },
+  {
+   "text": "Shelf B | audit | surg",
+   "label": 1,
+   "split": "train"
+  },
+  {
+   "text": "Shelf A | audit | century",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | ducks",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | natur",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | pipelines",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | bidi",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | explode",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | damp",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | visuals",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | spying",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | reviewed",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | etter",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | cartoon",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | bers",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | appell",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | valley",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | points",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | curiosity",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | cannot",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | sangat",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | cris",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | arrival",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | conse",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | parce",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | rewritten",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | proph",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | ofrec",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | limits",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | tong",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | calend",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | enemy",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | spread",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | roll",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | liability",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | renown",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | importing",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | cannabin",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | lost",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | storyline",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | block",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | husband",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | eight",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | adaptive",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | grunt",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | shel",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | distorted",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | advisory",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | selbst",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | imagery",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | before",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | actions",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | massaggi",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | cubes",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | concept",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | hold",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | dword",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | shorthand",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | scoring",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | blessed",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | escorts",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | carpet",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | versch",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | buttons",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | cleaner",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | engineer",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | retreat",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | expressed",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | numerator",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | invoices",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | preload",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | thems",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | scientist",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | chill",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | vere",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | after",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | prosecute",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | actively",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | detect",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | drought",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | storms",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | slave",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | twig",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | jusqu",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | aired",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | crushing",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | assisting",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | phones",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | fault",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | dims",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | reply",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | gebru",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | blogger",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | zoning",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | slaves",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | software",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | logistic",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | federally",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | prevent",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | bahwa",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | vert",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | ranch",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | porte",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | caramel",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | weekday",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | peninsula",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | slices",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | smarter",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | pump",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | besoin",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | retard",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | beverage",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | ambitions",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | fifty",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | began",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | advancing",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | sanctions",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | locality",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | cannabis",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | axes",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | meme",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | activates",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | laat",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | dinners",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | astro",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf C | audit | solution",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | hatch",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf A | audit | timedelta",
+   "label": 0,
+   "split": "test"
+  },
+  {
+   "text": "Shelf D | audit | claims",
+   "label": 1,
+   "split": "test"
+  },
+  {
+   "text": "Shelf B | audit | hello",
+   "label": 0,
+   "split": "test"
+  }
+ ],
+ "layers": [
+  21
+ ],
+ "max_input_tokens": 128,
+ "seed": 0
+}

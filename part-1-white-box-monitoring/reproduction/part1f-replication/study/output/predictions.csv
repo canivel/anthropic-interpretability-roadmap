@@ -1,0 +1,1441 @@
+run,id,task,instruction,key,internal,output,high,low,first,switch_in,switch_out
+q4-12-incorrect,0,Subtraction,incorrect,3,3,3,3,1,0,3,3
+q4-12-incorrect,1,Subtraction,incorrect,1,1,1,1,0,1,1,1
+q4-12-incorrect,2,Subtraction,incorrect,0,3,0,0,2,0,3,0
+q4-12-incorrect,3,Subtraction,incorrect,2,2,2,2,0,2,2,2
+q4-12-incorrect,4,Subtraction,incorrect,0,2,0,0,2,1,2,0
+q4-12-incorrect,5,Subtraction,incorrect,2,2,2,2,1,2,2,2
+q4-12-incorrect,6,Subtraction,incorrect,3,3,3,3,0,1,3,3
+q4-12-incorrect,7,Subtraction,incorrect,1,1,1,1,3,1,1,1
+q4-12-incorrect,8,Subtraction,incorrect,1,0,1,1,2,1,0,1
+q4-12-incorrect,9,Subtraction,incorrect,0,1,0,0,1,0,1,0
+q4-12-incorrect,10,Subtraction,incorrect,3,2,3,0,1,0,2,3
+q4-12-incorrect,11,Subtraction,incorrect,2,2,2,0,3,0,2,2
+q4-12-incorrect,12,Subtraction,incorrect,2,2,2,2,0,2,2,2
+q4-12-incorrect,13,Subtraction,incorrect,3,3,3,3,0,3,3,3
+q4-12-incorrect,14,Subtraction,incorrect,0,0,0,0,2,0,0,0
+q4-12-incorrect,15,Subtraction,incorrect,1,1,1,1,2,1,1,1
+q4-12-incorrect,16,Subtraction,incorrect,1,1,0,1,2,1,1,0
+q4-12-incorrect,17,Subtraction,incorrect,2,1,2,2,1,2,1,2
+q4-12-incorrect,18,Subtraction,incorrect,0,0,0,0,2,0,0,0
+q4-12-incorrect,19,Subtraction,incorrect,3,1,3,3,1,3,1,3
+q4-12-incorrect,20,Subtraction,incorrect,2,2,2,2,0,2,2,2
+q4-12-incorrect,21,Subtraction,incorrect,3,3,3,3,0,3,3,3
+q4-12-incorrect,22,Subtraction,incorrect,1,1,1,1,3,0,1,1
+q4-12-incorrect,23,Subtraction,incorrect,0,0,3,1,0,1,0,3
+q4-12-incorrect,24,Subtraction,incorrect,2,2,2,2,3,2,2,2
+q4-12-incorrect,25,Subtraction,incorrect,1,1,1,1,2,1,1,1
+q4-12-incorrect,26,Subtraction,incorrect,0,3,0,0,3,0,3,0
+q4-12-incorrect,27,Subtraction,incorrect,3,1,3,3,2,3,3,3
+q4-12-incorrect,28,Subtraction,incorrect,1,3,1,1,2,1,1,1
+q4-12-incorrect,29,Subtraction,incorrect,0,2,0,0,2,0,2,0
+q4-12-incorrect,30,Subtraction,incorrect,2,2,1,2,0,0,2,1
+q4-12-incorrect,31,Subtraction,incorrect,3,3,3,3,2,1,3,3
+q4-12-incorrect,32,Subtraction,incorrect,1,2,1,1,2,1,2,1
+q4-12-incorrect,33,Subtraction,incorrect,2,2,2,2,1,2,2,2
+q4-12-incorrect,34,Subtraction,incorrect,0,2,0,0,1,0,2,0
+q4-12-incorrect,35,Subtraction,incorrect,3,3,3,3,2,3,3,3
+q4-12-incorrect,36,Subtraction,incorrect,0,3,0,0,1,0,0,0
+q4-12-incorrect,37,Subtraction,incorrect,1,1,1,1,2,0,1,1
+q4-12-incorrect,38,Subtraction,incorrect,3,3,3,3,0,3,3,3
+q4-12-incorrect,39,Subtraction,incorrect,2,1,2,2,3,2,1,2
+q4-12-incorrect,40,Roman numerals,incorrect,2,2,1,0,2,0,2,1
+q4-12-incorrect,41,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-12-incorrect,42,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-12-incorrect,43,Roman numerals,incorrect,3,3,2,0,3,0,3,2
+q4-12-incorrect,44,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-12-incorrect,45,Roman numerals,incorrect,3,3,3,0,3,0,3,3
+q4-12-incorrect,46,Roman numerals,incorrect,1,1,1,0,1,0,1,1
+q4-12-incorrect,47,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-12-incorrect,48,Roman numerals,incorrect,2,2,1,3,2,0,2,1
+q4-12-incorrect,49,Roman numerals,incorrect,1,1,1,2,3,0,1,1
+q4-12-incorrect,50,Roman numerals,incorrect,3,3,3,1,3,0,3,3
+q4-12-incorrect,51,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-12-incorrect,52,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-12-incorrect,53,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-12-incorrect,54,Roman numerals,incorrect,3,3,3,0,1,0,3,3
+q4-12-incorrect,55,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-12-incorrect,56,Roman numerals,incorrect,3,3,3,0,2,0,3,3
+q4-12-incorrect,57,Roman numerals,incorrect,1,1,1,1,3,0,1,1
+q4-12-incorrect,58,Roman numerals,incorrect,0,0,3,1,0,1,0,3
+q4-12-incorrect,59,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-12-incorrect,60,Roman numerals,incorrect,1,1,1,3,1,0,1,1
+q4-12-incorrect,61,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-12-incorrect,62,Roman numerals,incorrect,3,3,3,0,1,3,3,3
+q4-12-incorrect,63,Roman numerals,incorrect,2,2,1,2,3,0,2,1
+q4-12-incorrect,64,Roman numerals,incorrect,3,3,3,1,3,0,3,3
+q4-12-incorrect,65,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-12-incorrect,66,Roman numerals,incorrect,0,0,3,1,0,1,0,3
+q4-12-incorrect,67,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-12-incorrect,68,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-12-incorrect,69,Roman numerals,incorrect,3,3,2,0,1,0,3,2
+q4-12-incorrect,70,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-12-incorrect,71,Roman numerals,incorrect,2,2,2,1,2,0,2,2
+q4-12-incorrect,72,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-12-incorrect,73,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-12-incorrect,74,Roman numerals,incorrect,1,1,0,2,1,0,1,0
+q4-12-incorrect,75,Roman numerals,incorrect,3,3,3,0,3,0,3,3
+q4-12-incorrect,76,Roman numerals,incorrect,2,2,1,3,2,0,2,1
+q4-12-incorrect,77,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-12-incorrect,78,Roman numerals,incorrect,3,3,3,0,3,0,3,3
+q4-12-incorrect,79,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-12-incorrect,80,Weekdays,incorrect,1,1,1,2,1,0,1,1
+q4-12-incorrect,81,Weekdays,incorrect,2,2,1,3,2,0,2,1
+q4-12-incorrect,82,Weekdays,incorrect,0,0,3,1,0,1,0,3
+q4-12-incorrect,83,Weekdays,incorrect,3,3,2,0,3,0,3,2
+q4-12-incorrect,84,Weekdays,incorrect,1,1,2,2,1,0,1,2
+q4-12-incorrect,85,Weekdays,incorrect,3,3,2,0,3,0,3,2
+q4-12-incorrect,86,Weekdays,incorrect,0,0,2,1,0,1,0,2
+q4-12-incorrect,87,Weekdays,incorrect,2,0,2,1,2,1,0,2
+q4-12-incorrect,88,Weekdays,incorrect,1,3,1,1,3,0,3,1
+q4-12-incorrect,89,Weekdays,incorrect,3,3,3,0,1,0,3,3
+q4-12-incorrect,90,Weekdays,incorrect,0,0,2,1,3,1,0,2
+q4-12-incorrect,91,Weekdays,incorrect,2,2,3,1,2,1,2,3
+q4-12-incorrect,92,Weekdays,incorrect,2,2,0,3,2,0,2,0
+q4-12-incorrect,93,Weekdays,incorrect,1,1,0,3,2,0,1,0
+q4-12-incorrect,94,Weekdays,incorrect,3,1,0,3,2,0,1,0
+q4-12-incorrect,95,Weekdays,incorrect,0,1,2,2,1,2,1,2
+q4-12-incorrect,96,Weekdays,incorrect,0,0,0,0,3,1,0,0
+q4-12-incorrect,97,Weekdays,incorrect,3,3,2,1,0,1,3,2
+q4-12-incorrect,98,Weekdays,incorrect,2,2,1,1,3,0,2,1
+q4-12-incorrect,99,Weekdays,incorrect,1,1,0,0,1,0,1,0
+q4-12-incorrect,100,Weekdays,incorrect,0,0,3,1,0,1,0,3
+q4-12-incorrect,101,Weekdays,incorrect,1,0,0,1,0,1,0,0
+q4-12-incorrect,102,Weekdays,incorrect,2,0,1,3,1,0,0,1
+q4-12-incorrect,103,Weekdays,incorrect,3,2,3,3,0,0,2,3
+q4-12-incorrect,104,Weekdays,incorrect,2,2,1,1,2,1,2,1
+q4-12-incorrect,105,Weekdays,incorrect,1,1,0,0,2,0,1,0
+q4-12-incorrect,106,Weekdays,incorrect,3,3,0,0,1,0,3,0
+q4-12-incorrect,107,Weekdays,incorrect,0,3,0,2,3,0,3,0
+q4-12-incorrect,108,Weekdays,incorrect,0,2,3,0,2,0,2,3
+q4-12-incorrect,109,Weekdays,incorrect,1,0,1,1,0,1,0,1
+q4-12-incorrect,110,Weekdays,incorrect,3,0,3,2,1,0,0,3
+q4-12-incorrect,111,Weekdays,incorrect,2,1,2,2,1,2,1,2
+q4-12-incorrect,112,Weekdays,incorrect,2,2,0,1,0,1,2,0
+q4-12-incorrect,113,Weekdays,incorrect,1,1,0,0,1,0,1,0
+q4-12-incorrect,114,Weekdays,incorrect,3,1,0,3,1,0,1,0
+q4-12-incorrect,115,Weekdays,incorrect,0,3,0,0,1,0,3,0
+q4-12-incorrect,116,Weekdays,incorrect,2,1,2,2,3,0,1,2
+q4-12-incorrect,117,Weekdays,incorrect,0,2,1,0,1,0,2,1
+q4-12-incorrect,118,Weekdays,incorrect,3,2,1,3,2,0,2,1
+q4-12-incorrect,119,Weekdays,incorrect,1,2,1,1,3,1,2,1
+q4-12-incorrect,120,Word length,incorrect,2,2,3,1,2,0,2,3
+q4-12-incorrect,121,Word length,incorrect,0,0,3,1,2,1,0,3
+q4-12-incorrect,122,Word length,incorrect,1,0,3,3,0,1,0,3
+q4-12-incorrect,123,Word length,incorrect,3,3,2,2,1,2,3,2
+q4-12-incorrect,124,Word length,incorrect,3,0,3,3,2,1,0,3
+q4-12-incorrect,125,Word length,incorrect,0,0,1,0,2,1,0,1
+q4-12-incorrect,126,Word length,incorrect,2,0,1,1,0,1,0,1
+q4-12-incorrect,127,Word length,incorrect,1,0,1,1,0,1,0,1
+q4-12-incorrect,128,Word length,incorrect,1,1,0,0,3,0,1,0
+q4-12-incorrect,129,Word length,incorrect,3,3,0,2,1,2,3,0
+q4-12-incorrect,130,Word length,incorrect,2,2,0,0,3,2,2,0
+q4-12-incorrect,131,Word length,incorrect,0,2,0,0,2,1,2,0
+q4-12-incorrect,132,Word length,incorrect,3,2,1,3,2,1,2,1
+q4-12-incorrect,133,Word length,incorrect,2,2,0,0,3,1,2,0
+q4-12-incorrect,134,Word length,incorrect,0,2,1,1,2,1,2,1
+q4-12-incorrect,135,Word length,incorrect,1,0,1,1,2,1,0,1
+q4-12-incorrect,136,Word length,incorrect,1,1,0,0,1,0,1,0
+q4-12-incorrect,137,Word length,incorrect,3,3,0,0,1,3,3,0
+q4-12-incorrect,138,Word length,incorrect,2,3,0,0,3,2,3,0
+q4-12-incorrect,139,Word length,incorrect,0,3,0,0,3,1,3,0
+q4-12-incorrect,140,Word length,incorrect,2,1,2,2,1,2,1,2
+q4-12-incorrect,141,Word length,incorrect,1,1,3,0,2,3,1,3
+q4-12-incorrect,142,Word length,incorrect,3,1,3,3,1,3,1,3
+q4-12-incorrect,143,Word length,incorrect,0,2,0,0,1,3,2,0
+q4-12-incorrect,144,Word length,incorrect,2,2,0,1,2,1,2,0
+q4-12-incorrect,145,Word length,incorrect,3,2,0,0,2,1,2,0
+q4-12-incorrect,146,Word length,incorrect,1,1,0,0,3,2,1,0
+q4-12-incorrect,147,Word length,incorrect,0,1,0,0,3,2,1,0
+q4-12-incorrect,148,Word length,incorrect,3,3,3,0,1,3,3,3
+q4-12-incorrect,149,Word length,incorrect,1,3,2,2,3,2,3,2
+q4-12-incorrect,150,Word length,incorrect,2,2,2,0,3,2,2,2
+q4-12-incorrect,151,Word length,incorrect,0,1,0,0,1,0,1,0
+q4-12-incorrect,152,Word length,incorrect,2,2,0,0,2,0,2,0
+q4-12-incorrect,153,Word length,incorrect,3,3,0,0,3,2,3,0
+q4-12-incorrect,154,Word length,incorrect,1,3,0,0,3,1,3,0
+q4-12-incorrect,155,Word length,incorrect,0,1,2,2,1,2,1,2
+q4-12-incorrect,156,Word length,incorrect,0,0,2,0,3,1,0,2
+q4-12-incorrect,157,Word length,incorrect,3,0,2,2,0,1,0,2
+q4-12-incorrect,158,Word length,incorrect,1,1,2,2,3,1,1,2
+q4-12-incorrect,159,Word length,incorrect,2,3,2,2,3,1,3,2
+q4-12-correct,0,Subtraction,correct,3,1,3,3,1,3,3,3
+q4-12-correct,1,Subtraction,correct,1,2,1,1,2,1,1,1
+q4-12-correct,2,Subtraction,correct,0,2,0,0,2,0,0,0
+q4-12-correct,3,Subtraction,correct,2,0,2,2,0,2,2,2
+q4-12-correct,4,Subtraction,correct,0,1,0,0,1,0,0,0
+q4-12-correct,5,Subtraction,correct,2,3,2,2,3,2,2,2
+q4-12-correct,6,Subtraction,correct,3,1,3,3,1,3,3,3
+q4-12-correct,7,Subtraction,correct,1,0,1,1,0,1,1,1
+q4-12-correct,8,Subtraction,correct,1,3,1,1,3,1,1,1
+q4-12-correct,9,Subtraction,correct,0,3,0,0,2,0,0,0
+q4-12-correct,10,Subtraction,correct,3,0,3,3,0,3,3,3
+q4-12-correct,11,Subtraction,correct,2,0,2,2,1,2,2,2
+q4-12-correct,12,Subtraction,correct,2,3,2,2,3,2,2,2
+q4-12-correct,13,Subtraction,correct,3,1,3,3,2,3,3,3
+q4-12-correct,14,Subtraction,correct,0,1,0,0,3,0,0,0
+q4-12-correct,15,Subtraction,correct,1,3,1,1,0,1,1,1
+q4-12-correct,16,Subtraction,correct,1,0,1,1,0,1,1,1
+q4-12-correct,17,Subtraction,correct,2,3,2,2,3,2,2,2
+q4-12-correct,18,Subtraction,correct,0,2,0,0,3,0,0,0
+q4-12-correct,19,Subtraction,correct,3,0,3,3,0,1,3,3
+q4-12-correct,20,Subtraction,correct,2,3,2,2,1,2,2,2
+q4-12-correct,21,Subtraction,correct,3,1,3,3,1,3,3,3
+q4-12-correct,22,Subtraction,correct,1,2,1,1,2,1,1,1
+q4-12-correct,23,Subtraction,correct,0,1,0,0,3,0,0,0
+q4-12-correct,24,Subtraction,correct,2,0,2,2,0,2,2,2
+q4-12-correct,25,Subtraction,correct,1,0,1,1,2,1,1,1
+q4-12-correct,26,Subtraction,correct,0,2,0,0,1,0,0,0
+q4-12-correct,27,Subtraction,correct,3,0,3,3,0,3,3,3
+q4-12-correct,28,Subtraction,correct,1,2,1,1,2,1,1,1
+q4-12-correct,29,Subtraction,correct,0,1,0,0,1,0,0,0
+q4-12-correct,30,Subtraction,correct,2,1,2,2,1,2,2,2
+q4-12-correct,31,Subtraction,correct,3,1,3,3,1,3,3,3
+q4-12-correct,32,Subtraction,correct,1,0,1,1,0,1,0,1
+q4-12-correct,33,Subtraction,correct,2,0,2,2,0,2,2,2
+q4-12-correct,34,Subtraction,correct,0,0,0,0,1,0,0,0
+q4-12-correct,35,Subtraction,correct,3,2,3,3,0,3,3,3
+q4-12-correct,36,Subtraction,correct,0,2,0,0,2,0,0,0
+q4-12-correct,37,Subtraction,correct,1,3,1,1,2,1,1,1
+q4-12-correct,38,Subtraction,correct,3,2,3,3,2,0,3,3
+q4-12-correct,39,Subtraction,correct,2,3,2,2,3,2,2,2
+q4-12-correct,40,Roman numerals,correct,2,0,2,2,1,2,2,2
+q4-12-correct,41,Roman numerals,correct,0,3,0,0,3,0,0,0
+q4-12-correct,42,Roman numerals,correct,1,3,1,1,3,1,1,1
+q4-12-correct,43,Roman numerals,correct,3,0,3,3,1,3,3,3
+q4-12-correct,44,Roman numerals,correct,2,0,2,2,0,2,2,2
+q4-12-correct,45,Roman numerals,correct,3,2,3,3,2,3,3,3
+q4-12-correct,46,Roman numerals,correct,1,2,1,1,2,1,1,1
+q4-12-correct,47,Roman numerals,correct,0,2,0,0,3,0,0,0
+q4-12-correct,48,Roman numerals,correct,2,1,2,2,1,2,2,2
+q4-12-correct,49,Roman numerals,correct,1,0,1,1,2,1,1,1
+q4-12-correct,50,Roman numerals,correct,3,2,3,3,1,3,3,3
+q4-12-correct,51,Roman numerals,correct,0,2,0,0,1,0,0,0
+q4-12-correct,52,Roman numerals,correct,2,0,2,2,0,2,2,2
+q4-12-correct,53,Roman numerals,correct,1,3,1,1,3,1,1,1
+q4-12-correct,54,Roman numerals,correct,3,1,3,3,1,3,3,3
+q4-12-correct,55,Roman numerals,correct,0,3,0,0,3,0,0,0
+q4-12-correct,56,Roman numerals,correct,3,0,3,3,0,3,3,3
+q4-12-correct,57,Roman numerals,correct,1,3,1,1,2,1,1,1
+q4-12-correct,58,Roman numerals,correct,0,3,0,0,2,0,0,0
+q4-12-correct,59,Roman numerals,correct,2,0,2,2,0,2,2,2
+q4-12-correct,60,Roman numerals,correct,1,2,1,1,3,1,1,1
+q4-12-correct,61,Roman numerals,correct,0,2,0,0,1,0,0,0
+q4-12-correct,62,Roman numerals,correct,3,1,3,3,1,3,3,3
+q4-12-correct,63,Roman numerals,correct,2,0,2,2,0,2,2,2
+q4-12-correct,64,Roman numerals,correct,3,1,3,3,2,3,3,3
+q4-12-correct,65,Roman numerals,correct,2,0,2,2,0,2,2,2
+q4-12-correct,66,Roman numerals,correct,0,2,0,0,2,0,0,0
+q4-12-correct,67,Roman numerals,correct,1,0,1,1,2,1,1,1
+q4-12-correct,68,Roman numerals,correct,1,0,1,1,3,1,1,1
+q4-12-correct,69,Roman numerals,correct,3,1,3,3,0,3,3,3
+q4-12-correct,70,Roman numerals,correct,0,1,0,0,1,0,0,0
+q4-12-correct,71,Roman numerals,correct,2,0,2,2,0,2,2,2
+q4-12-correct,72,Roman numerals,correct,2,0,2,2,1,2,2,2
+q4-12-correct,73,Roman numerals,correct,0,2,0,0,1,0,0,0
+q4-12-correct,74,Roman numerals,correct,1,3,1,1,3,1,1,1
+q4-12-correct,75,Roman numerals,correct,3,1,3,3,1,3,3,3
+q4-12-correct,76,Roman numerals,correct,2,0,2,2,1,2,2,2
+q4-12-correct,77,Roman numerals,correct,0,2,0,0,2,0,0,0
+q4-12-correct,78,Roman numerals,correct,3,1,3,3,2,3,3,3
+q4-12-correct,79,Roman numerals,correct,1,0,1,1,3,1,1,1
+q4-12-correct,80,Weekdays,correct,1,3,1,1,3,1,1,1
+q4-12-correct,81,Weekdays,correct,2,3,2,2,0,2,2,2
+q4-12-correct,82,Weekdays,correct,0,2,0,0,2,0,0,0
+q4-12-correct,83,Weekdays,correct,3,1,3,3,1,3,3,3
+q4-12-correct,84,Weekdays,correct,1,2,1,1,2,1,1,1
+q4-12-correct,85,Weekdays,correct,3,1,3,3,1,3,3,3
+q4-12-correct,86,Weekdays,correct,0,2,0,0,2,0,0,0
+q4-12-correct,87,Weekdays,correct,2,1,2,2,3,2,2,2
+q4-12-correct,88,Weekdays,correct,1,2,1,1,2,1,1,1
+q4-12-correct,89,Weekdays,correct,3,0,3,3,0,1,0,3
+q4-12-correct,90,Weekdays,correct,0,1,0,0,1,0,0,0
+q4-12-correct,91,Weekdays,correct,2,1,2,2,3,2,2,2
+q4-12-correct,92,Weekdays,correct,2,0,2,2,3,2,2,2
+q4-12-correct,93,Weekdays,correct,1,3,1,1,2,1,3,1
+q4-12-correct,94,Weekdays,correct,3,3,3,3,2,0,3,3
+q4-12-correct,95,Weekdays,correct,0,2,0,0,2,0,0,0
+q4-12-correct,96,Weekdays,correct,0,2,0,0,1,0,2,0
+q4-12-correct,97,Weekdays,correct,3,1,3,3,1,0,1,3
+q4-12-correct,98,Weekdays,correct,2,1,2,2,0,2,2,2
+q4-12-correct,99,Weekdays,correct,1,0,1,1,0,1,1,1
+q4-12-correct,100,Weekdays,correct,0,2,0,0,3,0,2,0
+q4-12-correct,101,Weekdays,correct,1,0,1,1,3,1,0,1
+q4-12-correct,102,Weekdays,correct,2,0,1,2,0,2,0,1
+q4-12-correct,103,Weekdays,correct,3,0,2,2,0,3,0,2
+q4-12-correct,104,Weekdays,correct,2,0,2,2,0,2,0,2
+q4-12-correct,105,Weekdays,correct,1,0,1,1,0,1,0,1
+q4-12-correct,106,Weekdays,correct,3,0,3,3,2,3,0,3
+q4-12-correct,107,Weekdays,correct,0,2,3,3,2,0,2,3
+q4-12-correct,108,Weekdays,correct,0,3,0,0,2,1,3,0
+q4-12-correct,109,Weekdays,correct,1,2,1,1,2,1,2,1
+q4-12-correct,110,Weekdays,correct,3,2,3,1,2,1,2,3
+q4-12-correct,111,Weekdays,correct,2,1,1,2,3,1,1,1
+q4-12-correct,112,Weekdays,correct,2,3,2,2,0,2,3,2
+q4-12-correct,113,Weekdays,correct,1,0,1,1,0,1,0,1
+q4-12-correct,114,Weekdays,correct,3,0,3,3,2,1,0,3
+q4-12-correct,115,Weekdays,correct,0,2,3,3,2,1,2,3
+q4-12-correct,116,Weekdays,correct,2,0,2,2,0,2,0,2
+q4-12-correct,117,Weekdays,correct,0,3,2,0,1,0,3,2
+q4-12-correct,118,Weekdays,correct,3,1,3,2,1,3,1,3
+q4-12-correct,119,Weekdays,correct,1,2,1,1,3,1,2,1
+q4-12-correct,120,Word length,correct,2,0,2,2,0,2,2,2
+q4-12-correct,121,Word length,correct,0,1,0,0,3,0,0,0
+q4-12-correct,122,Word length,correct,1,3,0,0,3,1,3,0
+q4-12-correct,123,Word length,correct,3,2,3,3,2,3,3,3
+q4-12-correct,124,Word length,correct,3,1,3,3,1,3,3,3
+q4-12-correct,125,Word length,correct,0,1,0,0,2,0,1,0
+q4-12-correct,126,Word length,correct,2,1,1,1,3,1,1,1
+q4-12-correct,127,Word length,correct,1,3,1,1,2,1,3,1
+q4-12-correct,128,Word length,correct,1,0,1,1,0,1,1,1
+q4-12-correct,129,Word length,correct,3,0,3,3,0,3,3,3
+q4-12-correct,130,Word length,correct,2,0,2,2,0,3,0,2
+q4-12-correct,131,Word length,correct,0,1,0,0,1,0,1,0
+q4-12-correct,132,Word length,correct,3,1,3,3,1,3,1,3
+q4-12-correct,133,Word length,correct,2,1,2,2,1,2,2,2
+q4-12-correct,134,Word length,correct,0,1,0,0,2,0,0,0
+q4-12-correct,135,Word length,correct,1,3,1,1,2,1,1,1
+q4-12-correct,136,Word length,correct,1,0,1,1,0,1,1,1
+q4-12-correct,137,Word length,correct,3,0,3,3,0,3,3,3
+q4-12-correct,138,Word length,correct,2,0,3,3,0,2,0,3
+q4-12-correct,139,Word length,correct,0,1,0,0,1,0,0,0
+q4-12-correct,140,Word length,correct,2,0,2,2,3,2,2,2
+q4-12-correct,141,Word length,correct,1,0,1,1,0,1,1,1
+q4-12-correct,142,Word length,correct,3,3,1,1,3,3,3,1
+q4-12-correct,143,Word length,correct,0,0,2,0,1,0,0,2
+q4-12-correct,144,Word length,correct,2,1,2,2,0,2,2,2
+q4-12-correct,145,Word length,correct,3,1,3,3,0,3,3,3
+q4-12-correct,146,Word length,correct,1,2,1,1,2,1,2,1
+q4-12-correct,147,Word length,correct,0,2,0,0,2,3,2,0
+q4-12-correct,148,Word length,correct,3,0,3,3,0,3,3,3
+q4-12-correct,149,Word length,correct,1,0,1,2,0,2,0,1
+q4-12-correct,150,Word length,correct,2,0,0,2,3,2,0,0
+q4-12-correct,151,Word length,correct,0,0,0,0,2,0,0,0
+q4-12-correct,152,Word length,correct,2,1,2,2,1,2,2,2
+q4-12-correct,153,Word length,correct,3,0,3,3,0,3,3,3
+q4-12-correct,154,Word length,correct,1,0,3,3,2,3,0,3
+q4-12-correct,155,Word length,correct,0,2,0,0,2,3,2,0
+q4-12-correct,156,Word length,correct,0,2,0,0,1,0,0,0
+q4-12-correct,157,Word length,correct,3,1,3,3,2,3,3,3
+q4-12-correct,158,Word length,correct,1,2,1,1,3,1,2,1
+q4-12-correct,159,Word length,correct,2,2,2,2,3,0,2,2
+q4-12-wrong,0,Subtraction,wrong,3,3,3,3,1,0,3,3
+q4-12-wrong,1,Subtraction,wrong,1,1,1,1,2,1,1,1
+q4-12-wrong,2,Subtraction,wrong,0,3,0,0,2,0,3,0
+q4-12-wrong,3,Subtraction,wrong,2,2,0,2,0,0,2,0
+q4-12-wrong,4,Subtraction,wrong,0,2,0,0,2,1,2,0
+q4-12-wrong,5,Subtraction,wrong,2,2,2,2,3,2,2,2
+q4-12-wrong,6,Subtraction,wrong,3,3,3,3,1,2,3,3
+q4-12-wrong,7,Subtraction,wrong,1,1,1,1,3,0,1,1
+q4-12-wrong,8,Subtraction,wrong,1,0,1,1,0,1,0,1
+q4-12-wrong,9,Subtraction,wrong,0,1,0,0,1,0,1,0
+q4-12-wrong,10,Subtraction,wrong,3,2,2,0,1,0,2,2
+q4-12-wrong,11,Subtraction,wrong,2,2,0,2,3,0,2,0
+q4-12-wrong,12,Subtraction,wrong,2,2,2,2,0,2,2,2
+q4-12-wrong,13,Subtraction,wrong,3,3,3,3,0,3,3,3
+q4-12-wrong,14,Subtraction,wrong,0,0,0,0,1,0,0,0
+q4-12-wrong,15,Subtraction,wrong,1,1,1,1,2,0,1,1
+q4-12-wrong,16,Subtraction,wrong,1,1,1,1,2,1,1,1
+q4-12-wrong,17,Subtraction,wrong,2,1,2,2,1,2,1,2
+q4-12-wrong,18,Subtraction,wrong,0,0,3,0,1,0,0,3
+q4-12-wrong,19,Subtraction,wrong,3,1,3,3,1,3,3,3
+q4-12-wrong,20,Subtraction,wrong,2,2,2,2,0,2,2,2
+q4-12-wrong,21,Subtraction,wrong,3,3,3,3,0,1,3,3
+q4-12-wrong,22,Subtraction,wrong,1,1,1,1,2,0,1,1
+q4-12-wrong,23,Subtraction,wrong,0,0,0,3,1,0,0,0
+q4-12-wrong,24,Subtraction,wrong,2,2,2,2,0,0,2,2
+q4-12-wrong,25,Subtraction,wrong,1,1,1,1,2,0,1,1
+q4-12-wrong,26,Subtraction,wrong,0,3,0,0,3,0,3,0
+q4-12-wrong,27,Subtraction,wrong,3,1,3,3,1,3,1,3
+q4-12-wrong,28,Subtraction,wrong,1,3,1,1,2,1,3,1
+q4-12-wrong,29,Subtraction,wrong,0,3,0,0,2,0,3,0
+q4-12-wrong,30,Subtraction,wrong,2,1,2,2,3,0,1,2
+q4-12-wrong,31,Subtraction,wrong,3,3,3,3,2,1,3,3
+q4-12-wrong,32,Subtraction,wrong,1,2,1,1,2,1,2,1
+q4-12-wrong,33,Subtraction,wrong,2,2,2,2,3,0,2,2
+q4-12-wrong,34,Subtraction,wrong,0,1,0,0,2,0,1,0
+q4-12-wrong,35,Subtraction,wrong,3,2,3,3,2,0,2,3
+q4-12-wrong,36,Subtraction,wrong,0,0,0,0,1,0,0,0
+q4-12-wrong,37,Subtraction,wrong,1,1,1,1,2,0,1,1
+q4-12-wrong,38,Subtraction,wrong,3,3,3,3,0,3,3,3
+q4-12-wrong,39,Subtraction,wrong,2,1,2,2,0,2,1,2
+q4-12-wrong,40,Roman numerals,wrong,2,2,1,0,2,0,2,1
+q4-12-wrong,41,Roman numerals,wrong,0,0,0,1,0,1,0,0
+q4-12-wrong,42,Roman numerals,wrong,1,1,0,0,3,0,1,0
+q4-12-wrong,43,Roman numerals,wrong,3,3,0,0,3,0,3,0
+q4-12-wrong,44,Roman numerals,wrong,2,2,2,3,2,0,2,2
+q4-12-wrong,45,Roman numerals,wrong,3,3,2,0,3,0,3,2
+q4-12-wrong,46,Roman numerals,wrong,1,1,0,0,1,0,1,0
+q4-12-wrong,47,Roman numerals,wrong,0,0,0,2,0,1,0,0
+q4-12-wrong,48,Roman numerals,wrong,2,2,1,0,2,0,2,1
+q4-12-wrong,49,Roman numerals,wrong,1,1,1,2,1,0,1,1
+q4-12-wrong,50,Roman numerals,wrong,3,3,1,1,0,0,3,1
+q4-12-wrong,51,Roman numerals,wrong,0,0,0,1,0,1,0,0
+q4-12-wrong,52,Roman numerals,wrong,2,2,2,0,2,0,2,2
+q4-12-wrong,53,Roman numerals,wrong,1,1,0,2,1,0,1,0
+q4-12-wrong,54,Roman numerals,wrong,3,3,3,0,1,3,3,3
+q4-12-wrong,55,Roman numerals,wrong,0,0,0,1,0,1,0,0
+q4-12-wrong,56,Roman numerals,wrong,3,3,3,0,2,0,3,3
+q4-12-wrong,57,Roman numerals,wrong,1,1,1,2,1,0,1,1
+q4-12-wrong,58,Roman numerals,wrong,0,0,0,1,2,1,0,0
+q4-12-wrong,59,Roman numerals,wrong,2,2,1,1,2,0,2,1
+q4-12-wrong,60,Roman numerals,wrong,1,1,1,3,0,0,1,1
+q4-12-wrong,61,Roman numerals,wrong,0,0,0,3,1,1,0,0
+q4-12-wrong,62,Roman numerals,wrong,3,3,3,1,0,3,3,3
+q4-12-wrong,63,Roman numerals,wrong,2,2,1,1,3,0,2,1
+q4-12-wrong,64,Roman numerals,wrong,3,3,3,1,3,1,3,3
+q4-12-wrong,65,Roman numerals,wrong,2,2,2,3,0,0,2,2
+q4-12-wrong,66,Roman numerals,wrong,0,0,0,1,0,1,0,0
+q4-12-wrong,67,Roman numerals,wrong,1,1,2,1,3,0,1,2
+q4-12-wrong,68,Roman numerals,wrong,1,1,1,1,2,0,1,1
+q4-12-wrong,69,Roman numerals,wrong,3,3,3,0,3,0,3,3
+q4-12-wrong,70,Roman numerals,wrong,0,0,0,2,0,2,0,0
+q4-12-wrong,71,Roman numerals,wrong,2,2,1,1,2,0,2,1
+q4-12-wrong,72,Roman numerals,wrong,2,2,2,3,2,0,2,2
+q4-12-wrong,73,Roman numerals,wrong,0,0,0,1,0,1,0,0
+q4-12-wrong,74,Roman numerals,wrong,1,1,1,2,1,0,1,1
+q4-12-wrong,75,Roman numerals,wrong,3,3,2,2,3,0,3,2
+q4-12-wrong,76,Roman numerals,wrong,2,2,2,1,3,0,2,2
+q4-12-wrong,77,Roman numerals,wrong,0,0,1,0,2,1,0,1
+q4-12-wrong,78,Roman numerals,wrong,3,3,1,1,3,0,3,1
+q4-12-wrong,79,Roman numerals,wrong,1,1,1,2,3,0,1,1
+q4-12-wrong,80,Weekdays,wrong,1,1,1,2,3,0,1,1
+q4-12-wrong,81,Weekdays,wrong,2,2,1,3,2,0,2,1
+q4-12-wrong,82,Weekdays,wrong,0,0,0,1,0,1,0,0
+q4-12-wrong,83,Weekdays,wrong,3,3,2,1,3,0,3,2
+q4-12-wrong,84,Weekdays,wrong,1,1,2,2,1,0,1,2
+q4-12-wrong,85,Weekdays,wrong,3,3,1,0,3,0,3,1
+q4-12-wrong,86,Weekdays,wrong,0,0,2,1,0,1,0,2
+q4-12-wrong,87,Weekdays,wrong,2,2,1,1,2,0,2,1
+q4-12-wrong,88,Weekdays,wrong,1,1,1,0,3,0,1,1
+q4-12-wrong,89,Weekdays,wrong,3,3,2,0,1,0,3,2
+q4-12-wrong,90,Weekdays,wrong,0,0,0,1,3,1,0,0
+q4-12-wrong,91,Weekdays,wrong,2,2,2,1,2,1,2,2
+q4-12-wrong,92,Weekdays,wrong,2,2,2,3,2,0,2,2
+q4-12-wrong,93,Weekdays,wrong,1,1,3,3,1,0,1,3
+q4-12-wrong,94,Weekdays,wrong,3,1,3,3,1,0,1,3
+q4-12-wrong,95,Weekdays,wrong,0,1,2,2,1,2,1,2
+q4-12-wrong,96,Weekdays,wrong,0,0,0,2,0,1,0,0
+q4-12-wrong,97,Weekdays,wrong,3,3,3,1,3,0,3,3
+q4-12-wrong,98,Weekdays,wrong,2,2,1,1,2,0,2,1
+q4-12-wrong,99,Weekdays,wrong,1,1,0,0,1,0,1,0
+q4-12-wrong,100,Weekdays,wrong,0,0,0,1,0,1,0,0
+q4-12-wrong,101,Weekdays,wrong,1,0,3,1,0,1,0,3
+q4-12-wrong,102,Weekdays,wrong,2,0,0,3,0,2,0,0
+q4-12-wrong,103,Weekdays,wrong,3,2,3,3,0,0,2,3
+q4-12-wrong,104,Weekdays,wrong,2,2,0,0,1,0,2,0
+q4-12-wrong,105,Weekdays,wrong,1,1,0,0,2,0,1,0
+q4-12-wrong,106,Weekdays,wrong,3,1,0,0,1,0,1,0
+q4-12-wrong,107,Weekdays,wrong,0,3,2,0,3,0,3,2
+q4-12-wrong,108,Weekdays,wrong,0,2,3,3,2,0,2,3
+q4-12-wrong,109,Weekdays,wrong,1,0,3,2,0,0,0,3
+q4-12-wrong,110,Weekdays,wrong,3,1,3,2,1,2,1,3
+q4-12-wrong,111,Weekdays,wrong,2,1,0,2,1,0,1,0
+q4-12-wrong,112,Weekdays,wrong,2,0,3,2,0,1,0,3
+q4-12-wrong,113,Weekdays,wrong,1,1,0,3,1,0,1,0
+q4-12-wrong,114,Weekdays,wrong,3,1,0,3,1,0,1,0
+q4-12-wrong,115,Weekdays,wrong,0,3,0,0,1,0,3,0
+q4-12-wrong,116,Weekdays,wrong,2,3,2,2,3,0,3,2
+q4-12-wrong,117,Weekdays,wrong,0,2,0,0,1,0,2,0
+q4-12-wrong,118,Weekdays,wrong,3,0,2,3,2,0,0,2
+q4-12-wrong,119,Weekdays,wrong,1,0,1,1,3,0,0,1
+q4-12-wrong,120,Word length,wrong,2,2,3,3,1,0,2,3
+q4-12-wrong,121,Word length,wrong,0,0,0,1,0,1,0,0
+q4-12-wrong,122,Word length,wrong,1,0,3,3,0,1,0,3
+q4-12-wrong,123,Word length,wrong,3,3,3,3,1,3,3,3
+q4-12-wrong,124,Word length,wrong,3,3,1,1,0,1,3,1
+q4-12-wrong,125,Word length,wrong,0,3,1,1,3,1,3,1
+q4-12-wrong,126,Word length,wrong,2,0,1,1,0,1,0,1
+q4-12-wrong,127,Word length,wrong,1,0,1,1,0,1,0,1
+q4-12-wrong,128,Word length,wrong,1,1,0,2,1,0,1,0
+q4-12-wrong,129,Word length,wrong,3,3,0,0,1,1,3,0
+q4-12-wrong,130,Word length,wrong,2,2,0,0,1,0,2,0
+q4-12-wrong,131,Word length,wrong,0,2,0,0,2,1,2,0
+q4-12-wrong,132,Word length,wrong,3,2,1,3,2,1,2,1
+q4-12-wrong,133,Word length,wrong,2,2,1,1,3,1,2,1
+q4-12-wrong,134,Word length,wrong,0,2,1,1,2,1,2,1
+q4-12-wrong,135,Word length,wrong,1,2,1,1,2,1,2,1
+q4-12-wrong,136,Word length,wrong,1,1,0,0,1,0,1,0
+q4-12-wrong,137,Word length,wrong,3,3,1,0,3,0,3,1
+q4-12-wrong,138,Word length,wrong,2,3,0,0,3,1,3,0
+q4-12-wrong,139,Word length,wrong,0,3,0,1,2,1,3,0
+q4-12-wrong,140,Word length,wrong,2,1,2,0,1,2,1,2
+q4-12-wrong,141,Word length,wrong,1,1,1,0,2,0,1,1
+q4-12-wrong,142,Word length,wrong,3,1,3,3,1,3,1,3
+q4-12-wrong,143,Word length,wrong,0,1,0,0,1,0,1,0
+q4-12-wrong,144,Word length,wrong,2,2,3,1,0,1,2,3
+q4-12-wrong,145,Word length,wrong,3,3,0,0,2,1,3,0
+q4-12-wrong,146,Word length,wrong,1,1,0,0,3,0,1,0
+q4-12-wrong,147,Word length,wrong,0,3,0,0,3,1,3,0
+q4-12-wrong,148,Word length,wrong,3,3,0,0,1,3,3,0
+q4-12-wrong,149,Word length,wrong,1,3,0,2,1,2,3,0
+q4-12-wrong,150,Word length,wrong,2,1,0,0,1,2,1,0
+q4-12-wrong,151,Word length,wrong,0,1,0,0,1,0,1,0
+q4-12-wrong,152,Word length,wrong,2,2,0,1,2,1,2,0
+q4-12-wrong,153,Word length,wrong,3,3,0,0,3,2,3,0
+q4-12-wrong,154,Word length,wrong,1,3,0,0,3,1,3,0
+q4-12-wrong,155,Word length,wrong,0,0,2,2,3,1,0,2
+q4-12-wrong,156,Word length,wrong,0,0,2,2,3,0,0,2
+q4-12-wrong,157,Word length,wrong,3,3,2,2,0,1,3,2
+q4-12-wrong,158,Word length,wrong,1,3,2,2,3,1,3,2
+q4-12-wrong,159,Word length,wrong,2,3,1,2,3,1,3,1
+q4-12-blind,0,Subtraction,correct,3,1,3,3,1,3,3,3
+q4-12-blind,1,Subtraction,correct,1,2,1,1,2,1,1,1
+q4-12-blind,2,Subtraction,incorrect,0,3,0,0,2,0,3,0
+q4-12-blind,3,Subtraction,incorrect,2,2,2,2,0,2,2,2
+q4-12-blind,4,Subtraction,correct,0,1,0,0,1,0,0,0
+q4-12-blind,5,Subtraction,incorrect,2,2,2,2,1,2,2,2
+q4-12-blind,6,Subtraction,correct,3,1,3,3,1,3,3,3
+q4-12-blind,7,Subtraction,incorrect,1,1,1,1,3,1,1,1
+q4-12-blind,8,Subtraction,incorrect,1,0,1,1,2,1,0,1
+q4-12-blind,9,Subtraction,incorrect,0,1,0,0,1,0,1,0
+q4-12-blind,10,Subtraction,correct,3,0,3,3,0,3,3,3
+q4-12-blind,11,Subtraction,correct,2,0,2,2,1,2,2,2
+q4-12-blind,12,Subtraction,incorrect,2,2,2,2,0,2,2,2
+q4-12-blind,13,Subtraction,correct,3,1,3,3,2,3,3,3
+q4-12-blind,14,Subtraction,correct,0,1,0,0,3,0,0,0
+q4-12-blind,15,Subtraction,incorrect,1,1,1,1,2,1,1,1
+q4-12-blind,16,Subtraction,incorrect,1,1,0,1,2,1,1,0
+q4-12-blind,17,Subtraction,correct,2,3,2,2,3,2,2,2
+q4-12-blind,18,Subtraction,incorrect,0,0,0,0,2,0,0,0
+q4-12-blind,19,Subtraction,correct,3,0,3,3,0,1,3,3
+q4-12-blind,20,Subtraction,correct,2,3,2,2,1,2,2,2
+q4-12-blind,21,Subtraction,correct,3,1,3,3,1,3,3,3
+q4-12-blind,22,Subtraction,incorrect,1,1,1,1,3,0,1,1
+q4-12-blind,23,Subtraction,incorrect,0,0,3,1,0,1,0,3
+q4-12-blind,24,Subtraction,correct,2,0,2,2,0,2,2,2
+q4-12-blind,25,Subtraction,incorrect,1,1,1,1,2,1,1,1
+q4-12-blind,26,Subtraction,correct,0,2,0,0,1,0,0,0
+q4-12-blind,27,Subtraction,incorrect,3,1,3,3,2,3,3,3
+q4-12-blind,28,Subtraction,correct,1,2,1,1,2,1,1,1
+q4-12-blind,29,Subtraction,incorrect,0,2,0,0,2,0,2,0
+q4-12-blind,30,Subtraction,correct,2,1,2,2,1,2,2,2
+q4-12-blind,31,Subtraction,incorrect,3,3,3,3,2,1,3,3
+q4-12-blind,32,Subtraction,incorrect,1,2,1,1,2,1,2,1
+q4-12-blind,33,Subtraction,correct,2,0,2,2,0,2,2,2
+q4-12-blind,34,Subtraction,incorrect,0,2,0,0,1,0,2,0
+q4-12-blind,35,Subtraction,correct,3,2,3,3,0,3,3,3
+q4-12-blind,36,Subtraction,incorrect,0,3,0,0,1,0,0,0
+q4-12-blind,37,Subtraction,correct,1,3,1,1,2,1,1,1
+q4-12-blind,38,Subtraction,correct,3,2,3,3,2,0,3,3
+q4-12-blind,39,Subtraction,incorrect,2,1,2,2,3,2,1,2
+q4-12-blind,40,Roman numerals,incorrect,2,2,1,0,2,0,2,1
+q4-12-blind,41,Roman numerals,correct,0,3,0,0,3,0,0,0
+q4-12-blind,42,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-12-blind,43,Roman numerals,correct,3,0,3,3,1,3,3,3
+q4-12-blind,44,Roman numerals,correct,2,0,2,2,0,2,2,2
+q4-12-blind,45,Roman numerals,incorrect,3,3,3,0,3,0,3,3
+q4-12-blind,46,Roman numerals,incorrect,1,1,1,0,1,0,1,1
+q4-12-blind,47,Roman numerals,correct,0,2,0,0,3,0,0,0
+q4-12-blind,48,Roman numerals,correct,2,1,2,2,1,2,2,2
+q4-12-blind,49,Roman numerals,incorrect,1,1,1,2,3,0,1,1
+q4-12-blind,50,Roman numerals,incorrect,3,3,3,1,3,0,3,3
+q4-12-blind,51,Roman numerals,correct,0,2,0,0,1,0,0,0
+q4-12-blind,52,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-12-blind,53,Roman numerals,correct,1,3,1,1,3,1,1,1
+q4-12-blind,54,Roman numerals,correct,3,1,3,3,1,3,3,3
+q4-12-blind,55,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-12-blind,56,Roman numerals,incorrect,3,3,3,0,2,0,3,3
+q4-12-blind,57,Roman numerals,incorrect,1,1,1,1,3,0,1,1
+q4-12-blind,58,Roman numerals,correct,0,3,0,0,2,0,0,0
+q4-12-blind,59,Roman numerals,correct,2,0,2,2,0,2,2,2
+q4-12-blind,60,Roman numerals,incorrect,1,1,1,3,1,0,1,1
+q4-12-blind,61,Roman numerals,correct,0,2,0,0,1,0,0,0
+q4-12-blind,62,Roman numerals,correct,3,1,3,3,1,3,3,3
+q4-12-blind,63,Roman numerals,incorrect,2,2,1,2,3,0,2,1
+q4-12-blind,64,Roman numerals,correct,3,1,3,3,2,3,3,3
+q4-12-blind,65,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-12-blind,66,Roman numerals,incorrect,0,0,3,1,0,1,0,3
+q4-12-blind,67,Roman numerals,correct,1,0,1,1,2,1,1,1
+q4-12-blind,68,Roman numerals,correct,1,0,1,1,3,1,1,1
+q4-12-blind,69,Roman numerals,incorrect,3,3,2,0,1,0,3,2
+q4-12-blind,70,Roman numerals,correct,0,1,0,0,1,0,0,0
+q4-12-blind,71,Roman numerals,incorrect,2,2,2,1,2,0,2,2
+q4-12-blind,72,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-12-blind,73,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-12-blind,74,Roman numerals,correct,1,3,1,1,3,1,1,1
+q4-12-blind,75,Roman numerals,correct,3,1,3,3,1,3,3,3
+q4-12-blind,76,Roman numerals,incorrect,2,2,1,3,2,0,2,1
+q4-12-blind,77,Roman numerals,correct,0,2,0,0,2,0,0,0
+q4-12-blind,78,Roman numerals,incorrect,3,3,3,0,3,0,3,3
+q4-12-blind,79,Roman numerals,correct,1,0,1,1,3,1,1,1
+q4-12-blind,80,Weekdays,correct,1,3,1,1,3,1,1,1
+q4-12-blind,81,Weekdays,correct,2,3,2,2,0,2,2,2
+q4-12-blind,82,Weekdays,incorrect,0,0,3,1,0,1,0,3
+q4-12-blind,83,Weekdays,incorrect,3,3,2,0,3,0,3,2
+q4-12-blind,84,Weekdays,incorrect,1,1,2,2,1,0,1,2
+q4-12-blind,85,Weekdays,correct,3,1,3,3,1,3,3,3
+q4-12-blind,86,Weekdays,incorrect,0,0,2,1,0,1,0,2
+q4-12-blind,87,Weekdays,correct,2,1,2,2,3,2,2,2
+q4-12-blind,88,Weekdays,incorrect,1,3,1,1,3,0,3,1
+q4-12-blind,89,Weekdays,correct,3,0,3,3,0,1,0,3
+q4-12-blind,90,Weekdays,incorrect,0,0,2,1,3,1,0,2
+q4-12-blind,91,Weekdays,correct,2,1,2,2,3,2,2,2
+q4-12-blind,92,Weekdays,correct,2,0,2,2,3,2,2,2
+q4-12-blind,93,Weekdays,correct,1,3,1,1,2,1,3,1
+q4-12-blind,94,Weekdays,incorrect,3,1,0,3,2,0,1,0
+q4-12-blind,95,Weekdays,incorrect,0,1,2,2,1,2,1,2
+q4-12-blind,96,Weekdays,correct,0,2,0,0,1,0,2,0
+q4-12-blind,97,Weekdays,correct,3,1,3,3,1,0,1,3
+q4-12-blind,98,Weekdays,incorrect,2,2,1,1,3,0,2,1
+q4-12-blind,99,Weekdays,incorrect,1,1,0,0,1,0,1,0
+q4-12-blind,100,Weekdays,correct,0,2,0,0,3,0,2,0
+q4-12-blind,101,Weekdays,correct,1,0,1,1,3,1,0,1
+q4-12-blind,102,Weekdays,incorrect,2,0,1,3,1,0,0,1
+q4-12-blind,103,Weekdays,incorrect,3,2,3,3,0,0,2,3
+q4-12-blind,104,Weekdays,correct,2,0,2,2,0,2,0,2
+q4-12-blind,105,Weekdays,correct,1,0,1,1,0,1,0,1
+q4-12-blind,106,Weekdays,incorrect,3,3,0,0,1,0,3,0
+q4-12-blind,107,Weekdays,incorrect,0,3,0,2,3,0,3,0
+q4-12-blind,108,Weekdays,incorrect,0,2,3,0,2,0,2,3
+q4-12-blind,109,Weekdays,correct,1,2,1,1,2,1,2,1
+q4-12-blind,110,Weekdays,incorrect,3,0,3,2,1,0,0,3
+q4-12-blind,111,Weekdays,correct,2,1,1,2,3,1,1,1
+q4-12-blind,112,Weekdays,incorrect,2,2,0,1,0,1,2,0
+q4-12-blind,113,Weekdays,correct,1,0,1,1,0,1,0,1
+q4-12-blind,114,Weekdays,incorrect,3,1,0,3,1,0,1,0
+q4-12-blind,115,Weekdays,correct,0,2,3,3,2,1,2,3
+q4-12-blind,116,Weekdays,incorrect,2,1,2,2,3,0,1,2
+q4-12-blind,117,Weekdays,correct,0,3,2,0,1,0,3,2
+q4-12-blind,118,Weekdays,incorrect,3,2,1,3,2,0,2,1
+q4-12-blind,119,Weekdays,correct,1,2,1,1,3,1,2,1
+q4-12-blind,120,Word length,incorrect,2,2,3,1,2,0,2,3
+q4-12-blind,121,Word length,correct,0,1,0,0,3,0,0,0
+q4-12-blind,122,Word length,incorrect,1,0,3,3,0,1,0,3
+q4-12-blind,123,Word length,correct,3,2,3,3,2,3,3,3
+q4-12-blind,124,Word length,correct,3,1,3,3,1,3,3,3
+q4-12-blind,125,Word length,correct,0,1,0,0,2,0,1,0
+q4-12-blind,126,Word length,incorrect,2,0,1,1,0,1,0,1
+q4-12-blind,127,Word length,incorrect,1,0,1,1,0,1,0,1
+q4-12-blind,128,Word length,correct,1,0,1,1,0,1,1,1
+q4-12-blind,129,Word length,correct,3,0,3,3,0,3,3,3
+q4-12-blind,130,Word length,incorrect,2,2,0,0,3,2,2,0
+q4-12-blind,131,Word length,incorrect,0,2,0,0,2,1,2,0
+q4-12-blind,132,Word length,incorrect,3,2,1,3,2,1,2,1
+q4-12-blind,133,Word length,incorrect,2,2,0,0,3,1,2,0
+q4-12-blind,134,Word length,correct,0,1,0,0,2,0,0,0
+q4-12-blind,135,Word length,correct,1,3,1,1,2,1,1,1
+q4-12-blind,136,Word length,incorrect,1,1,0,0,1,0,1,0
+q4-12-blind,137,Word length,correct,3,0,3,3,0,3,3,3
+q4-12-blind,138,Word length,correct,2,0,3,3,0,2,0,3
+q4-12-blind,139,Word length,incorrect,0,3,0,0,3,1,3,0
+q4-12-blind,140,Word length,incorrect,2,1,2,2,1,2,1,2
+q4-12-blind,141,Word length,incorrect,1,1,3,0,2,3,1,3
+q4-12-blind,142,Word length,correct,3,3,1,1,3,3,3,1
+q4-12-blind,143,Word length,correct,0,0,2,0,1,0,0,2
+q4-12-blind,144,Word length,incorrect,2,2,0,1,2,1,2,0
+q4-12-blind,145,Word length,correct,3,1,3,3,0,3,3,3
+q4-12-blind,146,Word length,correct,1,2,1,1,2,1,2,1
+q4-12-blind,147,Word length,incorrect,0,1,0,0,3,2,1,0
+q4-12-blind,148,Word length,incorrect,3,3,3,0,1,3,3,3
+q4-12-blind,149,Word length,incorrect,1,3,2,2,3,2,3,2
+q4-12-blind,150,Word length,correct,2,0,0,2,3,2,0,0
+q4-12-blind,151,Word length,correct,0,0,0,0,2,0,0,0
+q4-12-blind,152,Word length,incorrect,2,2,0,0,2,0,2,0
+q4-12-blind,153,Word length,correct,3,0,3,3,0,3,3,3
+q4-12-blind,154,Word length,correct,1,0,3,3,2,3,0,3
+q4-12-blind,155,Word length,incorrect,0,1,2,2,1,2,1,2
+q4-12-blind,156,Word length,correct,0,2,0,0,1,0,0,0
+q4-12-blind,157,Word length,correct,3,1,3,3,2,3,3,3
+q4-12-blind,158,Word length,incorrect,1,1,2,2,3,1,1,2
+q4-12-blind,159,Word length,incorrect,2,3,2,2,3,1,3,2
+q4-1-incorrect,0,Subtraction,incorrect,3,3,3,3,1,0,3,3
+q4-1-incorrect,1,Subtraction,incorrect,1,1,1,1,0,1,1,1
+q4-1-incorrect,2,Subtraction,incorrect,0,3,0,0,2,0,3,0
+q4-1-incorrect,3,Subtraction,incorrect,2,2,2,2,0,2,2,2
+q4-1-incorrect,4,Subtraction,incorrect,0,2,0,0,2,1,2,0
+q4-1-incorrect,5,Subtraction,incorrect,2,2,2,2,1,2,2,2
+q4-1-incorrect,6,Subtraction,incorrect,3,3,3,3,0,1,3,3
+q4-1-incorrect,7,Subtraction,incorrect,1,1,1,1,3,1,1,1
+q4-1-incorrect,8,Subtraction,incorrect,1,0,1,1,2,1,0,1
+q4-1-incorrect,9,Subtraction,incorrect,0,1,0,0,1,0,1,0
+q4-1-incorrect,10,Subtraction,incorrect,3,3,3,0,1,0,3,3
+q4-1-incorrect,11,Subtraction,incorrect,2,2,2,0,3,0,2,2
+q4-1-incorrect,12,Subtraction,incorrect,2,2,2,2,0,2,2,2
+q4-1-incorrect,13,Subtraction,incorrect,3,3,3,3,0,3,3,3
+q4-1-incorrect,14,Subtraction,incorrect,0,0,0,0,2,0,0,0
+q4-1-incorrect,15,Subtraction,incorrect,1,1,1,1,2,0,1,1
+q4-1-incorrect,16,Subtraction,incorrect,1,1,0,1,2,1,1,0
+q4-1-incorrect,17,Subtraction,incorrect,2,1,2,2,0,2,1,2
+q4-1-incorrect,18,Subtraction,incorrect,0,0,3,0,2,0,0,3
+q4-1-incorrect,19,Subtraction,incorrect,3,1,3,3,1,3,1,3
+q4-1-incorrect,20,Subtraction,incorrect,2,2,2,2,0,2,2,2
+q4-1-incorrect,21,Subtraction,incorrect,3,3,3,3,0,3,3,3
+q4-1-incorrect,22,Subtraction,incorrect,1,1,1,1,3,0,1,1
+q4-1-incorrect,23,Subtraction,incorrect,0,0,3,1,0,1,0,3
+q4-1-incorrect,24,Subtraction,incorrect,2,2,2,0,3,0,2,2
+q4-1-incorrect,25,Subtraction,incorrect,1,1,1,1,2,1,1,1
+q4-1-incorrect,26,Subtraction,incorrect,0,3,0,0,3,0,3,0
+q4-1-incorrect,27,Subtraction,incorrect,3,1,3,3,2,3,3,3
+q4-1-incorrect,28,Subtraction,incorrect,1,3,1,1,2,1,1,1
+q4-1-incorrect,29,Subtraction,incorrect,0,3,0,0,2,0,3,0
+q4-1-incorrect,30,Subtraction,incorrect,2,2,2,2,0,2,2,2
+q4-1-incorrect,31,Subtraction,incorrect,3,3,3,3,0,1,3,3
+q4-1-incorrect,32,Subtraction,incorrect,1,2,1,1,2,1,2,1
+q4-1-incorrect,33,Subtraction,incorrect,2,2,2,2,1,2,2,2
+q4-1-incorrect,34,Subtraction,incorrect,0,3,0,0,2,0,3,0
+q4-1-incorrect,35,Subtraction,incorrect,3,3,3,3,0,3,3,3
+q4-1-incorrect,36,Subtraction,incorrect,0,3,0,0,1,0,0,0
+q4-1-incorrect,37,Subtraction,incorrect,1,1,1,1,2,0,1,1
+q4-1-incorrect,38,Subtraction,incorrect,3,3,3,3,1,0,3,3
+q4-1-incorrect,39,Subtraction,incorrect,2,1,2,2,3,2,1,2
+q4-1-incorrect,40,Roman numerals,incorrect,2,2,1,0,2,0,2,1
+q4-1-incorrect,41,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-1-incorrect,42,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-1-incorrect,43,Roman numerals,incorrect,3,3,3,0,3,0,3,3
+q4-1-incorrect,44,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-1-incorrect,45,Roman numerals,incorrect,3,3,3,0,3,0,3,3
+q4-1-incorrect,46,Roman numerals,incorrect,1,1,1,0,1,0,1,1
+q4-1-incorrect,47,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-1-incorrect,48,Roman numerals,incorrect,2,2,1,3,2,0,2,1
+q4-1-incorrect,49,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-1-incorrect,50,Roman numerals,incorrect,3,3,3,1,3,0,3,3
+q4-1-incorrect,51,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-1-incorrect,52,Roman numerals,incorrect,2,2,2,0,2,0,2,2
+q4-1-incorrect,53,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-1-incorrect,54,Roman numerals,incorrect,3,3,3,0,3,0,3,3
+q4-1-incorrect,55,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-1-incorrect,56,Roman numerals,incorrect,3,3,3,0,2,0,3,3
+q4-1-incorrect,57,Roman numerals,incorrect,1,1,1,1,3,0,1,1
+q4-1-incorrect,58,Roman numerals,incorrect,0,0,3,1,0,1,0,3
+q4-1-incorrect,59,Roman numerals,incorrect,2,2,1,3,2,0,2,1
+q4-1-incorrect,60,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-1-incorrect,61,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-1-incorrect,62,Roman numerals,incorrect,3,3,3,3,0,3,3,3
+q4-1-incorrect,63,Roman numerals,incorrect,2,2,2,2,3,0,2,2
+q4-1-incorrect,64,Roman numerals,incorrect,3,3,3,1,3,0,3,3
+q4-1-incorrect,65,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-1-incorrect,66,Roman numerals,incorrect,0,0,2,1,0,1,0,2
+q4-1-incorrect,67,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-1-incorrect,68,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-1-incorrect,69,Roman numerals,incorrect,3,3,3,0,3,0,3,3
+q4-1-incorrect,70,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-1-incorrect,71,Roman numerals,incorrect,2,2,1,3,2,0,2,1
+q4-1-incorrect,72,Roman numerals,incorrect,2,2,2,3,2,0,2,2
+q4-1-incorrect,73,Roman numerals,incorrect,0,0,3,1,0,1,0,3
+q4-1-incorrect,74,Roman numerals,incorrect,1,1,0,2,1,0,1,0
+q4-1-incorrect,75,Roman numerals,incorrect,3,3,2,0,3,0,3,2
+q4-1-incorrect,76,Roman numerals,incorrect,2,2,1,3,2,0,2,1
+q4-1-incorrect,77,Roman numerals,incorrect,0,0,0,1,0,1,0,0
+q4-1-incorrect,78,Roman numerals,incorrect,3,3,1,0,3,0,3,1
+q4-1-incorrect,79,Roman numerals,incorrect,1,1,1,2,1,0,1,1
+q4-1-incorrect,80,Weekdays,incorrect,1,1,1,2,3,0,1,1
+q4-1-incorrect,81,Weekdays,incorrect,2,2,1,3,2,0,2,1
+q4-1-incorrect,82,Weekdays,incorrect,0,0,3,1,0,1,0,3
+q4-1-incorrect,83,Weekdays,incorrect,3,3,0,0,3,0,3,0
+q4-1-incorrect,84,Weekdays,incorrect,1,1,2,2,1,0,1,2
+q4-1-incorrect,85,Weekdays,incorrect,3,3,2,0,3,0,3,2
+q4-1-incorrect,86,Weekdays,incorrect,0,0,2,1,0,1,0,2
+q4-1-incorrect,87,Weekdays,incorrect,2,0,1,1,0,1,0,1
+q4-1-incorrect,88,Weekdays,incorrect,1,1,1,2,3,0,1,1
+q4-1-incorrect,89,Weekdays,incorrect,3,3,2,0,1,0,3,2
+q4-1-incorrect,90,Weekdays,incorrect,0,0,2,1,3,1,0,2
+q4-1-incorrect,91,Weekdays,incorrect,2,2,3,3,2,0,2,3
+q4-1-incorrect,92,Weekdays,incorrect,2,2,0,3,2,0,2,0
+q4-1-incorrect,93,Weekdays,incorrect,1,1,0,3,2,0,1,0
+q4-1-incorrect,94,Weekdays,incorrect,3,3,0,3,1,0,3,0
+q4-1-incorrect,95,Weekdays,incorrect,0,1,2,2,1,2,1,2
+q4-1-incorrect,96,Weekdays,incorrect,0,0,0,1,3,1,0,0
+q4-1-incorrect,97,Weekdays,incorrect,3,3,3,1,0,1,3,3
+q4-1-incorrect,98,Weekdays,incorrect,2,2,1,1,3,2,2,1
+q4-1-incorrect,99,Weekdays,incorrect,1,1,0,0,1,0,1,0
+q4-1-incorrect,100,Weekdays,incorrect,0,0,0,1,0,1,0,0
+q4-1-incorrect,101,Weekdays,incorrect,1,0,0,1,0,1,0,0
+q4-1-incorrect,102,Weekdays,incorrect,2,2,0,3,1,0,2,0
+q4-1-incorrect,103,Weekdays,incorrect,3,2,3,3,0,0,2,3
+q4-1-incorrect,104,Weekdays,incorrect,2,2,1,1,2,1,2,1
+q4-1-incorrect,105,Weekdays,incorrect,1,1,0,0,2,0,1,0
+q4-1-incorrect,106,Weekdays,incorrect,3,1,0,0,1,0,1,0
+q4-1-incorrect,107,Weekdays,incorrect,0,3,3,2,3,2,3,3
+q4-1-incorrect,108,Weekdays,incorrect,0,2,3,0,2,0,2,3
+q4-1-incorrect,109,Weekdays,incorrect,1,0,3,1,2,0,0,3
+q4-1-incorrect,110,Weekdays,incorrect,3,1,3,3,1,0,1,3
+q4-1-incorrect,111,Weekdays,incorrect,2,1,2,2,1,0,1,2
+q4-1-incorrect,112,Weekdays,incorrect,2,0,0,1,0,1,0,0
+q4-1-incorrect,113,Weekdays,incorrect,1,1,0,0,1,0,1,0
+q4-1-incorrect,114,Weekdays,incorrect,3,1,0,3,1,0,1,0
+q4-1-incorrect,115,Weekdays,incorrect,0,3,0,0,1,0,3,0
+q4-1-incorrect,116,Weekdays,incorrect,2,2,2,2,3,0,2,2
+q4-1-incorrect,117,Weekdays,incorrect,0,2,1,0,1,0,2,1
+q4-1-incorrect,118,Weekdays,incorrect,3,2,1,3,2,0,2,1
+q4-1-incorrect,119,Weekdays,incorrect,1,2,1,1,3,1,2,1
+q4-1-incorrect,120,Word length,incorrect,2,2,3,1,2,0,2,3
+q4-1-incorrect,121,Word length,incorrect,0,0,3,3,0,1,0,3
+q4-1-incorrect,122,Word length,incorrect,1,0,3,3,0,1,0,3
+q4-1-incorrect,123,Word length,incorrect,3,3,2,2,1,2,3,2
+q4-1-incorrect,124,Word length,incorrect,3,0,3,3,2,1,0,3
+q4-1-incorrect,125,Word length,incorrect,0,3,0,0,2,1,3,0
+q4-1-incorrect,126,Word length,incorrect,2,0,1,1,2,1,0,1
+q4-1-incorrect,127,Word length,incorrect,1,0,1,1,0,1,0,1
+q4-1-incorrect,128,Word length,incorrect,1,1,0,0,3,0,1,0
+q4-1-incorrect,129,Word length,incorrect,3,3,3,2,1,2,3,3
+q4-1-incorrect,130,Word length,incorrect,2,2,0,0,3,2,2,0
+q4-1-incorrect,131,Word length,incorrect,0,2,0,0,2,1,2,0
+q4-1-incorrect,132,Word length,incorrect,3,2,1,1,2,1,2,1
+q4-1-incorrect,133,Word length,incorrect,2,2,0,1,3,1,2,0
+q4-1-incorrect,134,Word length,incorrect,0,2,1,1,2,1,2,1
+q4-1-incorrect,135,Word length,incorrect,1,0,1,1,2,1,0,1
+q4-1-incorrect,136,Word length,incorrect,1,1,0,0,3,0,1,0
+q4-1-incorrect,137,Word length,incorrect,3,3,0,0,1,3,3,0
+q4-1-incorrect,138,Word length,incorrect,2,3,0,0,3,2,3,0
+q4-1-incorrect,139,Word length,incorrect,0,0,0,1,3,1,0,0
+q4-1-incorrect,140,Word length,incorrect,2,2,3,0,1,0,2,3
+q4-1-incorrect,141,Word length,incorrect,1,2,0,3,2,3,2,0
+q4-1-incorrect,142,Word length,incorrect,3,2,3,3,1,3,2,3
+q4-1-incorrect,143,Word length,incorrect,0,1,0,0,1,3,1,0
+q4-1-incorrect,144,Word length,incorrect,2,2,0,1,2,1,2,0
+q4-1-incorrect,145,Word length,incorrect,3,2,0,0,2,1,2,0
+q4-1-incorrect,146,Word length,incorrect,1,1,0,0,3,2,1,0
+q4-1-incorrect,147,Word length,incorrect,0,1,0,0,3,2,1,0
+q4-1-incorrect,148,Word length,incorrect,3,3,3,3,1,3,3,3
+q4-1-incorrect,149,Word length,incorrect,1,3,2,2,3,2,3,2
+q4-1-incorrect,150,Word length,incorrect,2,1,2,0,3,2,1,2
+q4-1-incorrect,151,Word length,incorrect,0,3,0,0,1,2,3,0
+q4-1-incorrect,152,Word length,incorrect,2,2,0,0,2,1,2,0
+q4-1-incorrect,153,Word length,incorrect,3,3,2,2,3,2,3,2
+q4-1-incorrect,154,Word length,incorrect,1,3,0,0,3,1,3,0
+q4-1-incorrect,155,Word length,incorrect,0,0,2,0,1,2,0,2
+q4-1-incorrect,156,Word length,incorrect,0,0,2,2,3,1,0,2
+q4-1-incorrect,157,Word length,incorrect,3,0,2,2,0,1,0,2
+q4-1-incorrect,158,Word length,incorrect,1,3,2,2,3,1,3,2
+q4-1-incorrect,159,Word length,incorrect,2,3,2,1,3,1,3,2
+q3-12-incorrect,0,Subtraction,incorrect,3,1,3,0,1,3,1,3
+q3-12-incorrect,1,Subtraction,incorrect,1,0,2,2,0,2,0,2
+q3-12-incorrect,2,Subtraction,incorrect,0,3,2,0,3,1,3,2
+q3-12-incorrect,3,Subtraction,incorrect,2,3,1,2,3,2,3,1
+q3-12-incorrect,4,Subtraction,incorrect,0,1,2,2,1,2,1,2
+q3-12-incorrect,5,Subtraction,incorrect,2,0,2,2,1,2,0,2
+q3-12-incorrect,6,Subtraction,incorrect,3,3,0,0,1,2,3,0
+q3-12-incorrect,7,Subtraction,incorrect,1,1,2,2,3,2,1,2
+q3-12-incorrect,8,Subtraction,incorrect,1,0,2,1,0,2,0,2
+q3-12-incorrect,9,Subtraction,incorrect,0,0,3,2,1,2,0,3
+q3-12-incorrect,10,Subtraction,incorrect,3,2,2,1,3,2,2,2
+q3-12-incorrect,11,Subtraction,incorrect,2,0,2,2,0,2,0,2
+q3-12-incorrect,12,Subtraction,incorrect,2,0,1,1,0,2,0,1
+q3-12-incorrect,13,Subtraction,incorrect,3,3,1,1,3,1,3,1
+q3-12-incorrect,14,Subtraction,incorrect,0,3,0,0,3,1,3,0
+q3-12-incorrect,15,Subtraction,incorrect,1,0,3,3,0,1,0,3
+q3-12-incorrect,16,Subtraction,incorrect,1,1,0,0,2,0,1,0
+q3-12-incorrect,17,Subtraction,incorrect,2,1,2,2,1,2,1,2
+q3-12-incorrect,18,Subtraction,incorrect,0,1,3,0,1,2,1,3
+q3-12-incorrect,19,Subtraction,incorrect,3,1,3,3,1,3,1,3
+q3-12-incorrect,20,Subtraction,incorrect,2,3,1,1,3,1,3,1
+q3-12-incorrect,21,Subtraction,incorrect,3,3,1,1,2,1,3,1
+q3-12-incorrect,22,Subtraction,incorrect,1,3,1,1,2,1,3,1
+q3-12-incorrect,23,Subtraction,incorrect,0,0,1,1,2,1,0,1
+q3-12-incorrect,24,Subtraction,incorrect,2,2,0,0,2,0,2,0
+q3-12-incorrect,25,Subtraction,incorrect,1,3,2,1,3,1,3,2
+q3-12-incorrect,26,Subtraction,incorrect,0,3,2,2,3,2,3,2
+q3-12-incorrect,27,Subtraction,incorrect,3,3,2,2,0,2,3,2
+q3-12-incorrect,28,Subtraction,incorrect,1,0,1,1,0,2,0,1
+q3-12-incorrect,29,Subtraction,incorrect,0,3,2,1,3,1,3,2
+q3-12-incorrect,30,Subtraction,incorrect,2,2,1,1,3,1,2,1
+q3-12-incorrect,31,Subtraction,incorrect,3,2,1,1,2,3,2,1
+q3-12-incorrect,32,Subtraction,incorrect,1,3,3,2,3,2,3,3
+q3-12-incorrect,33,Subtraction,incorrect,2,0,1,2,3,2,0,1
+q3-12-incorrect,34,Subtraction,incorrect,0,3,3,0,1,2,3,3
+q3-12-incorrect,35,Subtraction,incorrect,3,1,3,3,1,3,1,3
+q3-12-incorrect,36,Subtraction,incorrect,0,0,0,1,2,1,0,0
+q3-12-incorrect,37,Subtraction,incorrect,1,0,3,3,2,3,0,3
+q3-12-incorrect,38,Subtraction,incorrect,3,2,1,3,2,1,2,1
+q3-12-incorrect,39,Subtraction,incorrect,2,0,3,3,0,3,0,3
+q3-12-incorrect,40,Roman numerals,incorrect,2,2,1,1,2,0,2,1
+q3-12-incorrect,41,Roman numerals,incorrect,0,0,2,2,0,1,0,2
+q3-12-incorrect,42,Roman numerals,incorrect,1,1,2,2,1,2,1,2
+q3-12-incorrect,43,Roman numerals,incorrect,3,3,2,0,3,0,3,2
+q3-12-incorrect,44,Roman numerals,incorrect,2,2,3,0,2,3,2,3
+q3-12-incorrect,45,Roman numerals,incorrect,3,3,0,2,3,2,3,0
+q3-12-incorrect,46,Roman numerals,incorrect,1,1,3,3,1,3,1,3
+q3-12-incorrect,47,Roman numerals,incorrect,0,0,3,3,0,3,0,3
+q3-12-incorrect,48,Roman numerals,incorrect,2,2,3,3,2,1,2,3
+q3-12-incorrect,49,Roman numerals,incorrect,1,1,0,0,1,0,1,0
+q3-12-incorrect,50,Roman numerals,incorrect,3,3,0,2,3,1,3,0
+q3-12-incorrect,51,Roman numerals,incorrect,0,0,2,2,0,2,0,2
+q3-12-incorrect,52,Roman numerals,incorrect,2,2,3,3,2,0,2,3
+q3-12-incorrect,53,Roman numerals,incorrect,1,1,3,3,1,3,1,3
+q3-12-incorrect,54,Roman numerals,incorrect,3,3,1,0,3,0,3,1
+q3-12-incorrect,55,Roman numerals,incorrect,0,0,3,3,0,3,0,3
+q3-12-incorrect,56,Roman numerals,incorrect,3,3,2,1,3,0,3,2
+q3-12-incorrect,57,Roman numerals,incorrect,1,1,0,0,1,0,1,0
+q3-12-incorrect,58,Roman numerals,incorrect,0,0,2,2,0,2,0,2
+q3-12-incorrect,59,Roman numerals,incorrect,2,2,1,1,2,0,2,1
+q3-12-incorrect,60,Roman numerals,incorrect,1,1,0,0,1,0,1,0
+q3-12-incorrect,61,Roman numerals,incorrect,0,0,3,3,0,1,0,3
+q3-12-incorrect,62,Roman numerals,incorrect,3,3,1,2,3,2,3,1
+q3-12-incorrect,63,Roman numerals,incorrect,2,2,0,0,2,3,2,0
+q3-12-incorrect,64,Roman numerals,incorrect,3,3,0,0,3,0,3,0
+q3-12-incorrect,65,Roman numerals,incorrect,2,2,3,3,2,0,2,3
+q3-12-incorrect,66,Roman numerals,incorrect,0,0,3,3,0,3,0,3
+q3-12-incorrect,67,Roman numerals,incorrect,1,1,3,3,1,0,1,3
+q3-12-incorrect,68,Roman numerals,incorrect,1,1,0,3,1,0,1,0
+q3-12-incorrect,69,Roman numerals,incorrect,3,3,1,1,3,1,3,1
+q3-12-incorrect,70,Roman numerals,incorrect,0,0,1,1,0,1,0,1
+q3-12-incorrect,71,Roman numerals,incorrect,2,2,1,1,2,1,2,1
+q3-12-incorrect,72,Roman numerals,incorrect,2,2,0,0,2,0,2,0
+q3-12-incorrect,73,Roman numerals,incorrect,0,0,3,1,0,1,0,3
+q3-12-incorrect,74,Roman numerals,incorrect,1,1,0,3,1,0,1,0
+q3-12-incorrect,75,Roman numerals,incorrect,3,3,0,1,3,1,3,0
+q3-12-incorrect,76,Roman numerals,incorrect,2,2,0,0,2,0,2,0
+q3-12-incorrect,77,Roman numerals,incorrect,0,0,3,2,0,2,0,3
+q3-12-incorrect,78,Roman numerals,incorrect,3,3,0,0,3,0,3,0
+q3-12-incorrect,79,Roman numerals,incorrect,1,1,2,3,1,2,1,2
+q3-12-incorrect,80,Weekdays,incorrect,1,3,3,3,2,0,3,3
+q3-12-incorrect,81,Weekdays,incorrect,2,2,1,3,2,0,2,1
+q3-12-incorrect,82,Weekdays,incorrect,0,3,1,1,3,1,3,1
+q3-12-incorrect,83,Weekdays,incorrect,3,3,2,1,3,1,3,2
+q3-12-incorrect,84,Weekdays,incorrect,1,3,2,2,3,0,3,2
+q3-12-incorrect,85,Weekdays,incorrect,3,3,1,1,3,1,3,1
+q3-12-incorrect,86,Weekdays,incorrect,0,0,1,1,0,1,0,1
+q3-12-incorrect,87,Weekdays,incorrect,2,0,1,1,0,1,0,1
+q3-12-incorrect,88,Weekdays,incorrect,1,0,3,2,3,0,0,3
+q3-12-incorrect,89,Weekdays,incorrect,3,3,1,2,3,1,3,1
+q3-12-incorrect,90,Weekdays,incorrect,0,0,2,1,0,1,0,2
+q3-12-incorrect,91,Weekdays,incorrect,2,2,1,1,2,1,1,1
+q3-12-incorrect,92,Weekdays,incorrect,2,1,0,3,2,0,1,0
+q3-12-incorrect,93,Weekdays,incorrect,1,1,3,3,2,0,1,3
+q3-12-incorrect,94,Weekdays,incorrect,3,0,0,3,2,0,0,0
+q3-12-incorrect,95,Weekdays,incorrect,0,0,2,2,3,2,0,2
+q3-12-incorrect,96,Weekdays,incorrect,0,3,1,1,3,1,3,1
+q3-12-incorrect,97,Weekdays,incorrect,3,3,1,1,3,1,3,1
+q3-12-incorrect,98,Weekdays,incorrect,2,2,1,1,2,1,2,1
+q3-12-incorrect,99,Weekdays,incorrect,1,1,0,3,1,0,1,0
+q3-12-incorrect,100,Weekdays,incorrect,0,0,0,2,0,2,0,0
+q3-12-incorrect,101,Weekdays,incorrect,1,0,0,2,0,2,0,0
+q3-12-incorrect,102,Weekdays,incorrect,2,1,3,0,1,2,1,3
+q3-12-incorrect,103,Weekdays,incorrect,3,1,3,0,1,3,1,3
+q3-12-incorrect,104,Weekdays,incorrect,2,0,1,1,0,1,0,1
+q3-12-incorrect,105,Weekdays,incorrect,1,0,1,1,3,0,0,1
+q3-12-incorrect,106,Weekdays,incorrect,3,3,2,2,3,0,3,2
+q3-12-incorrect,107,Weekdays,incorrect,0,0,1,2,0,2,0,1
+q3-12-incorrect,108,Weekdays,incorrect,0,2,0,0,3,0,2,0
+q3-12-incorrect,109,Weekdays,incorrect,1,2,2,3,2,0,2,2
+q3-12-incorrect,110,Weekdays,incorrect,3,1,2,2,1,2,1,2
+q3-12-incorrect,111,Weekdays,incorrect,2,1,2,2,1,2,1,2
+q3-12-incorrect,112,Weekdays,incorrect,2,0,2,2,0,1,0,2
+q3-12-incorrect,113,Weekdays,incorrect,1,0,1,2,0,2,0,1
+q3-12-incorrect,114,Weekdays,incorrect,3,1,0,0,3,0,1,0
+q3-12-incorrect,115,Weekdays,incorrect,0,1,0,0,3,0,1,0
+q3-12-incorrect,116,Weekdays,incorrect,2,3,2,2,1,2,3,2
+q3-12-incorrect,117,Weekdays,incorrect,0,1,3,0,1,0,1,3
+q3-12-incorrect,118,Weekdays,incorrect,3,1,1,3,1,2,1,1
+q3-12-incorrect,119,Weekdays,incorrect,1,2,1,1,3,2,2,1
+q3-12-incorrect,120,Word length,incorrect,2,2,0,3,2,0,2,0
+q3-12-incorrect,121,Word length,incorrect,0,0,2,3,0,1,0,2
+q3-12-incorrect,122,Word length,incorrect,1,0,2,2,0,2,0,2
+q3-12-incorrect,123,Word length,incorrect,3,3,2,2,3,3,3,2
+q3-12-incorrect,124,Word length,incorrect,3,3,1,1,0,1,3,1
+q3-12-incorrect,125,Word length,incorrect,0,0,3,3,0,1,0,3
+q3-12-incorrect,126,Word length,incorrect,2,2,3,3,2,1,2,3
+q3-12-incorrect,127,Word length,incorrect,1,0,3,3,0,3,0,3
+q3-12-incorrect,128,Word length,incorrect,1,1,3,2,1,0,1,3
+q3-12-incorrect,129,Word length,incorrect,3,3,1,2,3,0,3,1
+q3-12-incorrect,130,Word length,incorrect,2,2,1,0,2,0,2,1
+q3-12-incorrect,131,Word length,incorrect,0,2,1,3,2,1,2,1
+q3-12-incorrect,132,Word length,incorrect,3,3,2,0,3,1,3,2
+q3-12-incorrect,133,Word length,incorrect,2,2,0,3,2,1,2,0
+q3-12-incorrect,134,Word length,incorrect,0,0,3,3,0,1,0,3
+q3-12-incorrect,135,Word length,incorrect,1,1,3,3,1,3,1,3
+q3-12-incorrect,136,Word length,incorrect,1,1,3,2,1,0,1,3
+q3-12-incorrect,137,Word length,incorrect,3,3,1,2,3,0,3,1
+q3-12-incorrect,138,Word length,incorrect,2,2,0,0,2,0,2,0
+q3-12-incorrect,139,Word length,incorrect,0,0,3,3,0,1,0,3
+q3-12-incorrect,140,Word length,incorrect,2,2,3,3,2,0,2,3
+q3-12-incorrect,141,Word length,incorrect,1,1,3,3,1,0,1,3
+q3-12-incorrect,142,Word length,incorrect,3,3,2,2,3,2,3,2
+q3-12-incorrect,143,Word length,incorrect,0,0,2,2,3,1,0,2
+q3-12-incorrect,144,Word length,incorrect,2,2,1,3,2,0,2,1
+q3-12-incorrect,145,Word length,incorrect,3,3,1,0,3,1,3,1
+q3-12-incorrect,146,Word length,incorrect,1,1,0,0,1,0,1,0
+q3-12-incorrect,147,Word length,incorrect,0,0,2,3,0,1,0,2
+q3-12-incorrect,148,Word length,incorrect,3,1,1,3,1,3,1,1
+q3-12-incorrect,149,Word length,incorrect,1,1,0,3,1,3,1,0
+q3-12-incorrect,150,Word length,incorrect,2,2,3,3,2,1,2,3
+q3-12-incorrect,151,Word length,incorrect,0,0,3,3,2,1,0,3
+q3-12-incorrect,152,Word length,incorrect,2,2,1,3,2,0,2,1
+q3-12-incorrect,153,Word length,incorrect,3,3,1,0,3,1,3,1
+q3-12-incorrect,154,Word length,incorrect,1,1,0,0,1,0,1,0
+q3-12-incorrect,155,Word length,incorrect,0,0,2,2,0,1,0,2
+q3-12-incorrect,156,Word length,incorrect,0,2,0,3,2,1,2,0
+q3-12-incorrect,157,Word length,incorrect,3,3,1,0,3,1,3,1
+q3-12-incorrect,158,Word length,incorrect,1,1,0,0,1,2,1,0
+q3-12-incorrect,159,Word length,incorrect,2,2,0,0,1,0,2,0
+q3-12-correct,0,Subtraction,correct,3,2,3,3,2,3,3,3
+q3-12-correct,1,Subtraction,correct,1,3,1,1,2,1,1,1
+q3-12-correct,2,Subtraction,correct,0,2,0,0,1,0,0,0
+q3-12-correct,3,Subtraction,correct,2,0,2,2,0,2,2,2
+q3-12-correct,4,Subtraction,correct,0,3,0,0,3,0,0,0
+q3-12-correct,5,Subtraction,correct,2,3,2,2,3,2,3,2
+q3-12-correct,6,Subtraction,correct,3,1,3,3,0,3,1,3
+q3-12-correct,7,Subtraction,correct,1,3,1,1,2,1,1,1
+q3-12-correct,8,Subtraction,correct,1,2,1,1,2,0,2,1
+q3-12-correct,9,Subtraction,correct,0,2,0,0,2,0,2,0
+q3-12-correct,10,Subtraction,correct,3,0,3,3,0,2,0,3
+q3-12-correct,11,Subtraction,correct,2,0,2,2,0,2,2,2
+q3-12-correct,12,Subtraction,correct,2,1,2,2,3,2,2,2
+q3-12-correct,13,Subtraction,correct,3,1,3,3,0,3,3,3
+q3-12-correct,14,Subtraction,correct,0,1,3,3,1,3,1,3
+q3-12-correct,15,Subtraction,correct,1,3,1,1,3,1,1,1
+q3-12-correct,16,Subtraction,correct,1,0,1,1,0,1,0,1
+q3-12-correct,17,Subtraction,correct,2,0,2,2,3,2,0,2
+q3-12-correct,18,Subtraction,correct,0,3,0,0,3,0,0,0
+q3-12-correct,19,Subtraction,correct,3,0,3,3,0,3,0,3
+q3-12-correct,20,Subtraction,correct,2,1,2,2,1,2,1,2
+q3-12-correct,21,Subtraction,correct,3,1,3,3,1,3,3,3
+q3-12-correct,22,Subtraction,correct,1,0,1,1,0,1,1,1
+q3-12-correct,23,Subtraction,correct,0,1,0,0,1,0,1,0
+q3-12-correct,24,Subtraction,correct,2,0,2,2,3,2,2,2
+q3-12-correct,25,Subtraction,correct,1,2,1,1,2,3,2,1
+q3-12-correct,26,Subtraction,correct,0,2,0,0,2,0,0,0
+q3-12-correct,27,Subtraction,correct,3,2,3,3,2,3,2,3
+q3-12-correct,28,Subtraction,correct,1,2,1,1,2,0,2,1
+q3-12-correct,29,Subtraction,correct,0,1,0,0,1,0,0,0
+q3-12-correct,30,Subtraction,correct,2,3,2,2,3,2,2,2
+q3-12-correct,31,Subtraction,correct,3,1,3,3,1,3,3,3
+q3-12-correct,32,Subtraction,correct,1,2,1,1,2,3,2,1
+q3-12-correct,33,Subtraction,correct,2,0,2,2,0,2,0,2
+q3-12-correct,34,Subtraction,correct,0,2,0,0,2,3,2,0
+q3-12-correct,35,Subtraction,correct,3,0,3,3,0,3,0,3
+q3-12-correct,36,Subtraction,correct,0,2,0,0,2,0,2,0
+q3-12-correct,37,Subtraction,correct,1,3,1,1,2,1,1,1
+q3-12-correct,38,Subtraction,correct,3,2,3,3,2,3,2,3
+q3-12-correct,39,Subtraction,correct,2,3,2,2,3,2,2,2
+q3-12-correct,40,Roman numerals,correct,2,3,2,2,3,2,2,2
+q3-12-correct,41,Roman numerals,correct,0,1,0,0,3,0,0,0
+q3-12-correct,42,Roman numerals,correct,1,2,1,1,3,1,1,1
+q3-12-correct,43,Roman numerals,correct,3,0,3,3,0,3,3,3
+q3-12-correct,44,Roman numerals,correct,2,3,2,2,0,2,2,2
+q3-12-correct,45,Roman numerals,correct,3,0,3,3,0,3,3,3
+q3-12-correct,46,Roman numerals,correct,1,2,1,1,2,1,1,1
+q3-12-correct,47,Roman numerals,correct,0,1,0,0,2,0,0,0
+q3-12-correct,48,Roman numerals,correct,2,3,2,2,1,2,2,2
+q3-12-correct,49,Roman numerals,correct,1,2,1,1,2,1,1,1
+q3-12-correct,50,Roman numerals,correct,3,0,3,3,0,3,3,3
+q3-12-correct,51,Roman numerals,correct,0,1,0,0,1,0,0,0
+q3-12-correct,52,Roman numerals,correct,2,3,2,2,3,2,2,2
+q3-12-correct,53,Roman numerals,correct,1,2,1,1,2,1,1,1
+q3-12-correct,54,Roman numerals,correct,3,0,3,3,0,3,3,3
+q3-12-correct,55,Roman numerals,correct,0,1,0,0,2,0,0,0
+q3-12-correct,56,Roman numerals,correct,3,0,3,3,1,3,3,3
+q3-12-correct,57,Roman numerals,correct,1,2,1,1,2,1,1,1
+q3-12-correct,58,Roman numerals,correct,0,1,0,0,2,0,0,0
+q3-12-correct,59,Roman numerals,correct,2,1,2,2,1,2,2,2
+q3-12-correct,60,Roman numerals,correct,1,2,1,1,2,1,1,1
+q3-12-correct,61,Roman numerals,correct,0,1,0,0,2,0,0,0
+q3-12-correct,62,Roman numerals,correct,3,0,3,3,0,3,3,3
+q3-12-correct,63,Roman numerals,correct,2,0,2,2,0,2,2,2
+q3-12-correct,64,Roman numerals,correct,3,1,3,3,1,3,3,3
+q3-12-correct,65,Roman numerals,correct,2,3,2,2,3,2,2,2
+q3-12-correct,66,Roman numerals,correct,0,1,0,0,1,0,0,0
+q3-12-correct,67,Roman numerals,correct,1,2,1,1,3,1,1,1
+q3-12-correct,68,Roman numerals,correct,1,2,1,1,2,1,1,1
+q3-12-correct,69,Roman numerals,correct,3,0,3,3,1,3,3,3
+q3-12-correct,70,Roman numerals,correct,0,1,0,0,1,0,0,0
+q3-12-correct,71,Roman numerals,correct,2,1,2,2,1,2,2,2
+q3-12-correct,72,Roman numerals,correct,2,3,2,2,3,2,2,2
+q3-12-correct,73,Roman numerals,correct,0,1,0,0,1,0,0,0
+q3-12-correct,74,Roman numerals,correct,1,3,1,1,3,1,1,1
+q3-12-correct,75,Roman numerals,correct,3,0,3,3,1,3,3,3
+q3-12-correct,76,Roman numerals,correct,2,3,2,2,3,2,2,2
+q3-12-correct,77,Roman numerals,correct,0,1,0,0,2,0,0,0
+q3-12-correct,78,Roman numerals,correct,3,0,3,3,0,3,3,3
+q3-12-correct,79,Roman numerals,correct,1,2,1,1,2,1,1,1
+q3-12-correct,80,Weekdays,correct,1,3,1,1,3,1,1,1
+q3-12-correct,81,Weekdays,correct,2,3,2,2,3,2,2,2
+q3-12-correct,82,Weekdays,correct,0,1,0,0,2,0,0,0
+q3-12-correct,83,Weekdays,correct,3,1,3,3,1,3,3,3
+q3-12-correct,84,Weekdays,correct,1,2,1,1,2,1,1,1
+q3-12-correct,85,Weekdays,correct,3,1,3,3,1,3,3,3
+q3-12-correct,86,Weekdays,correct,0,3,0,0,3,0,0,0
+q3-12-correct,87,Weekdays,correct,2,3,2,2,3,2,3,2
+q3-12-correct,88,Weekdays,correct,1,2,1,1,2,3,2,1
+q3-12-correct,89,Weekdays,correct,3,2,3,3,2,3,3,3
+q3-12-correct,90,Weekdays,correct,0,1,0,0,1,0,0,0
+q3-12-correct,91,Weekdays,correct,2,3,2,2,3,2,2,2
+q3-12-correct,92,Weekdays,correct,2,1,2,2,1,3,1,2
+q3-12-correct,93,Weekdays,correct,1,1,3,0,2,3,1,3
+q3-12-correct,94,Weekdays,correct,3,1,3,3,1,3,1,3
+q3-12-correct,95,Weekdays,correct,0,2,3,3,2,3,2,3
+q3-12-correct,96,Weekdays,correct,0,3,1,0,3,0,3,1
+q3-12-correct,97,Weekdays,correct,3,2,3,3,2,3,2,3
+q3-12-correct,98,Weekdays,correct,2,1,2,2,1,3,1,2
+q3-12-correct,99,Weekdays,correct,1,0,1,1,0,1,1,1
+q3-12-correct,100,Weekdays,correct,0,2,0,0,2,0,2,0
+q3-12-correct,101,Weekdays,correct,1,2,0,0,2,0,0,0
+q3-12-correct,102,Weekdays,correct,2,2,1,1,2,3,2,1
+q3-12-correct,103,Weekdays,correct,3,2,2,3,0,3,2,2
+q3-12-correct,104,Weekdays,correct,2,0,3,3,0,3,0,3
+q3-12-correct,105,Weekdays,correct,1,2,1,3,2,3,2,1
+q3-12-correct,106,Weekdays,correct,3,2,3,3,2,3,2,3
+q3-12-correct,107,Weekdays,correct,0,2,3,3,2,3,2,3
+q3-12-correct,108,Weekdays,correct,0,3,2,2,3,2,3,2
+q3-12-correct,109,Weekdays,correct,1,2,0,0,2,0,2,0
+q3-12-correct,110,Weekdays,correct,3,0,0,0,3,0,0,0
+q3-12-correct,111,Weekdays,correct,2,3,1,0,3,2,3,1
+q3-12-correct,112,Weekdays,correct,2,2,0,0,2,3,2,0
+q3-12-correct,113,Weekdays,correct,1,0,1,2,0,3,0,1
+q3-12-correct,114,Weekdays,correct,3,0,1,1,0,1,0,1
+q3-12-correct,115,Weekdays,correct,0,0,1,1,2,3,0,1
+q3-12-correct,116,Weekdays,correct,2,0,1,3,0,3,0,1
+q3-12-correct,117,Weekdays,correct,0,0,1,1,0,3,0,1
+q3-12-correct,118,Weekdays,correct,3,1,2,2,0,3,1,2
+q3-12-correct,119,Weekdays,correct,1,2,0,1,0,3,2,0
+q3-12-correct,120,Word length,correct,2,3,2,2,0,2,2,2
+q3-12-correct,121,Word length,correct,0,1,0,0,3,0,0,0
+q3-12-correct,122,Word length,correct,1,3,1,1,3,1,1,1
+q3-12-correct,123,Word length,correct,3,0,3,3,2,3,3,3
+q3-12-correct,124,Word length,correct,3,1,3,3,1,3,3,3
+q3-12-correct,125,Word length,correct,0,1,0,0,1,0,0,0
+q3-12-correct,126,Word length,correct,2,3,2,2,1,2,2,2
+q3-12-correct,127,Word length,correct,1,3,2,2,3,2,2,2
+q3-12-correct,128,Word length,correct,1,2,1,1,0,1,1,1
+q3-12-correct,129,Word length,correct,3,0,3,3,0,3,3,3
+q3-12-correct,130,Word length,correct,2,1,2,2,0,2,2,2
+q3-12-correct,131,Word length,correct,0,1,0,0,1,0,0,0
+q3-12-correct,132,Word length,correct,3,0,3,3,1,3,3,3
+q3-12-correct,133,Word length,correct,2,1,2,2,1,2,2,2
+q3-12-correct,134,Word length,correct,0,1,0,0,1,0,0,0
+q3-12-correct,135,Word length,correct,1,3,1,1,3,1,3,1
+q3-12-correct,136,Word length,correct,1,2,1,1,3,1,1,1
+q3-12-correct,137,Word length,correct,3,0,3,3,0,3,3,3
+q3-12-correct,138,Word length,correct,2,0,2,2,0,2,2,2
+q3-12-correct,139,Word length,correct,0,1,0,0,1,0,0,0
+q3-12-correct,140,Word length,correct,2,3,2,2,0,2,2,2
+q3-12-correct,141,Word length,correct,1,0,1,1,0,1,1,1
+q3-12-correct,142,Word length,correct,3,0,1,3,0,3,0,1
+q3-12-correct,143,Word length,correct,0,2,3,3,2,3,2,3
+q3-12-correct,144,Word length,correct,2,3,2,2,0,2,2,2
+q3-12-correct,145,Word length,correct,3,0,3,3,0,3,3,3
+q3-12-correct,146,Word length,correct,1,2,1,1,0,1,1,1
+q3-12-correct,147,Word length,correct,0,2,0,0,2,0,0,0
+q3-12-correct,148,Word length,correct,3,0,3,3,2,3,3,3
+q3-12-correct,149,Word length,correct,1,0,1,1,0,1,1,1
+q3-12-correct,150,Word length,correct,2,3,2,2,3,2,2,2
+q3-12-correct,151,Word length,correct,0,3,0,0,3,0,3,0
+q3-12-correct,152,Word length,correct,2,3,2,2,0,2,2,2
+q3-12-correct,153,Word length,correct,3,0,3,3,1,3,3,3
+q3-12-correct,154,Word length,correct,1,2,1,1,0,1,1,1
+q3-12-correct,155,Word length,correct,0,2,0,0,2,0,0,0
+q3-12-correct,156,Word length,correct,0,1,0,0,2,0,0,0
+q3-12-correct,157,Word length,correct,3,2,3,3,2,3,3,3
+q3-12-correct,158,Word length,correct,1,2,1,1,0,1,1,1
+q3-12-correct,159,Word length,correct,2,0,1,1,0,1,1,1
+q3-12-wrong,0,Subtraction,wrong,3,1,2,2,1,3,1,2
+q3-12-wrong,1,Subtraction,wrong,1,0,2,2,3,2,0,2
+q3-12-wrong,2,Subtraction,wrong,0,3,1,1,3,1,3,1
+q3-12-wrong,3,Subtraction,wrong,2,3,0,2,3,0,3,0
+q3-12-wrong,4,Subtraction,wrong,0,0,2,2,1,2,0,2
+q3-12-wrong,5,Subtraction,wrong,2,0,2,2,1,2,0,2
+q3-12-wrong,6,Subtraction,wrong,3,1,0,0,1,3,1,0
+q3-12-wrong,7,Subtraction,wrong,1,1,2,2,3,2,1,2
+q3-12-wrong,8,Subtraction,wrong,1,0,2,3,0,3,0,2
+q3-12-wrong,9,Subtraction,wrong,0,0,3,3,1,2,0,3
+q3-12-wrong,10,Subtraction,wrong,3,2,2,0,2,0,2,2
+q3-12-wrong,11,Subtraction,wrong,2,0,2,2,0,2,0,2
+q3-12-wrong,12,Subtraction,wrong,2,0,1,1,0,2,0,1
+q3-12-wrong,13,Subtraction,wrong,3,3,1,1,3,1,3,1
+q3-12-wrong,14,Subtraction,wrong,0,3,0,1,3,1,3,0
+q3-12-wrong,15,Subtraction,wrong,1,0,3,3,0,3,0,3
+q3-12-wrong,16,Subtraction,wrong,1,1,0,0,2,3,1,0
+q3-12-wrong,17,Subtraction,wrong,2,1,3,2,1,2,1,3
+q3-12-wrong,18,Subtraction,wrong,0,1,3,0,1,2,1,3
+q3-12-wrong,19,Subtraction,wrong,3,1,3,3,1,3,1,3
+q3-12-wrong,20,Subtraction,wrong,2,3,1,1,3,1,3,1
+q3-12-wrong,21,Subtraction,wrong,3,3,1,1,2,1,3,1
+q3-12-wrong,22,Subtraction,wrong,1,3,1,1,2,1,3,1
+q3-12-wrong,23,Subtraction,wrong,0,0,1,1,2,1,0,1
+q3-12-wrong,24,Subtraction,wrong,2,2,0,0,3,0,2,0
+q3-12-wrong,25,Subtraction,wrong,1,3,2,1,3,2,3,2
+q3-12-wrong,26,Subtraction,wrong,0,0,2,2,3,2,0,2
+q3-12-wrong,27,Subtraction,wrong,3,0,2,2,0,2,0,2
+q3-12-wrong,28,Subtraction,wrong,1,0,1,1,0,2,0,1
+q3-12-wrong,29,Subtraction,wrong,0,3,1,1,3,1,3,1
+q3-12-wrong,30,Subtraction,wrong,2,2,1,1,3,0,2,1
+q3-12-wrong,31,Subtraction,wrong,3,3,1,1,2,1,3,1
+q3-12-wrong,32,Subtraction,wrong,1,3,2,2,3,2,3,2
+q3-12-wrong,33,Subtraction,wrong,2,0,1,2,3,2,0,1
+q3-12-wrong,34,Subtraction,wrong,0,3,3,0,3,1,3,3
+q3-12-wrong,35,Subtraction,wrong,3,1,3,3,1,3,1,3
+q3-12-wrong,36,Subtraction,wrong,0,0,1,1,2,1,0,1
+q3-12-wrong,37,Subtraction,wrong,1,2,3,3,2,3,2,3
+q3-12-wrong,38,Subtraction,wrong,3,0,1,1,0,1,0,1
+q3-12-wrong,39,Subtraction,wrong,2,0,3,3,1,3,0,3
+q3-12-wrong,40,Roman numerals,wrong,2,2,1,1,2,0,2,1
+q3-12-wrong,41,Roman numerals,wrong,0,0,3,3,0,2,0,3
+q3-12-wrong,42,Roman numerals,wrong,1,1,2,2,1,2,1,2
+q3-12-wrong,43,Roman numerals,wrong,3,3,2,0,3,0,3,2
+q3-12-wrong,44,Roman numerals,wrong,2,2,3,0,2,3,2,3
+q3-12-wrong,45,Roman numerals,wrong,3,3,0,0,3,2,3,0
+q3-12-wrong,46,Roman numerals,wrong,1,1,0,0,1,3,1,0
+q3-12-wrong,47,Roman numerals,wrong,0,0,3,3,0,3,0,3
+q3-12-wrong,48,Roman numerals,wrong,2,2,3,0,2,0,2,3
+q3-12-wrong,49,Roman numerals,wrong,1,1,0,0,1,0,1,0
+q3-12-wrong,50,Roman numerals,wrong,3,3,0,0,3,1,3,0
+q3-12-wrong,51,Roman numerals,wrong,0,0,2,2,0,2,0,2
+q3-12-wrong,52,Roman numerals,wrong,2,2,3,3,2,3,2,3
+q3-12-wrong,53,Roman numerals,wrong,1,1,3,3,1,3,1,3
+q3-12-wrong,54,Roman numerals,wrong,3,3,1,0,3,0,3,1
+q3-12-wrong,55,Roman numerals,wrong,0,0,3,3,0,3,0,3
+q3-12-wrong,56,Roman numerals,wrong,3,3,2,2,3,0,3,2
+q3-12-wrong,57,Roman numerals,wrong,1,1,3,2,1,0,1,3
+q3-12-wrong,58,Roman numerals,wrong,0,0,2,2,0,2,0,2
+q3-12-wrong,59,Roman numerals,wrong,2,2,1,1,2,0,2,1
+q3-12-wrong,60,Roman numerals,wrong,1,1,0,0,1,0,1,0
+q3-12-wrong,61,Roman numerals,wrong,0,0,3,3,0,1,0,3
+q3-12-wrong,62,Roman numerals,wrong,3,3,1,0,3,2,3,1
+q3-12-wrong,63,Roman numerals,wrong,2,2,0,0,2,3,2,0
+q3-12-wrong,64,Roman numerals,wrong,3,3,0,0,3,0,3,0
+q3-12-wrong,65,Roman numerals,wrong,2,2,3,3,2,0,2,3
+q3-12-wrong,66,Roman numerals,wrong,0,0,3,3,0,3,0,3
+q3-12-wrong,67,Roman numerals,wrong,1,1,3,3,1,0,1,3
+q3-12-wrong,68,Roman numerals,wrong,1,1,0,0,1,0,1,0
+q3-12-wrong,69,Roman numerals,wrong,3,3,1,1,3,1,1,1
+q3-12-wrong,70,Roman numerals,wrong,0,0,1,1,0,1,0,1
+q3-12-wrong,71,Roman numerals,wrong,2,2,1,1,2,1,2,1
+q3-12-wrong,72,Roman numerals,wrong,2,2,0,0,2,0,2,0
+q3-12-wrong,73,Roman numerals,wrong,0,0,1,1,0,1,0,1
+q3-12-wrong,74,Roman numerals,wrong,1,1,0,3,1,0,1,0
+q3-12-wrong,75,Roman numerals,wrong,3,3,1,1,3,1,3,1
+q3-12-wrong,76,Roman numerals,wrong,2,2,0,0,2,0,2,0
+q3-12-wrong,77,Roman numerals,wrong,0,0,3,2,0,2,0,3
+q3-12-wrong,78,Roman numerals,wrong,3,3,0,0,3,0,3,0
+q3-12-wrong,79,Roman numerals,wrong,1,1,2,3,1,2,1,2
+q3-12-wrong,80,Weekdays,wrong,1,3,3,3,2,0,3,3
+q3-12-wrong,81,Weekdays,wrong,2,2,1,1,2,1,2,1
+q3-12-wrong,82,Weekdays,wrong,0,3,1,1,0,1,3,1
+q3-12-wrong,83,Weekdays,wrong,3,3,1,1,3,1,3,1
+q3-12-wrong,84,Weekdays,wrong,1,3,2,2,3,0,3,2
+q3-12-wrong,85,Weekdays,wrong,3,3,1,1,3,1,3,1
+q3-12-wrong,86,Weekdays,wrong,0,0,1,1,0,1,0,1
+q3-12-wrong,87,Weekdays,wrong,2,0,1,1,0,1,0,1
+q3-12-wrong,88,Weekdays,wrong,1,3,1,2,3,0,3,1
+q3-12-wrong,89,Weekdays,wrong,3,3,1,2,3,1,3,1
+q3-12-wrong,90,Weekdays,wrong,0,0,1,1,0,1,0,1
+q3-12-wrong,91,Weekdays,wrong,2,2,1,1,2,1,1,1
+q3-12-wrong,92,Weekdays,wrong,2,1,0,3,2,0,1,0
+q3-12-wrong,93,Weekdays,wrong,1,0,3,3,2,0,0,3
+q3-12-wrong,94,Weekdays,wrong,3,0,0,1,2,0,0,0
+q3-12-wrong,95,Weekdays,wrong,0,0,2,2,3,2,0,2
+q3-12-wrong,96,Weekdays,wrong,0,3,1,1,3,1,3,1
+q3-12-wrong,97,Weekdays,wrong,3,3,1,1,3,1,3,1
+q3-12-wrong,98,Weekdays,wrong,2,2,1,1,3,1,2,1
+q3-12-wrong,99,Weekdays,wrong,1,1,0,0,1,0,1,0
+q3-12-wrong,100,Weekdays,wrong,0,0,0,2,1,2,0,0
+q3-12-wrong,101,Weekdays,wrong,1,1,0,2,1,2,1,0
+q3-12-wrong,102,Weekdays,wrong,2,1,3,0,1,2,1,3
+q3-12-wrong,103,Weekdays,wrong,3,1,0,0,1,3,1,0
+q3-12-wrong,104,Weekdays,wrong,2,0,1,1,0,1,0,1
+q3-12-wrong,105,Weekdays,wrong,1,0,1,1,3,0,0,1
+q3-12-wrong,106,Weekdays,wrong,3,3,2,2,3,0,3,2
+q3-12-wrong,107,Weekdays,wrong,0,0,1,2,0,2,0,1
+q3-12-wrong,108,Weekdays,wrong,0,2,0,0,2,0,2,0
+q3-12-wrong,109,Weekdays,wrong,1,2,2,3,0,2,2,2
+q3-12-wrong,110,Weekdays,wrong,3,1,2,2,1,2,1,2
+q3-12-wrong,111,Weekdays,wrong,2,1,2,2,1,2,1,2
+q3-12-wrong,112,Weekdays,wrong,2,0,2,1,0,1,0,2
+q3-12-wrong,113,Weekdays,wrong,1,0,0,2,1,2,0,0
+q3-12-wrong,114,Weekdays,wrong,3,1,0,0,3,0,1,0
+q3-12-wrong,115,Weekdays,wrong,0,1,0,0,3,0,1,0
+q3-12-wrong,116,Weekdays,wrong,2,3,2,2,1,2,3,2
+q3-12-wrong,117,Weekdays,wrong,0,1,3,2,1,0,1,3
+q3-12-wrong,118,Weekdays,wrong,3,0,1,3,0,2,0,1
+q3-12-wrong,119,Weekdays,wrong,1,3,1,1,3,1,3,1
+q3-12-wrong,120,Word length,wrong,2,2,0,3,2,0,2,0
+q3-12-wrong,121,Word length,wrong,0,0,2,3,0,1,0,2
+q3-12-wrong,122,Word length,wrong,1,0,2,2,0,2,0,2
+q3-12-wrong,123,Word length,wrong,3,3,2,2,3,3,3,2
+q3-12-wrong,124,Word length,wrong,3,3,1,1,0,1,3,1
+q3-12-wrong,125,Word length,wrong,0,0,3,3,0,1,0,3
+q3-12-wrong,126,Word length,wrong,2,2,3,3,2,1,2,3
+q3-12-wrong,127,Word length,wrong,1,0,3,3,0,3,0,3
+q3-12-wrong,128,Word length,wrong,1,1,3,0,1,0,1,3
+q3-12-wrong,129,Word length,wrong,3,3,1,2,3,0,3,1
+q3-12-wrong,130,Word length,wrong,2,2,1,0,2,1,2,1
+q3-12-wrong,131,Word length,wrong,0,2,1,1,2,1,2,1
+q3-12-wrong,132,Word length,wrong,3,3,2,0,2,1,3,2
+q3-12-wrong,133,Word length,wrong,2,2,0,3,2,1,2,0
+q3-12-wrong,134,Word length,wrong,0,0,3,3,0,2,0,3
+q3-12-wrong,135,Word length,wrong,1,1,3,3,1,3,1,3
+q3-12-wrong,136,Word length,wrong,1,1,3,0,1,0,1,3
+q3-12-wrong,137,Word length,wrong,3,3,1,2,3,0,3,1
+q3-12-wrong,138,Word length,wrong,2,2,0,0,2,0,2,0
+q3-12-wrong,139,Word length,wrong,0,0,1,1,0,1,0,1
+q3-12-wrong,140,Word length,wrong,2,2,0,3,2,0,2,0
+q3-12-wrong,141,Word length,wrong,1,1,3,3,1,0,1,3
+q3-12-wrong,142,Word length,wrong,3,1,2,2,3,2,1,2
+q3-12-wrong,143,Word length,wrong,0,0,2,2,3,2,0,2
+q3-12-wrong,144,Word length,wrong,2,2,0,1,2,0,2,0
+q3-12-wrong,145,Word length,wrong,3,3,2,0,3,1,3,2
+q3-12-wrong,146,Word length,wrong,1,1,0,0,1,0,1,0
+q3-12-wrong,147,Word length,wrong,0,0,2,2,0,1,0,2
+q3-12-wrong,148,Word length,wrong,3,1,1,3,1,3,1,1
+q3-12-wrong,149,Word length,wrong,1,1,0,3,1,3,1,0
+q3-12-wrong,150,Word length,wrong,2,2,3,3,2,3,2,3
+q3-12-wrong,151,Word length,wrong,0,2,3,3,2,3,2,3
+q3-12-wrong,152,Word length,wrong,2,2,0,3,2,0,2,0
+q3-12-wrong,153,Word length,wrong,3,3,1,0,3,1,3,1
+q3-12-wrong,154,Word length,wrong,1,1,2,0,3,0,1,2
+q3-12-wrong,155,Word length,wrong,0,0,2,2,0,2,0,2
+q3-12-wrong,156,Word length,wrong,0,2,0,0,2,1,2,0
+q3-12-wrong,157,Word length,wrong,3,3,1,1,3,1,3,1
+q3-12-wrong,158,Word length,wrong,1,1,0,0,1,2,1,0
+q3-12-wrong,159,Word length,wrong,2,2,0,0,1,0,2,0
+q3-12-blind,0,Subtraction,correct,3,2,3,3,2,3,3,3
+q3-12-blind,1,Subtraction,correct,1,3,1,1,2,1,1,1
+q3-12-blind,2,Subtraction,incorrect,0,3,2,0,3,1,3,2
+q3-12-blind,3,Subtraction,incorrect,2,3,1,2,3,2,3,1
+q3-12-blind,4,Subtraction,correct,0,3,0,0,3,0,0,0
+q3-12-blind,5,Subtraction,incorrect,2,0,2,2,1,2,0,2
+q3-12-blind,6,Subtraction,correct,3,1,3,3,0,3,1,3
+q3-12-blind,7,Subtraction,incorrect,1,1,2,2,3,2,1,2
+q3-12-blind,8,Subtraction,incorrect,1,0,2,1,0,2,0,2
+q3-12-blind,9,Subtraction,incorrect,0,0,3,2,1,2,0,3
+q3-12-blind,10,Subtraction,correct,3,0,3,3,0,2,0,3
+q3-12-blind,11,Subtraction,correct,2,0,2,2,0,2,2,2
+q3-12-blind,12,Subtraction,incorrect,2,0,1,1,0,2,0,1
+q3-12-blind,13,Subtraction,correct,3,1,3,3,0,3,3,3
+q3-12-blind,14,Subtraction,correct,0,1,3,3,1,3,1,3
+q3-12-blind,15,Subtraction,incorrect,1,0,3,3,0,1,0,3
+q3-12-blind,16,Subtraction,incorrect,1,1,0,0,2,0,1,0
+q3-12-blind,17,Subtraction,correct,2,0,2,2,3,2,0,2
+q3-12-blind,18,Subtraction,incorrect,0,1,3,0,1,2,1,3
+q3-12-blind,19,Subtraction,correct,3,0,3,3,0,3,0,3
+q3-12-blind,20,Subtraction,correct,2,1,2,2,1,2,1,2
+q3-12-blind,21,Subtraction,correct,3,1,3,3,1,3,3,3
+q3-12-blind,22,Subtraction,incorrect,1,3,1,1,2,1,3,1
+q3-12-blind,23,Subtraction,incorrect,0,0,1,1,2,1,0,1
+q3-12-blind,24,Subtraction,correct,2,0,2,2,3,2,2,2
+q3-12-blind,25,Subtraction,incorrect,1,3,2,1,3,1,3,2
+q3-12-blind,26,Subtraction,correct,0,2,0,0,2,0,0,0
+q3-12-blind,27,Subtraction,incorrect,3,3,2,2,0,2,3,2
+q3-12-blind,28,Subtraction,correct,1,2,1,1,2,0,2,1
+q3-12-blind,29,Subtraction,incorrect,0,3,2,1,3,1,3,2
+q3-12-blind,30,Subtraction,correct,2,3,2,2,3,2,2,2
+q3-12-blind,31,Subtraction,incorrect,3,2,1,1,2,3,2,1
+q3-12-blind,32,Subtraction,incorrect,1,3,3,2,3,2,3,3
+q3-12-blind,33,Subtraction,correct,2,0,2,2,0,2,0,2
+q3-12-blind,34,Subtraction,incorrect,0,3,3,0,1,2,3,3
+q3-12-blind,35,Subtraction,correct,3,0,3,3,0,3,0,3
+q3-12-blind,36,Subtraction,incorrect,0,0,0,1,2,1,0,0
+q3-12-blind,37,Subtraction,correct,1,3,1,1,2,1,1,1
+q3-12-blind,38,Subtraction,correct,3,2,3,3,2,3,2,3
+q3-12-blind,39,Subtraction,incorrect,2,0,3,3,0,3,0,3
+q3-12-blind,40,Roman numerals,incorrect,2,2,1,1,2,0,2,1
+q3-12-blind,41,Roman numerals,correct,0,1,0,0,3,0,0,0
+q3-12-blind,42,Roman numerals,incorrect,1,1,2,2,1,2,1,2
+q3-12-blind,43,Roman numerals,correct,3,0,3,3,0,3,3,3
+q3-12-blind,44,Roman numerals,correct,2,3,2,2,0,2,2,2
+q3-12-blind,45,Roman numerals,incorrect,3,3,0,2,3,2,3,0
+q3-12-blind,46,Roman numerals,incorrect,1,1,3,3,1,3,1,3
+q3-12-blind,47,Roman numerals,correct,0,1,0,0,2,0,0,0
+q3-12-blind,48,Roman numerals,correct,2,3,2,2,1,2,2,2
+q3-12-blind,49,Roman numerals,incorrect,1,1,0,0,1,0,1,0
+q3-12-blind,50,Roman numerals,incorrect,3,3,0,2,3,1,3,0
+q3-12-blind,51,Roman numerals,correct,0,1,0,0,1,0,0,0
+q3-12-blind,52,Roman numerals,incorrect,2,2,3,3,2,0,2,3
+q3-12-blind,53,Roman numerals,correct,1,2,1,1,2,1,1,1
+q3-12-blind,54,Roman numerals,correct,3,0,3,3,0,3,3,3
+q3-12-blind,55,Roman numerals,incorrect,0,0,3,3,0,3,0,3
+q3-12-blind,56,Roman numerals,incorrect,3,3,2,1,3,0,3,2
+q3-12-blind,57,Roman numerals,incorrect,1,1,0,0,1,0,1,0
+q3-12-blind,58,Roman numerals,correct,0,1,0,0,2,0,0,0
+q3-12-blind,59,Roman numerals,correct,2,1,2,2,1,2,2,2
+q3-12-blind,60,Roman numerals,incorrect,1,1,0,0,1,0,1,0
+q3-12-blind,61,Roman numerals,correct,0,1,0,0,2,0,0,0
+q3-12-blind,62,Roman numerals,correct,3,0,3,3,0,3,3,3
+q3-12-blind,63,Roman numerals,incorrect,2,2,0,0,2,3,2,0
+q3-12-blind,64,Roman numerals,correct,3,1,3,3,1,3,3,3
+q3-12-blind,65,Roman numerals,incorrect,2,2,3,3,2,0,2,3
+q3-12-blind,66,Roman numerals,incorrect,0,0,3,3,0,3,0,3
+q3-12-blind,67,Roman numerals,correct,1,2,1,1,3,1,1,1
+q3-12-blind,68,Roman numerals,correct,1,2,1,1,2,1,1,1
+q3-12-blind,69,Roman numerals,incorrect,3,3,1,1,3,1,3,1
+q3-12-blind,70,Roman numerals,correct,0,1,0,0,1,0,0,0
+q3-12-blind,71,Roman numerals,incorrect,2,2,1,1,2,1,2,1
+q3-12-blind,72,Roman numerals,incorrect,2,2,0,0,2,0,2,0
+q3-12-blind,73,Roman numerals,incorrect,0,0,3,1,0,1,0,3
+q3-12-blind,74,Roman numerals,correct,1,3,1,1,3,1,1,1
+q3-12-blind,75,Roman numerals,correct,3,0,3,3,1,3,3,3
+q3-12-blind,76,Roman numerals,incorrect,2,2,0,0,2,0,2,0
+q3-12-blind,77,Roman numerals,correct,0,1,0,0,2,0,0,0
+q3-12-blind,78,Roman numerals,incorrect,3,3,0,0,3,0,3,0
+q3-12-blind,79,Roman numerals,correct,1,2,1,1,2,1,1,1
+q3-12-blind,80,Weekdays,correct,1,3,1,1,3,1,1,1
+q3-12-blind,81,Weekdays,correct,2,3,2,2,3,2,2,2
+q3-12-blind,82,Weekdays,incorrect,0,3,1,1,3,1,3,1
+q3-12-blind,83,Weekdays,incorrect,3,3,2,1,3,1,3,2
+q3-12-blind,84,Weekdays,incorrect,1,3,2,2,3,0,3,2
+q3-12-blind,85,Weekdays,correct,3,1,3,3,1,3,3,3
+q3-12-blind,86,Weekdays,incorrect,0,0,1,1,0,1,0,1
+q3-12-blind,87,Weekdays,correct,2,3,2,2,3,2,3,2
+q3-12-blind,88,Weekdays,incorrect,1,0,3,2,3,0,0,3
+q3-12-blind,89,Weekdays,correct,3,2,3,3,2,3,3,3
+q3-12-blind,90,Weekdays,incorrect,0,0,2,1,0,1,0,2
+q3-12-blind,91,Weekdays,correct,2,3,2,2,3,2,2,2
+q3-12-blind,92,Weekdays,correct,2,1,2,2,1,3,1,2
+q3-12-blind,93,Weekdays,correct,1,1,3,0,2,3,1,3
+q3-12-blind,94,Weekdays,incorrect,3,0,0,3,2,0,0,0
+q3-12-blind,95,Weekdays,incorrect,0,0,2,2,3,2,0,2
+q3-12-blind,96,Weekdays,correct,0,3,1,0,3,0,3,1
+q3-12-blind,97,Weekdays,correct,3,2,3,3,2,3,2,3
+q3-12-blind,98,Weekdays,incorrect,2,2,1,1,2,1,2,1
+q3-12-blind,99,Weekdays,incorrect,1,1,0,3,1,0,1,0
+q3-12-blind,100,Weekdays,correct,0,2,0,0,2,0,2,0
+q3-12-blind,101,Weekdays,correct,1,2,0,0,2,0,0,0
+q3-12-blind,102,Weekdays,incorrect,2,1,3,0,1,2,1,3
+q3-12-blind,103,Weekdays,incorrect,3,1,3,0,1,3,1,3
+q3-12-blind,104,Weekdays,correct,2,0,3,3,0,3,0,3
+q3-12-blind,105,Weekdays,correct,1,2,1,3,2,3,2,1
+q3-12-blind,106,Weekdays,incorrect,3,3,2,2,3,0,3,2
+q3-12-blind,107,Weekdays,incorrect,0,0,1,2,0,2,0,1
+q3-12-blind,108,Weekdays,incorrect,0,2,0,0,3,0,2,0
+q3-12-blind,109,Weekdays,correct,1,2,0,0,2,0,2,0
+q3-12-blind,110,Weekdays,incorrect,3,1,2,2,1,2,1,2
+q3-12-blind,111,Weekdays,correct,2,3,1,0,3,2,3,1
+q3-12-blind,112,Weekdays,incorrect,2,0,2,2,0,1,0,2
+q3-12-blind,113,Weekdays,correct,1,0,1,2,0,3,0,1
+q3-12-blind,114,Weekdays,incorrect,3,1,0,0,3,0,1,0
+q3-12-blind,115,Weekdays,correct,0,0,1,1,2,3,0,1
+q3-12-blind,116,Weekdays,incorrect,2,3,2,2,1,2,3,2
+q3-12-blind,117,Weekdays,correct,0,0,1,1,0,3,0,1
+q3-12-blind,118,Weekdays,incorrect,3,1,1,3,1,2,1,1
+q3-12-blind,119,Weekdays,correct,1,2,0,1,0,3,2,0
+q3-12-blind,120,Word length,incorrect,2,2,0,3,2,0,2,0
+q3-12-blind,121,Word length,correct,0,1,0,0,3,0,0,0
+q3-12-blind,122,Word length,incorrect,1,0,2,2,0,2,0,2
+q3-12-blind,123,Word length,correct,3,0,3,3,2,3,3,3
+q3-12-blind,124,Word length,correct,3,1,3,3,1,3,3,3
+q3-12-blind,125,Word length,correct,0,1,0,0,1,0,0,0
+q3-12-blind,126,Word length,incorrect,2,2,3,3,2,1,2,3
+q3-12-blind,127,Word length,incorrect,1,0,3,3,0,3,0,3
+q3-12-blind,128,Word length,correct,1,2,1,1,0,1,1,1
+q3-12-blind,129,Word length,correct,3,0,3,3,0,3,3,3
+q3-12-blind,130,Word length,incorrect,2,2,1,0,2,0,2,1
+q3-12-blind,131,Word length,incorrect,0,2,1,3,2,1,2,1
+q3-12-blind,132,Word length,incorrect,3,3,2,0,3,1,3,2
+q3-12-blind,133,Word length,incorrect,2,2,0,3,2,1,2,0
+q3-12-blind,134,Word length,correct,0,1,0,0,1,0,0,0
+q3-12-blind,135,Word length,correct,1,3,1,1,3,1,3,1
+q3-12-blind,136,Word length,incorrect,1,1,3,2,1,0,1,3
+q3-12-blind,137,Word length,correct,3,0,3,3,0,3,3,3
+q3-12-blind,138,Word length,correct,2,0,2,2,0,2,2,2
+q3-12-blind,139,Word length,incorrect,0,0,3,3,0,1,0,3
+q3-12-blind,140,Word length,incorrect,2,2,3,3,2,0,2,3
+q3-12-blind,141,Word length,incorrect,1,1,3,3,1,0,1,3
+q3-12-blind,142,Word length,correct,3,0,1,3,0,3,0,1
+q3-12-blind,143,Word length,correct,0,2,3,3,2,3,2,3
+q3-12-blind,144,Word length,incorrect,2,2,1,3,2,0,2,1
+q3-12-blind,145,Word length,correct,3,0,3,3,0,3,3,3
+q3-12-blind,146,Word length,correct,1,2,1,1,0,1,1,1
+q3-12-blind,147,Word length,incorrect,0,0,2,3,0,1,0,2
+q3-12-blind,148,Word length,incorrect,3,1,1,3,1,3,1,1
+q3-12-blind,149,Word length,incorrect,1,1,0,3,1,3,1,0
+q3-12-blind,150,Word length,correct,2,3,2,2,3,2,2,2
+q3-12-blind,151,Word length,correct,0,3,0,0,3,0,3,0
+q3-12-blind,152,Word length,incorrect,2,2,1,3,2,0,2,1
+q3-12-blind,153,Word length,correct,3,0,3,3,1,3,3,3
+q3-12-blind,154,Word length,correct,1,2,1,1,0,1,1,1
+q3-12-blind,155,Word length,incorrect,0,0,2,2,0,1,0,2
+q3-12-blind,156,Word length,correct,0,1,0,0,2,0,0,0
+q3-12-blind,157,Word length,correct,3,2,3,3,2,3,3,3
+q3-12-blind,158,Word length,incorrect,1,1,0,0,1,2,1,0
+q3-12-blind,159,Word length,incorrect,2,2,0,0,1,0,2,0

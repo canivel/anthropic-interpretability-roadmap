@@ -1,0 +1,30 @@
+{
+  "shift_training": 66,
+  "shift_four_orders": 133,
+  "swaps": {
+    "11": {
+      "adapted": 14,
+      "inverted_joint": 97,
+      "inverted_output": 91,
+      "original_block": 9,
+      "original_final": 189,
+      "original_both": 188
+    },
+    "22": {
+      "adapted": 0,
+      "inverted_joint": 169,
+      "inverted_output": 164,
+      "original_block": 0,
+      "original_final": 189,
+      "original_both": 188
+    },
+    "33": {
+      "adapted": 1,
+      "inverted_joint": 170,
+      "inverted_output": 170,
+      "original_block": 0,
+      "original_final": 189,
+      "original_both": 188
+    }
+  }
+}

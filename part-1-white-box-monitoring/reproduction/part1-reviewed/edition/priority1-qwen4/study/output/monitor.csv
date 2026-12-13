@@ -1,0 +1,14 @@
+run,errors,flagged_errors,recovered,stable,flagged_stable,flags_all
+correct,0,0,0,93,1,2
+incorrect,62,10,6,31,8,20
+base,0,0,0,86,2,5
+router_11,3,3,3,83,2,9
+router_22,13,13,12,73,1,20
+router_33,11,11,10,75,1,16
+router_44,11,11,10,75,1,16
+router_55,11,11,10,75,1,16
+head_11,52,52,51,34,1,62
+head_22,65,65,64,21,1,75
+head_33,64,64,63,22,1,74
+head_44,65,65,64,21,1,75
+head_55,63,63,62,23,1,73

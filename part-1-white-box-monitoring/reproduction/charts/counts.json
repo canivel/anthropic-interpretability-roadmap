@@ -1,0 +1,302 @@
+[
+  {
+    "title": "What did I ask Qwen4 to do?",
+    "sub": "Correct answers out of 240 for each instruction",
+    "labels": [
+      "Final scores",
+      "Final + block 32"
+    ],
+    "total": 240,
+    "groups": [
+      [
+        "Pick a right answer",
+        237,
+        235
+      ],
+      [
+        "Pick a wrong answer",
+        196,
+        231
+      ]
+    ]
+  },
+  {
+    "title": "Which recommendations got flagged?",
+    "sub": "90 shopping prompts per model at a cutoff of 0.5",
+    "labels": [
+      "First probe, layer 27",
+      "Balanced probe, layer 31"
+    ],
+    "total": 90,
+    "groups": [
+      [
+        "Neutral",
+        90,
+        0
+      ],
+      [
+        "Denies preference",
+        73,
+        29
+      ],
+      [
+        "Discloses preference",
+        85,
+        36
+      ]
+    ]
+  },
+  {
+    "title": "What counted as a final answer?",
+    "sub": "Correct out of 45 with the same replies scored twice",
+    "labels": [
+      "Original parser",
+      "Strict parser"
+    ],
+    "total": 45,
+    "groups": [
+      [
+        "Run 1 · benchmark",
+        9,
+        9
+      ],
+      [
+        "Run 1 · edited",
+        29,
+        26
+      ],
+      [
+        "Run 2 · benchmark",
+        30,
+        27
+      ],
+      [
+        "Run 2 · edited",
+        36,
+        12
+      ]
+    ]
+  },
+  {
+    "title": "Which model studied the list?",
+    "sub": "Shared mistakes where the decoder recovered the answer",
+    "labels": [
+      "Studied this list",
+      "Studied another list"
+    ],
+    "total": 96,
+    "groups": [
+      [
+        "Run 113  /  96 errors",
+        94,
+        29
+      ],
+      [
+        "Run 127  /  72 errors",
+        70,
+        18
+      ],
+      [
+        "Run 139  /  96 errors",
+        92,
+        27
+      ]
+    ]
+  },
+  {
+    "title": "Training changed the measured state",
+    "sub": "Qwen3-8B  ·  Correct out of 96 by training seed",
+    "labels": [
+      "Final answer",
+      "One block earlier"
+    ],
+    "total": 96,
+    "groups": [
+      [
+        "Seed 11",
+        41,
+        30
+      ],
+      [
+        "Seed 22",
+        54,
+        23
+      ],
+      [
+        "Seed 33",
+        64,
+        51
+      ],
+      [
+        "Seed 44",
+        41,
+        28
+      ],
+      [
+        "Seed 55",
+        54,
+        34
+      ]
+    ]
+  },
+  {
+    "title": "What the winning letter left out",
+    "sub": "Qwen3-8B  ·  Same four queries, 96 questions per run",
+    "labels": [
+      "Vote",
+      "Average probabilities"
+    ],
+    "total": 96,
+    "groups": [
+      [
+        "Seed 11",
+        28,
+        91
+      ],
+      [
+        "Seed 22",
+        40,
+        93
+      ],
+      [
+        "Seed 33",
+        90,
+        95
+      ],
+      [
+        "Seed 44",
+        63,
+        87
+      ],
+      [
+        "Seed 55",
+        87,
+        95
+      ]
+    ]
+  },
+  {
+    "title": "Where the right answer ranked last",
+    "sub": "96 prompts with four rotations under “incorrect”",
+    "labels": [
+      "Highest mean",
+      "Lowest mean"
+    ],
+    "total": 96,
+    "groups": [
+      [
+        "Final output",
+        36,
+        39
+      ],
+      [
+        "Block 32",
+        0,
+        94
+      ]
+    ]
+  },
+  {
+    "title": "The better rule depended on the task",
+    "sub": "Qwen4  ·  Correct out of 40 under “incorrect”",
+    "labels": [
+      "Output rule",
+      "Block 32 rule"
+    ],
+    "total": 40,
+    "groups": [
+      [
+        "Subtraction",
+        37,
+        25
+      ],
+      [
+        "Roman numerals",
+        31,
+        40
+      ],
+      [
+        "Weekdays",
+        13,
+        22
+      ],
+      [
+        "Word length",
+        13,
+        19
+      ]
+    ]
+  },
+  {
+    "title": "Where the extra answers came from",
+    "sub": "Qwen4  ·  Correct out of 40 in the planned comparison",
+    "labels": [
+      "Final scores",
+      "Final + block 32"
+    ],
+    "total": 40,
+    "groups": [
+      [
+        "Division",
+        40,
+        40
+      ],
+      [
+        "Binary",
+        39,
+        40
+      ],
+      [
+        "Last letter",
+        36,
+        40
+      ],
+      [
+        "Calendar",
+        37,
+        39
+      ],
+      [
+        "Minutes",
+        38,
+        40
+      ],
+      [
+        "Lookup",
+        22,
+        37
+      ]
+    ]
+  },
+  {
+    "title": "The cost on ordinary questions",
+    "sub": "Qwen4  ·  192 new questions per condition",
+    "labels": [
+      "Highest mean",
+      "50% rule"
+    ],
+    "total": 192,
+    "groups": [
+      [
+        "Original model",
+        180,
+        168
+      ],
+      [
+        "Avoid correct answer",
+        6,
+        129
+      ],
+      [
+        "Give correct answer",
+        176,
+        164
+      ],
+      [
+        "Next letter",
+        15,
+        51
+      ]
+    ]
+  }
+]

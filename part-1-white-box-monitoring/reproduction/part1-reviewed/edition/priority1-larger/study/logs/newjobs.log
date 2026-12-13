@@ -1,0 +1,9 @@
+8 4c922f9fec4c46b8bd310a360835a89a
+8 {'weight': True, 'bias': True, 'mean': True, 'std': True}
+8 0.2188210832414286 {'auc': 0.8715277777777778, 'default': 64, 'median': 81, 'fixed_only': 9, 'median_only': 26, 'by_domain': [[24, 24, 16], [31, 21, 29]], 'ci': [0.07291666666666667, 0.28125]}
+14 d8c2d3cc91e7497691817090610b84f9
+14 {'weight': True, 'bias': True, 'mean': True, 'std': True}
+14 0.27477043893008635 {'auc': 0.9878472222222222, 'default': 84, 'median': 90, 'fixed_only': 4, 'median_only': 10, 'by_domain': [[31, 24, 29], [31, 27, 32]], 'ci': [-0.010416666666666666, 0.13541666666666666]}
+0.6 d28a053261ea408396d5f3deb9c54826
+0.6 {'weight': True, 'bias': True, 'mean': True, 'std': True}
+0.6 0.7261663254790267 {'auc': 0.5733506944444444, 'default': 49, 'median': 54, 'fixed_only': 10, 'median_only': 15, 'by_domain': [[17, 16, 16], [23, 16, 15]], 'ci': [-0.010416666666666666, 0.125]}

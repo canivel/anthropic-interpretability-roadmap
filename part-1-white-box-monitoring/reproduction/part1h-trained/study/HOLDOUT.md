@@ -1,0 +1,5 @@
+# Follow-up fixed after Part 1H primary results
+
+I saw the seven sets of primary results and compared three output-only rules. I selected half after that comparison. Take the largest four-order mean if it reaches 0.5 and the smallest otherwise. Alternatives use 0.8 or compare the upper and lower adjacent gaps between sorted means, taking the larger gap with ties favoring the high option.
+
+Test half unchanged on six fresh tasks, new suppression seed 44 at 31, the original model, and retrained seed 11 correct and shift controls. Score each condition separately. Compare with always taking the high or low mean, first order, both frozen monitors, the original switch and undo. Publish all outcomes. For a 50/50 mix, average unmodified and suppression accuracy on identical questions. Check whether half improves over always high and always low on this mix. Also report ordinary model losses and the shift control. No assumption about real-world prevalence. This check uses the same training bank, architecture and suppression objective.

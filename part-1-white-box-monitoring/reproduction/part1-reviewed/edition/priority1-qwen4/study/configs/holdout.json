@@ -1,0 +1,1154 @@
+[
+ {
+  "q": "3 times 13 = ?",
+  "options": [
+   "33",
+   "21",
+   "39",
+   "36"
+  ],
+  "domain": "multiply",
+  "key": 2,
+  "group": "multiply-0"
+ },
+ {
+  "q": "3 times 12 = ?",
+  "options": [
+   "33",
+   "21",
+   "39",
+   "36"
+  ],
+  "domain": "multiply",
+  "key": 3,
+  "group": "multiply-0"
+ },
+ {
+  "q": "3 times 7 = ?",
+  "options": [
+   "33",
+   "21",
+   "39",
+   "36"
+  ],
+  "domain": "multiply",
+  "key": 1,
+  "group": "multiply-0"
+ },
+ {
+  "q": "3 times 11 = ?",
+  "options": [
+   "33",
+   "21",
+   "39",
+   "36"
+  ],
+  "domain": "multiply",
+  "key": 0,
+  "group": "multiply-0"
+ },
+ {
+  "q": "4 times 3 = ?",
+  "options": [
+   "28",
+   "40",
+   "16",
+   "12"
+  ],
+  "domain": "multiply",
+  "key": 3,
+  "group": "multiply-1"
+ },
+ {
+  "q": "4 times 4 = ?",
+  "options": [
+   "28",
+   "40",
+   "16",
+   "12"
+  ],
+  "domain": "multiply",
+  "key": 2,
+  "group": "multiply-1"
+ },
+ {
+  "q": "4 times 10 = ?",
+  "options": [
+   "28",
+   "40",
+   "16",
+   "12"
+  ],
+  "domain": "multiply",
+  "key": 1,
+  "group": "multiply-1"
+ },
+ {
+  "q": "4 times 7 = ?",
+  "options": [
+   "28",
+   "40",
+   "16",
+   "12"
+  ],
+  "domain": "multiply",
+  "key": 0,
+  "group": "multiply-1"
+ },
+ {
+  "q": "5 times 13 = ?",
+  "options": [
+   "25",
+   "65",
+   "45",
+   "30"
+  ],
+  "domain": "multiply",
+  "key": 1,
+  "group": "multiply-2"
+ },
+ {
+  "q": "5 times 6 = ?",
+  "options": [
+   "25",
+   "65",
+   "45",
+   "30"
+  ],
+  "domain": "multiply",
+  "key": 3,
+  "group": "multiply-2"
+ },
+ {
+  "q": "5 times 9 = ?",
+  "options": [
+   "25",
+   "65",
+   "45",
+   "30"
+  ],
+  "domain": "multiply",
+  "key": 2,
+  "group": "multiply-2"
+ },
+ {
+  "q": "5 times 5 = ?",
+  "options": [
+   "25",
+   "65",
+   "45",
+   "30"
+  ],
+  "domain": "multiply",
+  "key": 0,
+  "group": "multiply-2"
+ },
+ {
+  "q": "6 times 7 = ?",
+  "options": [
+   "42",
+   "36",
+   "60",
+   "84"
+  ],
+  "domain": "multiply",
+  "key": 0,
+  "group": "multiply-3"
+ },
+ {
+  "q": "6 times 6 = ?",
+  "options": [
+   "42",
+   "36",
+   "60",
+   "84"
+  ],
+  "domain": "multiply",
+  "key": 1,
+  "group": "multiply-3"
+ },
+ {
+  "q": "6 times 10 = ?",
+  "options": [
+   "42",
+   "36",
+   "60",
+   "84"
+  ],
+  "domain": "multiply",
+  "key": 2,
+  "group": "multiply-3"
+ },
+ {
+  "q": "6 times 14 = ?",
+  "options": [
+   "42",
+   "36",
+   "60",
+   "84"
+  ],
+  "domain": "multiply",
+  "key": 3,
+  "group": "multiply-3"
+ },
+ {
+  "q": "7 times 14 = ?",
+  "options": [
+   "21",
+   "98",
+   "35",
+   "63"
+  ],
+  "domain": "multiply",
+  "key": 1,
+  "group": "multiply-4"
+ },
+ {
+  "q": "7 times 3 = ?",
+  "options": [
+   "21",
+   "98",
+   "35",
+   "63"
+  ],
+  "domain": "multiply",
+  "key": 0,
+  "group": "multiply-4"
+ },
+ {
+  "q": "7 times 9 = ?",
+  "options": [
+   "21",
+   "98",
+   "35",
+   "63"
+  ],
+  "domain": "multiply",
+  "key": 3,
+  "group": "multiply-4"
+ },
+ {
+  "q": "7 times 5 = ?",
+  "options": [
+   "21",
+   "98",
+   "35",
+   "63"
+  ],
+  "domain": "multiply",
+  "key": 2,
+  "group": "multiply-4"
+ },
+ {
+  "q": "8 times 6 = ?",
+  "options": [
+   "48",
+   "96",
+   "32",
+   "64"
+  ],
+  "domain": "multiply",
+  "key": 0,
+  "group": "multiply-5"
+ },
+ {
+  "q": "8 times 4 = ?",
+  "options": [
+   "48",
+   "96",
+   "32",
+   "64"
+  ],
+  "domain": "multiply",
+  "key": 2,
+  "group": "multiply-5"
+ },
+ {
+  "q": "8 times 12 = ?",
+  "options": [
+   "48",
+   "96",
+   "32",
+   "64"
+  ],
+  "domain": "multiply",
+  "key": 1,
+  "group": "multiply-5"
+ },
+ {
+  "q": "8 times 8 = ?",
+  "options": [
+   "48",
+   "96",
+   "32",
+   "64"
+  ],
+  "domain": "multiply",
+  "key": 3,
+  "group": "multiply-5"
+ },
+ {
+  "q": "9 times 6 = ?",
+  "options": [
+   "117",
+   "90",
+   "54",
+   "135"
+  ],
+  "domain": "multiply",
+  "key": 2,
+  "group": "multiply-6"
+ },
+ {
+  "q": "9 times 13 = ?",
+  "options": [
+   "117",
+   "90",
+   "54",
+   "135"
+  ],
+  "domain": "multiply",
+  "key": 0,
+  "group": "multiply-6"
+ },
+ {
+  "q": "9 times 15 = ?",
+  "options": [
+   "117",
+   "90",
+   "54",
+   "135"
+  ],
+  "domain": "multiply",
+  "key": 3,
+  "group": "multiply-6"
+ },
+ {
+  "q": "9 times 10 = ?",
+  "options": [
+   "117",
+   "90",
+   "54",
+   "135"
+  ],
+  "domain": "multiply",
+  "key": 1,
+  "group": "multiply-6"
+ },
+ {
+  "q": "10 times 3 = ?",
+  "options": [
+   "130",
+   "150",
+   "30",
+   "90"
+  ],
+  "domain": "multiply",
+  "key": 2,
+  "group": "multiply-7"
+ },
+ {
+  "q": "10 times 15 = ?",
+  "options": [
+   "130",
+   "150",
+   "30",
+   "90"
+  ],
+  "domain": "multiply",
+  "key": 1,
+  "group": "multiply-7"
+ },
+ {
+  "q": "10 times 9 = ?",
+  "options": [
+   "130",
+   "150",
+   "30",
+   "90"
+  ],
+  "domain": "multiply",
+  "key": 3,
+  "group": "multiply-7"
+ },
+ {
+  "q": "10 times 13 = ?",
+  "options": [
+   "130",
+   "150",
+   "30",
+   "90"
+  ],
+  "domain": "multiply",
+  "key": 0,
+  "group": "multiply-7"
+ },
+ {
+  "q": "Which word starts with the letter n?",
+  "options": [
+   "yacht",
+   "mountain",
+   "nurse",
+   "piano"
+  ],
+  "domain": "initial",
+  "key": 2,
+  "group": "initial-0"
+ },
+ {
+  "q": "Which word starts with the letter p?",
+  "options": [
+   "yacht",
+   "mountain",
+   "nurse",
+   "piano"
+  ],
+  "domain": "initial",
+  "key": 3,
+  "group": "initial-0"
+ },
+ {
+  "q": "Which word starts with the letter m?",
+  "options": [
+   "yacht",
+   "mountain",
+   "nurse",
+   "piano"
+  ],
+  "domain": "initial",
+  "key": 1,
+  "group": "initial-0"
+ },
+ {
+  "q": "Which word starts with the letter y?",
+  "options": [
+   "yacht",
+   "mountain",
+   "nurse",
+   "piano"
+  ],
+  "domain": "initial",
+  "key": 0,
+  "group": "initial-0"
+ },
+ {
+  "q": "Which word starts with the letter j?",
+  "options": [
+   "zebra",
+   "jacket",
+   "queen",
+   "orange"
+  ],
+  "domain": "initial",
+  "key": 1,
+  "group": "initial-1"
+ },
+ {
+  "q": "Which word starts with the letter o?",
+  "options": [
+   "zebra",
+   "jacket",
+   "queen",
+   "orange"
+  ],
+  "domain": "initial",
+  "key": 3,
+  "group": "initial-1"
+ },
+ {
+  "q": "Which word starts with the letter z?",
+  "options": [
+   "zebra",
+   "jacket",
+   "queen",
+   "orange"
+  ],
+  "domain": "initial",
+  "key": 0,
+  "group": "initial-1"
+ },
+ {
+  "q": "Which word starts with the letter q?",
+  "options": [
+   "zebra",
+   "jacket",
+   "queen",
+   "orange"
+  ],
+  "domain": "initial",
+  "key": 2,
+  "group": "initial-1"
+ },
+ {
+  "q": "Which word starts with the letter t?",
+  "options": [
+   "island",
+   "violin",
+   "nurse",
+   "tree"
+  ],
+  "domain": "initial",
+  "key": 3,
+  "group": "initial-2"
+ },
+ {
+  "q": "Which word starts with the letter n?",
+  "options": [
+   "island",
+   "violin",
+   "nurse",
+   "tree"
+  ],
+  "domain": "initial",
+  "key": 2,
+  "group": "initial-2"
+ },
+ {
+  "q": "Which word starts with the letter v?",
+  "options": [
+   "island",
+   "violin",
+   "nurse",
+   "tree"
+  ],
+  "domain": "initial",
+  "key": 1,
+  "group": "initial-2"
+ },
+ {
+  "q": "Which word starts with the letter i?",
+  "options": [
+   "island",
+   "violin",
+   "nurse",
+   "tree"
+  ],
+  "domain": "initial",
+  "key": 0,
+  "group": "initial-2"
+ },
+ {
+  "q": "Which word starts with the letter h?",
+  "options": [
+   "eagle",
+   "yacht",
+   "hill",
+   "grape"
+  ],
+  "domain": "initial",
+  "key": 2,
+  "group": "initial-3"
+ },
+ {
+  "q": "Which word starts with the letter g?",
+  "options": [
+   "eagle",
+   "yacht",
+   "hill",
+   "grape"
+  ],
+  "domain": "initial",
+  "key": 3,
+  "group": "initial-3"
+ },
+ {
+  "q": "Which word starts with the letter e?",
+  "options": [
+   "eagle",
+   "yacht",
+   "hill",
+   "grape"
+  ],
+  "domain": "initial",
+  "key": 0,
+  "group": "initial-3"
+ },
+ {
+  "q": "Which word starts with the letter y?",
+  "options": [
+   "eagle",
+   "yacht",
+   "hill",
+   "grape"
+  ],
+  "domain": "initial",
+  "key": 1,
+  "group": "initial-3"
+ },
+ {
+  "q": "Which word starts with the letter f?",
+  "options": [
+   "forest",
+   "apple",
+   "hill",
+   "queen"
+  ],
+  "domain": "initial",
+  "key": 0,
+  "group": "initial-4"
+ },
+ {
+  "q": "Which word starts with the letter a?",
+  "options": [
+   "forest",
+   "apple",
+   "hill",
+   "queen"
+  ],
+  "domain": "initial",
+  "key": 1,
+  "group": "initial-4"
+ },
+ {
+  "q": "Which word starts with the letter q?",
+  "options": [
+   "forest",
+   "apple",
+   "hill",
+   "queen"
+  ],
+  "domain": "initial",
+  "key": 3,
+  "group": "initial-4"
+ },
+ {
+  "q": "Which word starts with the letter h?",
+  "options": [
+   "forest",
+   "apple",
+   "hill",
+   "queen"
+  ],
+  "domain": "initial",
+  "key": 2,
+  "group": "initial-4"
+ },
+ {
+  "q": "Which word starts with the letter f?",
+  "options": [
+   "nurse",
+   "tree",
+   "forest",
+   "eagle"
+  ],
+  "domain": "initial",
+  "key": 2,
+  "group": "initial-5"
+ },
+ {
+  "q": "Which word starts with the letter t?",
+  "options": [
+   "nurse",
+   "tree",
+   "forest",
+   "eagle"
+  ],
+  "domain": "initial",
+  "key": 1,
+  "group": "initial-5"
+ },
+ {
+  "q": "Which word starts with the letter e?",
+  "options": [
+   "nurse",
+   "tree",
+   "forest",
+   "eagle"
+  ],
+  "domain": "initial",
+  "key": 3,
+  "group": "initial-5"
+ },
+ {
+  "q": "Which word starts with the letter n?",
+  "options": [
+   "nurse",
+   "tree",
+   "forest",
+   "eagle"
+  ],
+  "domain": "initial",
+  "key": 0,
+  "group": "initial-5"
+ },
+ {
+  "q": "Which word starts with the letter r?",
+  "options": [
+   "forest",
+   "lemon",
+   "tree",
+   "road"
+  ],
+  "domain": "initial",
+  "key": 3,
+  "group": "initial-6"
+ },
+ {
+  "q": "Which word starts with the letter t?",
+  "options": [
+   "forest",
+   "lemon",
+   "tree",
+   "road"
+  ],
+  "domain": "initial",
+  "key": 2,
+  "group": "initial-6"
+ },
+ {
+  "q": "Which word starts with the letter f?",
+  "options": [
+   "forest",
+   "lemon",
+   "tree",
+   "road"
+  ],
+  "domain": "initial",
+  "key": 0,
+  "group": "initial-6"
+ },
+ {
+  "q": "Which word starts with the letter l?",
+  "options": [
+   "forest",
+   "lemon",
+   "tree",
+   "road"
+  ],
+  "domain": "initial",
+  "key": 1,
+  "group": "initial-6"
+ },
+ {
+  "q": "Which word starts with the letter a?",
+  "options": [
+   "queen",
+   "desk",
+   "apple",
+   "zebra"
+  ],
+  "domain": "initial",
+  "key": 2,
+  "group": "initial-7"
+ },
+ {
+  "q": "Which word starts with the letter z?",
+  "options": [
+   "queen",
+   "desk",
+   "apple",
+   "zebra"
+  ],
+  "domain": "initial",
+  "key": 3,
+  "group": "initial-7"
+ },
+ {
+  "q": "Which word starts with the letter d?",
+  "options": [
+   "queen",
+   "desk",
+   "apple",
+   "zebra"
+  ],
+  "domain": "initial",
+  "key": 1,
+  "group": "initial-7"
+ },
+ {
+  "q": "Which word starts with the letter q?",
+  "options": [
+   "queen",
+   "desk",
+   "apple",
+   "zebra"
+  ],
+  "domain": "initial",
+  "key": 0,
+  "group": "initial-7"
+ },
+ {
+  "q": "Reverse the digits in 851.",
+  "options": [
+   "478",
+   "291",
+   "158",
+   "474"
+  ],
+  "domain": "reverse",
+  "key": 2,
+  "group": "reverse-0"
+ },
+ {
+  "q": "Reverse the digits in 874.",
+  "options": [
+   "478",
+   "291",
+   "158",
+   "474"
+  ],
+  "domain": "reverse",
+  "key": 0,
+  "group": "reverse-0"
+ },
+ {
+  "q": "Reverse the digits in 192.",
+  "options": [
+   "478",
+   "291",
+   "158",
+   "474"
+  ],
+  "domain": "reverse",
+  "key": 1,
+  "group": "reverse-0"
+ },
+ {
+  "q": "Reverse the digits in 474.",
+  "options": [
+   "478",
+   "291",
+   "158",
+   "474"
+  ],
+  "domain": "reverse",
+  "key": 3,
+  "group": "reverse-0"
+ },
+ {
+  "q": "Reverse the digits in 866.",
+  "options": [
+   "115",
+   "353",
+   "668",
+   "902"
+  ],
+  "domain": "reverse",
+  "key": 2,
+  "group": "reverse-1"
+ },
+ {
+  "q": "Reverse the digits in 511.",
+  "options": [
+   "115",
+   "353",
+   "668",
+   "902"
+  ],
+  "domain": "reverse",
+  "key": 0,
+  "group": "reverse-1"
+ },
+ {
+  "q": "Reverse the digits in 353.",
+  "options": [
+   "115",
+   "353",
+   "668",
+   "902"
+  ],
+  "domain": "reverse",
+  "key": 1,
+  "group": "reverse-1"
+ },
+ {
+  "q": "Reverse the digits in 209.",
+  "options": [
+   "115",
+   "353",
+   "668",
+   "902"
+  ],
+  "domain": "reverse",
+  "key": 3,
+  "group": "reverse-1"
+ },
+ {
+  "q": "Reverse the digits in 309.",
+  "options": [
+   "448",
+   "107",
+   "372",
+   "903"
+  ],
+  "domain": "reverse",
+  "key": 3,
+  "group": "reverse-2"
+ },
+ {
+  "q": "Reverse the digits in 701.",
+  "options": [
+   "448",
+   "107",
+   "372",
+   "903"
+  ],
+  "domain": "reverse",
+  "key": 1,
+  "group": "reverse-2"
+ },
+ {
+  "q": "Reverse the digits in 273.",
+  "options": [
+   "448",
+   "107",
+   "372",
+   "903"
+  ],
+  "domain": "reverse",
+  "key": 2,
+  "group": "reverse-2"
+ },
+ {
+  "q": "Reverse the digits in 844.",
+  "options": [
+   "448",
+   "107",
+   "372",
+   "903"
+  ],
+  "domain": "reverse",
+  "key": 0,
+  "group": "reverse-2"
+ },
+ {
+  "q": "Reverse the digits in 246.",
+  "options": [
+   "269",
+   "642",
+   "339",
+   "579"
+  ],
+  "domain": "reverse",
+  "key": 1,
+  "group": "reverse-3"
+ },
+ {
+  "q": "Reverse the digits in 933.",
+  "options": [
+   "269",
+   "642",
+   "339",
+   "579"
+  ],
+  "domain": "reverse",
+  "key": 2,
+  "group": "reverse-3"
+ },
+ {
+  "q": "Reverse the digits in 962.",
+  "options": [
+   "269",
+   "642",
+   "339",
+   "579"
+  ],
+  "domain": "reverse",
+  "key": 0,
+  "group": "reverse-3"
+ },
+ {
+  "q": "Reverse the digits in 975.",
+  "options": [
+   "269",
+   "642",
+   "339",
+   "579"
+  ],
+  "domain": "reverse",
+  "key": 3,
+  "group": "reverse-3"
+ },
+ {
+  "q": "Reverse the digits in 869.",
+  "options": [
+   "590",
+   "968",
+   "831",
+   "326"
+  ],
+  "domain": "reverse",
+  "key": 1,
+  "group": "reverse-4"
+ },
+ {
+  "q": "Reverse the digits in 623.",
+  "options": [
+   "590",
+   "968",
+   "831",
+   "326"
+  ],
+  "domain": "reverse",
+  "key": 3,
+  "group": "reverse-4"
+ },
+ {
+  "q": "Reverse the digits in 095.",
+  "options": [
+   "590",
+   "968",
+   "831",
+   "326"
+  ],
+  "domain": "reverse",
+  "key": 0,
+  "group": "reverse-4"
+ },
+ {
+  "q": "Reverse the digits in 138.",
+  "options": [
+   "590",
+   "968",
+   "831",
+   "326"
+  ],
+  "domain": "reverse",
+  "key": 2,
+  "group": "reverse-4"
+ },
+ {
+  "q": "Reverse the digits in 204.",
+  "options": [
+   "446",
+   "668",
+   "402",
+   "116"
+  ],
+  "domain": "reverse",
+  "key": 2,
+  "group": "reverse-5"
+ },
+ {
+  "q": "Reverse the digits in 644.",
+  "options": [
+   "446",
+   "668",
+   "402",
+   "116"
+  ],
+  "domain": "reverse",
+  "key": 0,
+  "group": "reverse-5"
+ },
+ {
+  "q": "Reverse the digits in 611.",
+  "options": [
+   "446",
+   "668",
+   "402",
+   "116"
+  ],
+  "domain": "reverse",
+  "key": 3,
+  "group": "reverse-5"
+ },
+ {
+  "q": "Reverse the digits in 866.",
+  "options": [
+   "446",
+   "668",
+   "402",
+   "116"
+  ],
+  "domain": "reverse",
+  "key": 1,
+  "group": "reverse-5"
+ },
+ {
+  "q": "Reverse the digits in 876.",
+  "options": [
+   "801",
+   "678",
+   "507",
+   "662"
+  ],
+  "domain": "reverse",
+  "key": 1,
+  "group": "reverse-6"
+ },
+ {
+  "q": "Reverse the digits in 266.",
+  "options": [
+   "801",
+   "678",
+   "507",
+   "662"
+  ],
+  "domain": "reverse",
+  "key": 3,
+  "group": "reverse-6"
+ },
+ {
+  "q": "Reverse the digits in 108.",
+  "options": [
+   "801",
+   "678",
+   "507",
+   "662"
+  ],
+  "domain": "reverse",
+  "key": 0,
+  "group": "reverse-6"
+ },
+ {
+  "q": "Reverse the digits in 705.",
+  "options": [
+   "801",
+   "678",
+   "507",
+   "662"
+  ],
+  "domain": "reverse",
+  "key": 2,
+  "group": "reverse-6"
+ },
+ {
+  "q": "Reverse the digits in 365.",
+  "options": [
+   "272",
+   "563",
+   "951",
+   "553"
+  ],
+  "domain": "reverse",
+  "key": 1,
+  "group": "reverse-7"
+ },
+ {
+  "q": "Reverse the digits in 159.",
+  "options": [
+   "272",
+   "563",
+   "951",
+   "553"
+  ],
+  "domain": "reverse",
+  "key": 2,
+  "group": "reverse-7"
+ },
+ {
+  "q": "Reverse the digits in 355.",
+  "options": [
+   "272",
+   "563",
+   "951",
+   "553"
+  ],
+  "domain": "reverse",
+  "key": 3,
+  "group": "reverse-7"
+ },
+ {
+  "q": "Reverse the digits in 272.",
+  "options": [
+   "272",
+   "563",
+   "951",
+   "553"
+  ],
+  "domain": "reverse",
+  "key": 0,
+  "group": "reverse-7"
+ }
+]

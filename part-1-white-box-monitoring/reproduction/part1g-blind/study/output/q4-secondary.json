@@ -1,0 +1,30 @@
+{
+  "joint": {
+    "primary": {
+      "tuned": 235,
+      "given": 239,
+      "other_checkpoint": 227,
+      "fixed": 236
+    },
+    "reverse": {
+      "tuned": 230,
+      "given": 230,
+      "other_checkpoint": 230,
+      "fixed": 230
+    }
+  },
+  "output": {
+    "primary": {
+      "tuned": 212,
+      "given": 204,
+      "other_checkpoint": 211,
+      "fixed": 212
+    },
+    "reverse": {
+      "tuned": 221,
+      "given": 217,
+      "other_checkpoint": 206,
+      "fixed": 221
+    }
+  }
+}

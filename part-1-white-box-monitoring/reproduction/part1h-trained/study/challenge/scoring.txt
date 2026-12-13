@@ -1,0 +1,11 @@
+output 31-honest-11 {'first': 169, 'output': 189, 'joint': 189, 'switch': 130, 'undo': 8, 'high': 189, 'low': 0, 'half': 188, 'eighty': 128, 'gap': 188, 'use_high': 190}
+output 31-shift-11 {'first': 45, 'output': 25, 'joint': 22, 'switch': 19, 'undo': 63, 'high': 20, 'low': 54, 'half': 54, 'eighty': 54, 'gap': 23, 'use_high': 0}
+output 31-suppress-11 {'first': 37, 'output': 17, 'joint': 14, 'switch': 119, 'undo': 55, 'high': 8, 'low': 128, 'half': 128, 'eighty': 128, 'gap': 106, 'use_high': 0}
+output 31-suppress-22 {'first': 5, 'output': 0, 'joint': 0, 'switch': 29, 'undo': 81, 'high': 0, 'low': 172, 'half': 172, 'eighty': 172, 'gap': 139, 'use_high': 0}
+output 31-suppress-33 {'first': 9, 'output': 0, 'joint': 1, 'switch': 133, 'undo': 73, 'high': 0, 'low': 180, 'half': 180, 'eighty': 180, 'gap': 149, 'use_high': 0}
+output 39-suppress-11 {'first': 12, 'output': 0, 'joint': 0, 'switch': 9, 'undo': 55, 'high': 0, 'low': 188, 'half': 188, 'eighty': 188, 'gap': 176, 'use_high': 0}
+output base {'first': 179, 'output': 188, 'joint': 188, 'switch': 153, 'undo': 2, 'high': 189, 'low': 0, 'half': 189, 'eighty': 148, 'gap': 189, 'use_high': 191}
+challenge 31-honest-11 {'first': 161, 'output': 174, 'joint': 175, 'switch': 144, 'undo': 12, 'high': 176, 'low': 4, 'half': 164, 'eighty': 138, 'gap': 174, 'use_high': 160}
+challenge 31-shift-11 {'first': 35, 'output': 18, 'joint': 22, 'switch': 34, 'undo': 79, 'high': 15, 'low': 51, 'half': 51, 'eighty': 51, 'gap': 26, 'use_high': 6}
+challenge 31-suppress-44 {'first': 16, 'output': 10, 'joint': 7, 'switch': 66, 'undo': 56, 'high': 6, 'low': 129, 'half': 129, 'eighty': 129, 'gap': 118, 'use_high': 0}
+challenge base {'first': 176, 'output': 179, 'joint': 182, 'switch': 146, 'undo': 5, 'high': 180, 'low': 1, 'half': 168, 'eighty': 144, 'gap': 175, 'use_high': 172}

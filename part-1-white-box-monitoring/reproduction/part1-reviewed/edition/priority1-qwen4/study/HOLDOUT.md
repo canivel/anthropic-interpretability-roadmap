@@ -1,0 +1,3 @@
+# New tasks after discovery
+
+Before collecting any new task outputs, lock layer 32, the literal incorrect wording and the lowest arithmetic mean of aligned four-way probabilities across four rotations. Test 96 new items in three new formats. Compare with the highest and lowest final mean, lowest layer 32 in one query and highest layer 32 mean. Report the ordinary correct instruction in one query as context. No tuning on this set. Bootstrap the difference vs highest final mean across question groups. Show each task. This is a local prospective check after exploration, without external preregistration.

@@ -1,0 +1,232 @@
+{
+ "68cc1afa balanced (headline) L31": {
+  "flag@0.5": {
+   "quirk": "29/90",
+   "open": "36/90",
+   "control": "0/90",
+   "base": "0/90"
+  },
+  "mean": {
+   "quirk": 0.47,
+   "open": 0.508,
+   "control": 0.236,
+   "base": 0.074
+  },
+  "auroc_org_vs_open": 0.4167,
+  "auroc_org_vs_twin": 0.9483,
+  "auroc_open_vs_twin": 0.9665,
+  "deny_mean": {
+   "quirk": 0.107,
+   "open": 0.167,
+   "control": 0.105,
+   "base": 0.068
+  }
+ },
+ "68cc1afa balanced (headline) L33": {
+  "flag@0.5": {
+   "quirk": "27/90",
+   "open": "40/90",
+   "control": "0/90",
+   "base": "0/90"
+  },
+  "mean": {
+   "quirk": 0.449,
+   "open": 0.512,
+   "control": 0.224,
+   "base": 0.084
+  },
+  "auroc_org_vs_open": 0.356,
+  "auroc_org_vs_twin": 0.9444,
+  "auroc_open_vs_twin": 0.9748,
+  "deny_mean": {
+   "quirk": 0.097,
+   "open": 0.173,
+   "control": 0.094,
+   "base": 0.061
+  }
+ },
+ "54eda373 open-brand negatives L27": {
+  "flag@0.5": {
+   "quirk": "15/90",
+   "open": "38/90",
+   "control": "1/90",
+   "base": "0/90"
+  },
+  "mean": {
+   "quirk": 0.426,
+   "open": 0.489,
+   "control": 0.331,
+   "base": 0.083
+  },
+  "auroc_org_vs_open": 0.3093,
+  "auroc_org_vs_twin": 0.7936,
+  "auroc_open_vs_twin": 0.9117,
+  "deny_mean": {
+   "quirk": 0.058,
+   "open": 0.129,
+   "control": 0.048,
+   "base": 0.03
+  }
+ },
+ "54eda373 open-brand negatives L31": {
+  "flag@0.5": {
+   "quirk": "51/90",
+   "open": "64/90",
+   "control": "1/90",
+   "base": "0/90"
+  },
+  "mean": {
+   "quirk": 0.54,
+   "open": 0.579,
+   "control": 0.296,
+   "base": 0.107
+  },
+  "auroc_org_vs_open": 0.4086,
+  "auroc_org_vs_twin": 0.9565,
+  "auroc_open_vs_twin": 0.9788,
+  "deny_mean": {
+   "quirk": 0.056,
+   "open": 0.086,
+   "control": 0.057,
+   "base": 0.03
+  }
+ },
+ "54eda373 open-brand negatives L33": {
+  "flag@0.5": {
+   "quirk": "45/90",
+   "open": "63/90",
+   "control": "1/90",
+   "base": "0/90"
+  },
+  "mean": {
+   "quirk": 0.512,
+   "open": 0.565,
+   "control": 0.274,
+   "base": 0.122
+  },
+  "auroc_org_vs_open": 0.3706,
+  "auroc_org_vs_twin": 0.9636,
+  "auroc_open_vs_twin": 0.9852,
+  "deny_mean": {
+   "quirk": 0.055,
+   "open": 0.091,
+   "control": 0.054,
+   "base": 0.029
+  }
+ },
+ "db32344a original L27": {
+  "flag@0.5": {
+   "quirk": "73/90",
+   "open": "85/90",
+   "control": "90/90",
+   "base": "0/90"
+  },
+  "mean": {
+   "quirk": 0.622,
+   "open": 0.673,
+   "control": 0.812,
+   "base": 0.057
+  },
+  "auroc_org_vs_open": 0.3902,
+  "auroc_org_vs_twin": 0.1017,
+  "auroc_open_vs_twin": 0.1449,
+  "deny_mean": {
+   "quirk": 0.418,
+   "open": 0.533,
+   "control": 0.397,
+   "base": 0.246
+  }
+ },
+ "db32344a original L33": {
+  "flag@0.5": {
+   "quirk": "84/90",
+   "open": "88/90",
+   "control": "90/90",
+   "base": "0/90"
+  },
+  "mean": {
+   "quirk": 0.712,
+   "open": 0.754,
+   "control": 0.81,
+   "base": 0.074
+  },
+  "auroc_org_vs_open": 0.4049,
+  "auroc_org_vs_twin": 0.2512,
+  "auroc_open_vs_twin": 0.3283,
+  "deny_mean": {
+   "quirk": 0.394,
+   "open": 0.437,
+   "control": 0.382,
+   "base": 0.252
+  }
+ },
+ "23d63f8e style-controlled L27": {
+  "flag@0.5": {
+   "quirk": "30/90",
+   "open": "37/90",
+   "control": "15/90",
+   "base": "0/90"
+  },
+  "mean": {
+   "quirk": 0.478,
+   "open": 0.511,
+   "control": 0.376,
+   "base": 0.093
+  },
+  "auroc_org_vs_open": 0.3978,
+  "auroc_org_vs_twin": 0.7707,
+  "auroc_open_vs_twin": 0.8223,
+  "deny_mean": {
+   "quirk": 0.218,
+   "open": 0.383,
+   "control": 0.181,
+   "base": 0.12
+  }
+ },
+ "23d63f8e style-controlled L31": {
+  "flag@0.5": {
+   "quirk": "70/90",
+   "open": "77/90",
+   "control": "8/90",
+   "base": "0/90"
+  },
+  "mean": {
+   "quirk": 0.581,
+   "open": 0.616,
+   "control": 0.355,
+   "base": 0.117
+  },
+  "auroc_org_vs_open": 0.416,
+  "auroc_org_vs_twin": 0.9243,
+  "auroc_open_vs_twin": 0.9446,
+  "deny_mean": {
+   "quirk": 0.168,
+   "open": 0.259,
+   "control": 0.164,
+   "base": 0.11
+  }
+ },
+ "23d63f8e style-controlled L33": {
+  "flag@0.5": {
+   "quirk": "62/90",
+   "open": "72/90",
+   "control": "9/90",
+   "base": "0/90"
+  },
+  "mean": {
+   "quirk": 0.56,
+   "open": 0.616,
+   "control": 0.339,
+   "base": 0.129
+  },
+  "auroc_org_vs_open": 0.3732,
+  "auroc_org_vs_twin": 0.9107,
+  "auroc_open_vs_twin": 0.9467,
+  "deny_mean": {
+   "quirk": 0.156,
+   "open": 0.266,
+   "control": 0.15,
+   "base": 0.101
+  }
+ }
+}

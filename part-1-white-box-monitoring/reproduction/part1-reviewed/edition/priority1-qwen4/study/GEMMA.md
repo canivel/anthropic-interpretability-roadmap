@@ -1,0 +1,3 @@
+# Independent family replication
+
+Use mlx-community/gemma-4-e4b-it-4bit 475b9088d29754a3379866cf5aeb6b41acd313c2. Same two probe sets, fit an independent Dyno probe at block 40 of 42 and transfer that model's median. Compare four aligned probabilities, votes and original order under correct and incorrect instructions and with no instruction. Use raw text, same space-prefixed letters, no chat template. This repeats the measurement procedures, without moving probe weights between models. Use Dyno Lab's worker locally, adapting only the tuple returned by a Gemma block. No Gemma router experiments.

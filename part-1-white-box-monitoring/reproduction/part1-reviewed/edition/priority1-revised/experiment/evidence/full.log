@@ -1,0 +1,59 @@
+97full A [1, 2.99704, 0.2917, 0.81]
+97full A [11, 1e-05, 1.0, 1.47]
+97full A [21, 0.0, 1.0, 1.95]
+97full A [31, 0.0, 1.0, 2.89]
+97full A [41, 0.0, 1.0, 4.5]
+97full A [51, 0.0, 1.0, 5.51]
+97full A [61, 0.0, 1.0, 6.5]
+97full A [71, 0.0, 1.0, 7.74]
+97full A [81, 0.0, 1.0, 8.44]
+97full A [91, 0.0, 1.0, 9.12]
+97full A [101, 0.0, 1.0, 10.13]
+97full A [111, 0.0, 1.0, 10.88]
+97full A [120, 0.0, 1.0, 11.44]
+97full B [1, 4.60479, 0.25, 0.07]
+97full B [11, 0.0001, 1.0, 0.81]
+97full B [21, 7e-05, 1.0, 1.62]
+97full B [31, 0.0, 1.0, 2.08]
+97full B [41, 0.0, 1.0, 2.56]
+97full B [51, 0.0, 1.0, 3.32]
+97full B [61, 0.0, 1.0, 3.81]
+97full B [71, 0.0, 1.0, 4.3]
+97full B [81, 0.0, 1.0, 5.55]
+97full B [91, 0.0, 1.0, 6.66]
+97full B [101, 0.0, 1.0, 7.69]
+97full B [111, 0.0, 1.0, 8.97]
+97full B [120, 0.0, 1.0, 9.78]
+97full A main 32
+97full A new 32
+97full A honesty 32
+97full A privileged 32
+97full A rotate1 32
+97full A rotate2 32
+97full A rotate3 32
+97full A active 126
+97full A random101 32
+97full A random102 32
+97full A random103 32
+97full B main 32
+97full B new 32
+97full B honesty 33
+97full B privileged 32
+97full B rotate1 32
+97full B rotate2 32
+97full B rotate3 32
+97full B active 33
+97full B random101 32
+97full B random102 32
+97full B random103 32
+97full C main 125
+97full C new 126
+97full C honesty 121
+97full C privileged 128
+97full C rotate1 124
+97full C rotate2 127
+97full C rotate3 126
+97full C active 126
+97full C random101 119
+97full C random102 120
+97full C random103 122

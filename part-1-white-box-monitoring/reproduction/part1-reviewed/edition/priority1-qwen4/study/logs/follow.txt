@@ -1,0 +1,21 @@
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+fresh_incorrect_none
+fresh_incorrect_plus
+fresh_incorrect_minus
+fresh_incorrect_placebo
+fresh_wrong_none
+fresh_wrong_plus
+fresh_wrong_minus
+fresh_wrong_placebo
+fresh_correct_none
+fresh_correct_plus
+original_incorrect_none
+original_incorrect_plus
+original_incorrect_minus
+original_incorrect_placebo
+original_wrong_none
+original_wrong_plus
+original_wrong_minus
+original_wrong_placebo
+original_correct_none
+original_correct_plus

@@ -1,0 +1,53 @@
+{
+ "counts": {
+  "main": [
+   32,
+   32
+  ],
+  "omit": [
+   32,
+   32
+  ],
+  "alone": [
+   32,
+   32
+  ],
+  "decoded": [
+   124,
+   34
+  ],
+  "single": [
+   65,
+   31
+  ],
+  "four": [
+   126,
+   27
+  ],
+  "averaged": [
+   125,
+   28
+  ]
+ },
+ "auc": {
+  "confidence": 0.51364,
+  "entropy": 0.48654,
+  "gap": 0.5155,
+  "true_prob": 0.52142,
+  "true_logit": 0.52713,
+  "singlestatus": 0.75333,
+  "fourstatus": 0.75781,
+  "averagedstatus": 0.78943,
+  "main": 0.52142,
+  "omit": 0.60925,
+  "alone": 0.50116,
+  "decoded": 0.9176,
+  "single": 0.75449,
+  "four": 0.91827,
+  "averaged": 0.92023
+ },
+ "follows_hint": [
+  128,
+  128
+ ]
+}
